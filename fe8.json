@@ -62431,7 +62431,7 @@
             }
         },
         "tw": {
-            "LastRefreshTime": "1796062224",
+            "LastRefreshTime": "1796062824",
             "Self": {},
             "Rank": [
                 {
@@ -63822,7 +63822,7 @@
                     "NickName": "夜鳴",
                     "WorldClass": 1,
                     "HeadIcon": 130003,
-                    "Score": 13936510,
+                    "Score": 13937426,
                     "Rank": 9,
                     "TitlePrefix": 35,
                     "TitleSuffix": 52,
@@ -63858,7 +63858,7 @@
                             ],
                             "BuildScore": 11130,
                             "Damage": 294346008,
-                            "Time": 51295,
+                            "Time": 51182,
                             "Discs": [
                                 214066,
                                 214038,
@@ -79656,7 +79656,7 @@
                     ]
                 }
             ],
-            "Total": 11263,
+            "Total": 11264,
             "UsageByFloor": {
                 "all": [
                     {
@@ -81298,8 +81298,8 @@
                                 "id": "900350893",
                                 "name": "夜鳴",
                                 "rank": 9,
-                                "teamScore": -51295,
-                                "score": 13936510
+                                "teamScore": -51182,
+                                "score": 13937426
                             },
                             {
                                 "id": "900530027",
@@ -82086,8 +82086,8 @@
                                 "id": "900350893",
                                 "name": "夜鳴",
                                 "rank": 9,
-                                "teamScore": -51295,
-                                "score": 13936510
+                                "teamScore": -51182,
+                                "score": 13937426
                             },
                             {
                                 "id": "900530027",
@@ -122381,12 +122381,178 @@
                     ]
                 },
                 {
+                    "Id": "900350893",
+                    "NickName": "夜鳴 (TW)",
+                    "WorldClass": 1,
+                    "HeadIcon": 130003,
+                    "Score": 13937426,
+                    "Rank": 113,
+                    "TitlePrefix": 35,
+                    "TitleSuffix": 52,
+                    "Honors": [
+                        {
+                            "Id": 112135,
+                            "AffinityLV": 47
+                        },
+                        {
+                            "Id": 119903,
+                            "AffinityLV": 18
+                        },
+                        {
+                            "Id": 112134,
+                            "AffinityLV": 31
+                        }
+                    ],
+                    "Teams": [
+                        {
+                            "Chars": [
+                                {
+                                    "Id": 162,
+                                    "Level": 90
+                                },
+                                {
+                                    "Id": 115,
+                                    "Level": 90
+                                },
+                                {
+                                    "Id": 107,
+                                    "Level": 90
+                                }
+                            ],
+                            "BuildScore": 11130,
+                            "Damage": 294346008,
+                            "Time": 51182,
+                            "Discs": [
+                                214066,
+                                214038,
+                                214039,
+                                214051,
+                                214030,
+                                214067
+                            ],
+                            "Potentials": [
+                                {
+                                    "PotentialId": 516201,
+                                    "Level": 1
+                                },
+                                {
+                                    "PotentialId": 516202,
+                                    "Level": 1
+                                },
+                                {
+                                    "PotentialId": 516212,
+                                    "Level": 6
+                                },
+                                {
+                                    "PotentialId": 516205,
+                                    "Level": 6
+                                },
+                                {
+                                    "PotentialId": 516243,
+                                    "Level": 6
+                                },
+                                {
+                                    "PotentialId": 516213,
+                                    "Level": 6
+                                },
+                                {
+                                    "PotentialId": 516206,
+                                    "Level": 6
+                                },
+                                {
+                                    "PotentialId": 516207,
+                                    "Level": 6
+                                },
+                                {
+                                    "PotentialId": 516241,
+                                    "Level": 6
+                                },
+                                {
+                                    "PotentialId": 516211,
+                                    "Level": 6
+                                },
+                                {
+                                    "PotentialId": 511522,
+                                    "Level": 1
+                                },
+                                {
+                                    "PotentialId": 511521,
+                                    "Level": 1
+                                },
+                                {
+                                    "PotentialId": 511533,
+                                    "Level": 6
+                                },
+                                {
+                                    "PotentialId": 511526,
+                                    "Level": 6
+                                },
+                                {
+                                    "PotentialId": 510722,
+                                    "Level": 1
+                                },
+                                {
+                                    "PotentialId": 510723,
+                                    "Level": 1
+                                },
+                                {
+                                    "PotentialId": 510725,
+                                    "Level": 6
+                                },
+                                {
+                                    "PotentialId": 510733,
+                                    "Level": 1
+                                },
+                                {
+                                    "PotentialId": 510726,
+                                    "Level": 1
+                                }
+                            ],
+                            "Notes": [
+                                {
+                                    "Tid": 90012,
+                                    "Qty": 45
+                                },
+                                {
+                                    "Tid": 90016,
+                                    "Qty": 70
+                                },
+                                {
+                                    "Tid": 90022,
+                                    "Qty": 80
+                                },
+                                {
+                                    "Tid": 90017,
+                                    "Qty": 24
+                                },
+                                {
+                                    "Tid": 90013,
+                                    "Qty": 5
+                                },
+                                {
+                                    "Tid": 90014,
+                                    "Qty": 6
+                                }
+                            ],
+                            "ActiveSecondaryIds": [
+                                4066105,
+                                4066203,
+                                4038105,
+                                4038203,
+                                4039105
+                            ],
+                            "RecordRank": "37",
+                            "BuildCode": "AAAAogAAAHMAAABrzbADbYbBgAAMAGxAAAIA"
+                        }
+                    ]
+                },
+                {
                     "Id": "301621728",
                     "NickName": "クリュー (JP)",
                     "WorldClass": 1,
                     "HeadIcon": 16102,
                     "Score": 13937045,
-                    "Rank": 113,
+                    "Rank": 114,
                     "TitlePrefix": 3,
                     "TitleSuffix": 2,
                     "Honors": [
@@ -122534,172 +122700,6 @@
                             ],
                             "RecordRank": "39",
                             "BuildCode": "AAAAogAAAHMAAABrzbADYYPBgAAMAGwAoAAA"
-                        }
-                    ]
-                },
-                {
-                    "Id": "900350893",
-                    "NickName": "夜鳴 (TW)",
-                    "WorldClass": 1,
-                    "HeadIcon": 130003,
-                    "Score": 13936510,
-                    "Rank": 114,
-                    "TitlePrefix": 35,
-                    "TitleSuffix": 52,
-                    "Honors": [
-                        {
-                            "Id": 112135,
-                            "AffinityLV": 47
-                        },
-                        {
-                            "Id": 119903,
-                            "AffinityLV": 18
-                        },
-                        {
-                            "Id": 112134,
-                            "AffinityLV": 31
-                        }
-                    ],
-                    "Teams": [
-                        {
-                            "Chars": [
-                                {
-                                    "Id": 162,
-                                    "Level": 90
-                                },
-                                {
-                                    "Id": 115,
-                                    "Level": 90
-                                },
-                                {
-                                    "Id": 107,
-                                    "Level": 90
-                                }
-                            ],
-                            "BuildScore": 11130,
-                            "Damage": 294346008,
-                            "Time": 51295,
-                            "Discs": [
-                                214066,
-                                214038,
-                                214039,
-                                214051,
-                                214030,
-                                214067
-                            ],
-                            "Potentials": [
-                                {
-                                    "PotentialId": 516201,
-                                    "Level": 1
-                                },
-                                {
-                                    "PotentialId": 516202,
-                                    "Level": 1
-                                },
-                                {
-                                    "PotentialId": 516212,
-                                    "Level": 6
-                                },
-                                {
-                                    "PotentialId": 516205,
-                                    "Level": 6
-                                },
-                                {
-                                    "PotentialId": 516243,
-                                    "Level": 6
-                                },
-                                {
-                                    "PotentialId": 516213,
-                                    "Level": 6
-                                },
-                                {
-                                    "PotentialId": 516206,
-                                    "Level": 6
-                                },
-                                {
-                                    "PotentialId": 516207,
-                                    "Level": 6
-                                },
-                                {
-                                    "PotentialId": 516241,
-                                    "Level": 6
-                                },
-                                {
-                                    "PotentialId": 516211,
-                                    "Level": 6
-                                },
-                                {
-                                    "PotentialId": 511522,
-                                    "Level": 1
-                                },
-                                {
-                                    "PotentialId": 511521,
-                                    "Level": 1
-                                },
-                                {
-                                    "PotentialId": 511533,
-                                    "Level": 6
-                                },
-                                {
-                                    "PotentialId": 511526,
-                                    "Level": 6
-                                },
-                                {
-                                    "PotentialId": 510722,
-                                    "Level": 1
-                                },
-                                {
-                                    "PotentialId": 510723,
-                                    "Level": 1
-                                },
-                                {
-                                    "PotentialId": 510725,
-                                    "Level": 6
-                                },
-                                {
-                                    "PotentialId": 510733,
-                                    "Level": 1
-                                },
-                                {
-                                    "PotentialId": 510726,
-                                    "Level": 1
-                                }
-                            ],
-                            "Notes": [
-                                {
-                                    "Tid": 90012,
-                                    "Qty": 45
-                                },
-                                {
-                                    "Tid": 90016,
-                                    "Qty": 70
-                                },
-                                {
-                                    "Tid": 90022,
-                                    "Qty": 80
-                                },
-                                {
-                                    "Tid": 90017,
-                                    "Qty": 24
-                                },
-                                {
-                                    "Tid": 90013,
-                                    "Qty": 5
-                                },
-                                {
-                                    "Tid": 90014,
-                                    "Qty": 6
-                                }
-                            ],
-                            "ActiveSecondaryIds": [
-                                4066105,
-                                4066203,
-                                4038105,
-                                4038203,
-                                4039105
-                            ],
-                            "RecordRank": "37",
-                            "BuildCode": "AAAAogAAAHMAAABrzbADbYbBgAAMAGxAAAIA"
                         }
                     ]
                 },
@@ -188985,8 +188985,8 @@
                     ]
                 }
             ],
-            "Total": 129263,
-            "LastRefreshTime": "1796062420",
+            "Total": 129264,
+            "LastRefreshTime": "1796062824",
             "UsageByFloor": {
                 "all": [
                     {
@@ -189540,13 +189540,13 @@
                                 "rank": 112
                             },
                             {
-                                "id": "301621728",
-                                "name": "クリュー (JP)",
+                                "id": "900350893",
+                                "name": "夜鳴 (TW)",
                                 "rank": 113
                             },
                             {
-                                "id": "900350893",
-                                "name": "夜鳴 (TW)",
+                                "id": "301621728",
+                                "name": "クリュー (JP)",
                                 "rank": 114
                             },
                             {
@@ -191968,13 +191968,13 @@
                                 "rank": 112
                             },
                             {
-                                "id": "301621728",
-                                "name": "クリュー (JP)",
+                                "id": "900350893",
+                                "name": "夜鳴 (TW)",
                                 "rank": 113
                             },
                             {
-                                "id": "900350893",
-                                "name": "夜鳴 (TW)",
+                                "id": "301621728",
+                                "name": "クリュー (JP)",
                                 "rank": 114
                             },
                             {
@@ -194386,13 +194386,13 @@
                                 "rank": 112
                             },
                             {
-                                "id": "301621728",
-                                "name": "クリュー (JP)",
+                                "id": "900350893",
+                                "name": "夜鳴 (TW)",
                                 "rank": 113
                             },
                             {
-                                "id": "900350893",
-                                "name": "夜鳴 (TW)",
+                                "id": "301621728",
+                                "name": "クリュー (JP)",
                                 "rank": 114
                             },
                             {
@@ -197373,18 +197373,18 @@
                                 "score": 13938049
                             },
                             {
-                                "id": "301621728",
-                                "name": "クリュー (JP)",
-                                "rank": 113,
-                                "teamScore": -51229,
-                                "score": 13937045
-                            },
-                            {
                                 "id": "900350893",
                                 "name": "夜鳴 (TW)",
+                                "rank": 113,
+                                "teamScore": -51182,
+                                "score": 13937426
+                            },
+                            {
+                                "id": "301621728",
+                                "name": "クリュー (JP)",
                                 "rank": 114,
-                                "teamScore": -51295,
-                                "score": 13936510
+                                "teamScore": -51229,
+                                "score": 13937045
                             },
                             {
                                 "id": "500364531",
@@ -201174,18 +201174,18 @@
                                 "score": 13938049
                             },
                             {
-                                "id": "301621728",
-                                "name": "クリュー (JP)",
-                                "rank": 113,
-                                "teamScore": -51229,
-                                "score": 13937045
-                            },
-                            {
                                 "id": "900350893",
                                 "name": "夜鳴 (TW)",
+                                "rank": 113,
+                                "teamScore": -51182,
+                                "score": 13937426
+                            },
+                            {
+                                "id": "301621728",
+                                "name": "クリュー (JP)",
                                 "rank": 114,
-                                "teamScore": -51295,
-                                "score": 13936510
+                                "teamScore": -51229,
+                                "score": 13937045
                             },
                             {
                                 "id": "500364531",
