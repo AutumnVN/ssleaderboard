@@ -1,15 +1,15 @@
 {
     "bb14": {
-        "Id": "102032283",
-        "NickName": "深渕",
-        "HeadIcon": 11501,
-        "Score": 273758,
-        "Rank": 96,
-        "TitlePrefix": 9,
-        "TitleSuffix": 2,
+        "Id": "100450706",
+        "NickName": "蘑菇",
+        "HeadIcon": 13902,
+        "Score": 728896,
+        "Rank": 43,
+        "TitlePrefix": 59,
+        "TitleSuffix": 60,
         "Teams": [
             {
-                "BuildScore": 11205,
+                "BuildScore": 9840,
                 "Chars": [
                     {
                         "Id": 162,
@@ -24,15 +24,15 @@
                         "Level": 90
                     }
                 ],
-                "LevelScore": 241740,
+                "LevelScore": 450090,
                 "LevelId": 30,
                 "Discs": [
+                    214039,
                     214066,
-                    214051,
-                    214067,
-                    214007,
-                    214020,
-                    214003
+                    214038,
+                    214003,
+                    214005,
+                    214067
                 ],
                 "Potentials": [
                     {
@@ -44,11 +44,19 @@
                         "Level": 1
                     },
                     {
-                        "PotentialId": 516211,
+                        "PotentialId": 516241,
                         "Level": 6
                     },
                     {
-                        "PotentialId": 516205,
+                        "PotentialId": 516212,
+                        "Level": 6
+                    },
+                    {
+                        "PotentialId": 516243,
+                        "Level": 6
+                    },
+                    {
+                        "PotentialId": 516213,
                         "Level": 6
                     },
                     {
@@ -56,20 +64,16 @@
                         "Level": 6
                     },
                     {
-                        "PotentialId": 516241,
+                        "PotentialId": 516205,
                         "Level": 6
                     },
                     {
-                        "PotentialId": 516243,
-                        "Level": 4
-                    },
-                    {
-                        "PotentialId": 516212,
+                        "PotentialId": 516207,
                         "Level": 6
                     },
                     {
-                        "PotentialId": 516213,
-                        "Level": 2
+                        "PotentialId": 516211,
+                        "Level": 6
                     },
                     {
                         "PotentialId": 511521,
@@ -81,7 +85,7 @@
                     },
                     {
                         "PotentialId": 511533,
-                        "Level": 6
+                        "Level": 5
                     },
                     {
                         "PotentialId": 511527,
@@ -89,22 +93,34 @@
                     },
                     {
                         "PotentialId": 511526,
-                        "Level": 6
+                        "Level": 4
                     },
                     {
-                        "PotentialId": 511525,
-                        "Level": 2
-                    },
-                    {
-                        "PotentialId": 510723,
+                        "PotentialId": 511541,
                         "Level": 1
+                    },
+                    {
+                        "PotentialId": 511532,
+                        "Level": 2
                     },
                     {
                         "PotentialId": 510722,
                         "Level": 1
                     },
                     {
+                        "PotentialId": 510723,
+                        "Level": 1
+                    },
+                    {
                         "PotentialId": 510727,
+                        "Level": 3
+                    },
+                    {
+                        "PotentialId": 510730,
+                        "Level": 1
+                    },
+                    {
+                        "PotentialId": 510726,
                         "Level": 3
                     },
                     {
@@ -114,86 +130,80 @@
                     {
                         "PotentialId": 510733,
                         "Level": 3
-                    },
-                    {
-                        "PotentialId": 510742,
-                        "Level": 3
-                    },
-                    {
-                        "PotentialId": 510743,
-                        "Level": 3
                     }
                 ],
                 "Notes": [
                     {
-                        "Tid": 90016,
-                        "Qty": 47
-                    },
-                    {
                         "Tid": 90017,
-                        "Qty": 45
-                    },
-                    {
-                        "Tid": 90012,
-                        "Qty": 45
-                    },
-                    {
-                        "Tid": 90014,
-                        "Qty": 46
+                        "Qty": 39
                     },
                     {
                         "Tid": 90015,
-                        "Qty": 3
+                        "Qty": 18
                     },
                     {
-                        "Tid": 90013,
-                        "Qty": 15
+                        "Tid": 90018,
+                        "Qty": 7
                     },
                     {
                         "Tid": 90022,
-                        "Qty": 45
+                        "Qty": 63
+                    },
+                    {
+                        "Tid": 90016,
+                        "Qty": 53
                     },
                     {
                         "Tid": 90011,
-                        "Qty": 21
+                        "Qty": 5
+                    },
+                    {
+                        "Tid": 90013,
+                        "Qty": 12
+                    },
+                    {
+                        "Tid": 90014,
+                        "Qty": 2
+                    },
+                    {
+                        "Tid": 90012,
+                        "Qty": 9
                     }
                 ],
                 "ActiveSecondaryIds": [
+                    4039103,
+                    4039201,
                     4066103,
-                    4066203,
-                    4051103,
-                    4051203,
-                    4067103,
-                    4067203
+                    4038103
                 ],
-                "RecordRank": "37",
-                "BuildCode": "AAAAogAAAHMAAABrzYADZYTFiAAMAGYYAAYb"
+                "RecordRank": "33",
+                "BuildCode": "AAAAogAAAHMAAABrzbADbYbBCAEKQGbYIAYA"
             },
             {
-                "BuildScore": 9420,
+                "BuildScore": 9960,
                 "Chars": [
                     {
                         "Id": 156,
                         "Level": 90
                     },
                     {
-                        "Id": 161,
+                        "Id": 159,
                         "Level": 90
                     },
                     {
-                        "Id": 116,
-                        "Level": 70
+                        "Id": 149,
+                        "Level": 90
                     }
                 ],
-                "LevelScore": 32018,
+                "LevelScore": 278806,
                 "LevelId": 31,
                 "Discs": [
+                    214042,
                     214037,
-                    214068,
-                    214069,
+                    214052,
                     214023,
-                    213013,
-                    213014
+                    214046,
+                    214003
                 ],
                 "Potentials": [
                     {
@@ -201,12 +211,12 @@
                         "Level": 1
                     },
                     {
-                        "PotentialId": 515601,
+                        "PotentialId": 515603,
                         "Level": 1
                     },
                     {
-                        "PotentialId": 515608,
-                        "Level": 3
+                        "PotentialId": 515606,
+                        "Level": 6
                     },
                     {
                         "PotentialId": 515612,
@@ -214,7 +224,7 @@
                     },
                     {
                         "PotentialId": 515613,
-                        "Level": 5
+                        "Level": 6
                     },
                     {
                         "PotentialId": 515643,
@@ -222,127 +232,115 @@
                     },
                     {
                         "PotentialId": 515610,
-                        "Level": 3
-                    },
-                    {
-                        "PotentialId": 515611,
                         "Level": 2
                     },
                     {
-                        "PotentialId": 516121,
+                        "PotentialId": 515921,
                         "Level": 1
                     },
                     {
-                        "PotentialId": 516122,
+                        "PotentialId": 515924,
                         "Level": 1
                     },
                     {
-                        "PotentialId": 516126,
+                        "PotentialId": 515926,
                         "Level": 6
                     },
                     {
-                        "PotentialId": 516127,
+                        "PotentialId": 515929,
                         "Level": 6
                     },
                     {
-                        "PotentialId": 516125,
+                        "PotentialId": 515942,
                         "Level": 6
                     },
                     {
-                        "PotentialId": 516133,
+                        "PotentialId": 515933,
                         "Level": 6
                     },
                     {
-                        "PotentialId": 516130,
-                        "Level": 3
-                    },
-                    {
-                        "PotentialId": 511624,
+                        "PotentialId": 514922,
                         "Level": 1
                     },
                     {
-                        "PotentialId": 511621,
+                        "PotentialId": 514923,
                         "Level": 1
                     },
                     {
-                        "PotentialId": 511633,
+                        "PotentialId": 514932,
                         "Level": 6
                     },
                     {
-                        "PotentialId": 511627,
+                        "PotentialId": 514933,
+                        "Level": 6
+                    },
+                    {
+                        "PotentialId": 514930,
                         "Level": 2
                     },
                     {
-                        "PotentialId": 511629,
-                        "Level": 1
-                    },
-                    {
-                        "PotentialId": 511631,
-                        "Level": 3
-                    },
-                    {
-                        "PotentialId": 511630,
-                        "Level": 3
+                        "PotentialId": 514931,
+                        "Level": 6
                     }
                 ],
                 "Notes": [
                     {
                         "Tid": 90012,
-                        "Qty": 37
+                        "Qty": 18
                     },
                     {
                         "Tid": 90014,
-                        "Qty": 17
-                    },
-                    {
-                        "Tid": 90011,
-                        "Qty": 9
+                        "Qty": 16
                     },
                     {
                         "Tid": 90017,
-                        "Qty": 7
-                    },
-                    {
-                        "Tid": 90013,
-                        "Qty": 6
-                    },
-                    {
-                        "Tid": 90021,
-                        "Qty": 30
+                        "Qty": 41
                     },
                     {
                         "Tid": 90015,
-                        "Qty": 62
+                        "Qty": 27
+                    },
+                    {
+                        "Tid": 90021,
+                        "Qty": 49
+                    },
+                    {
+                        "Tid": 90011,
+                        "Qty": 20
                     },
                     {
                         "Tid": 90016,
-                        "Qty": 32
+                        "Qty": 50
+                    },
+                    {
+                        "Tid": 90013,
+                        "Qty": 3
                     }
                 ],
                 "ActiveSecondaryIds": [
-                    4037102,
-                    4037202,
-                    4068102,
-                    4068202,
-                    4069102,
-                    4069202
+                    4042103,
+                    4042201,
+                    4037103,
+                    4037201,
+                    4052103,
+                    4052201
                 ],
-                "RecordRank": "32",
-                "BuildCode": "AAAAnAAAAKEAAAB0wAMKvATNsGAMAJAQbBwA"
+                "RecordRank": "33",
+                "BuildCode": "AAAAnAAAAJ8AAACVYYADLASRgABsMGAAWwwA"
             }
         ],
         "Honors": [
             {
-                "Id": 112115,
-                "AffinityLV": 25
-            },
-            {
-                "Id": 112162,
+                "Id": 112139,
                 "AffinityLV": 26
             },
             {
-                "Id": 112161,
-                "AffinityLV": 18
+                "Id": 112144,
+                "AffinityLV": 33
+            },
+            {
+                "Id": 112155,
+                "AffinityLV": 33
             }
         ]
     }
