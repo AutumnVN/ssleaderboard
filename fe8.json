@@ -1,14 +1,14 @@
 {
     "region": {
         "en": {
-            "LastRefreshTime": "1796004056",
+            "LastRefreshTime": "1796004656",
             "Self": {
                 "Id": "701427440",
                 "NickName": "AutumnVN",
                 "WorldClass": 50,
                 "HeadIcon": 15602,
                 "Score": 8800421,
-                "Rank": 2699,
+                "Rank": 2704,
                 "TitlePrefix": 57,
                 "TitleSuffix": 58,
                 "Honors": [
@@ -13185,22 +13185,15 @@
                     "Id": "706304361",
                     "NickName": "Yuu",
                     "WorldClass": 1,
-                    "HeadIcon": 1310012,
+                    "HeadIcon": 102,
                     "Score": 13672361,
                     "Rank": 77,
                     "TitlePrefix": 1,
-                    "TitleSuffix": 22,
+                    "TitleSuffix": 58,
                     "Honors": [
-                        {
-                            "Id": 116017
-                        },
-                        {
-                            "Id": 140001,
-                            "AffinityLV": 8
-                        },
-                        {
-                            "Id": 114006
-                        }
+                        {},
+                        {},
+                        {}
                     ],
                     "Teams": [
                         {
@@ -17387,7 +17380,7 @@
                     ]
                 }
             ],
-            "Total": 27698,
+            "Total": 27706,
             "UsageByFloor": {
                 "all": [
                     {
@@ -21239,7 +21232,7 @@
             }
         },
         "jp": {
-            "LastRefreshTime": "1796004177",
+            "LastRefreshTime": "1796004777",
             "Self": {},
             "Rank": [
                 {
@@ -38366,7 +38359,7 @@
                     ]
                 }
             ],
-            "Total": 40089,
+            "Total": 40098,
             "UsageByFloor": {
                 "all": [
                     {
@@ -41894,7 +41887,7 @@
             }
         },
         "kr": {
-            "LastRefreshTime": "1796004071",
+            "LastRefreshTime": "1796004671",
             "Self": {},
             "Rank": [
                 {
@@ -56721,12 +56714,173 @@
                     ]
                 },
                 {
+                    "Id": "509370131",
+                    "NickName": "리카즈",
+                    "WorldClass": 1,
+                    "HeadIcon": 1310011,
+                    "Score": 13755678,
+                    "Rank": 88,
+                    "TitlePrefix": 11,
+                    "TitleSuffix": 30,
+                    "Honors": [
+                        {
+                            "Id": 112145,
+                            "AffinityLV": 42
+                        },
+                        {
+                            "Id": 117061
+                        },
+                        {
+                            "Id": 118031
+                        }
+                    ],
+                    "Teams": [
+                        {
+                            "Chars": [
+                                {
+                                    "Id": 162,
+                                    "Level": 90
+                                },
+                                {
+                                    "Id": 115,
+                                    "Level": 90
+                                },
+                                {
+                                    "Id": 107,
+                                    "Level": 90
+                                }
+                            ],
+                            "BuildScore": 10260,
+                            "Damage": 294346008,
+                            "Time": 73620,
+                            "Discs": [
+                                214066,
+                                214039,
+                                214038,
+                                214067,
+                                214007,
+                                214030
+                            ],
+                            "Potentials": [
+                                {
+                                    "PotentialId": 516201,
+                                    "Level": 1
+                                },
+                                {
+                                    "PotentialId": 516202,
+                                    "Level": 1
+                                },
+                                {
+                                    "PotentialId": 516206,
+                                    "Level": 6
+                                },
+                                {
+                                    "PotentialId": 516212,
+                                    "Level": 6
+                                },
+                                {
+                                    "PotentialId": 516207,
+                                    "Level": 6
+                                },
+                                {
+                                    "PotentialId": 516205,
+                                    "Level": 6
+                                },
+                                {
+                                    "PotentialId": 516211,
+                                    "Level": 6
+                                },
+                                {
+                                    "PotentialId": 516241,
+                                    "Level": 6
+                                },
+                                {
+                                    "PotentialId": 516243,
+                                    "Level": 6
+                                },
+                                {
+                                    "PotentialId": 516213,
+                                    "Level": 5
+                                },
+                                {
+                                    "PotentialId": 511522,
+                                    "Level": 1
+                                },
+                                {
+                                    "PotentialId": 511521,
+                                    "Level": 1
+                                },
+                                {
+                                    "PotentialId": 511533,
+                                    "Level": 6
+                                },
+                                {
+                                    "PotentialId": 511526,
+                                    "Level": 6
+                                },
+                                {
+                                    "PotentialId": 511525,
+                                    "Level": 1
+                                },
+                                {
+                                    "PotentialId": 510722,
+                                    "Level": 1
+                                },
+                                {
+                                    "PotentialId": 510723,
+                                    "Level": 1
+                                },
+                                {
+                                    "PotentialId": 510726,
+                                    "Level": 1
+                                },
+                                {
+                                    "PotentialId": 510725,
+                                    "Level": 6
+                                }
+                            ],
+                            "Notes": [
+                                {
+                                    "Tid": 90022,
+                                    "Qty": 55
+                                },
+                                {
+                                    "Tid": 90016,
+                                    "Qty": 55
+                                },
+                                {
+                                    "Tid": 90017,
+                                    "Qty": 30
+                                },
+                                {
+                                    "Tid": 90012,
+                                    "Qty": 30
+                                },
+                                {
+                                    "Tid": 90015,
+                                    "Qty": 30
+                                }
+                            ],
+                            "ActiveSecondaryIds": [
+                                4066104,
+                                4066202,
+                                4039104,
+                                4039202,
+                                4038104,
+                                4038202
+                            ],
+                            "RecordRank": "34",
+                            "BuildCode": "AAAAogAAAHMAAABrzbADa4bDgAAMAGxAAAAA"
+                        }
+                    ]
+                },
+                {
                     "Id": "501049360",
                     "NickName": "마왕",
                     "WorldClass": 1,
                     "HeadIcon": 16202,
                     "Score": 13754981,
-                    "Rank": 88,
+                    "Rank": 89,
                     "TitlePrefix": 57,
                     "TitleSuffix": 58,
                     "Honors": [
@@ -56901,7 +57055,7 @@
                     "WorldClass": 1,
                     "HeadIcon": 14403,
                     "Score": 13753628,
-                    "Rank": 89,
+                    "Rank": 90,
                     "TitlePrefix": 3,
                     "TitleSuffix": 2,
                     "Honors": [
@@ -57069,7 +57223,7 @@
                     "WorldClass": 1,
                     "HeadIcon": 13403,
                     "Score": 13751369,
-                    "Rank": 90,
+                    "Rank": 91,
                     "TitlePrefix": 9,
                     "TitleSuffix": 52,
                     "Honors": [
@@ -57251,7 +57405,7 @@
                     "WorldClass": 1,
                     "HeadIcon": 14404,
                     "Score": 13750672,
-                    "Rank": 91,
+                    "Rank": 92,
                     "TitlePrefix": 23,
                     "TitleSuffix": 36,
                     "Honors": [
@@ -57428,7 +57582,7 @@
                     "WorldClass": 1,
                     "HeadIcon": 16101,
                     "Score": 13750388,
-                    "Rank": 92,
+                    "Rank": 93,
                     "TitlePrefix": 51,
                     "TitleSuffix": 2,
                     "Honors": [
@@ -57588,7 +57742,7 @@
                     "WorldClass": 1,
                     "HeadIcon": 14404,
                     "Score": 13749773,
-                    "Rank": 93,
+                    "Rank": 94,
                     "TitlePrefix": 41,
                     "TitleSuffix": 54,
                     "Honors": [
@@ -57761,7 +57915,7 @@
                     "WorldClass": 1,
                     "HeadIcon": 10303,
                     "Score": 13749230,
-                    "Rank": 94,
+                    "Rank": 95,
                     "TitlePrefix": 51,
                     "TitleSuffix": 54,
                     "Honors": [
@@ -57938,7 +58092,7 @@
                     "WorldClass": 1,
                     "HeadIcon": 1310011,
                     "Score": 13745642,
-                    "Rank": 95,
+                    "Rank": 96,
                     "TitlePrefix": 21,
                     "TitleSuffix": 44,
                     "Honors": [
@@ -58123,7 +58277,7 @@
                     "WorldClass": 1,
                     "HeadIcon": 1310011,
                     "Score": 13743568,
-                    "Rank": 96,
+                    "Rank": 97,
                     "TitlePrefix": 29,
                     "TitleSuffix": 26,
                     "Honors": [
@@ -58293,7 +58447,7 @@
                     "WorldClass": 1,
                     "HeadIcon": 10301,
                     "Score": 13740952,
-                    "Rank": 97,
+                    "Rank": 98,
                     "TitlePrefix": 3,
                     "TitleSuffix": 2,
                     "Honors": [
@@ -58471,7 +58625,7 @@
                     "WorldClass": 1,
                     "HeadIcon": 11501,
                     "Score": 13740304,
-                    "Rank": 98,
+                    "Rank": 99,
                     "TitlePrefix": 57,
                     "TitleSuffix": 58,
                     "Honors": [
@@ -58645,7 +58799,7 @@
                     "WorldClass": 1,
                     "HeadIcon": 130007,
                     "Score": 13738368,
-                    "Rank": 99,
+                    "Rank": 100,
                     "TitlePrefix": 13,
                     "TitleSuffix": 38,
                     "Honors": [
@@ -58816,180 +58970,9 @@
                             "BuildCode": "AAAAogAAAHMAAABrzbADUYbBgAGMAKwCAAQC"
                         }
                     ]
-                },
-                {
-                    "Id": "500921046",
-                    "NickName": "쿠미코",
-                    "WorldClass": 1,
-                    "HeadIcon": 16202,
-                    "Score": 13735744,
-                    "Rank": 100,
-                    "TitlePrefix": 5,
-                    "TitleSuffix": 4,
-                    "Honors": [
-                        {
-                            "Id": 140001,
-                            "AffinityLV": 8
-                        },
-                        {
-                            "Id": 112144,
-                            "AffinityLV": 29
-                        },
-                        {
-                            "Id": 112155,
-                            "AffinityLV": 29
-                        }
-                    ],
-                    "Teams": [
-                        {
-                            "Chars": [
-                                {
-                                    "Id": 162,
-                                    "Level": 90
-                                },
-                                {
-                                    "Id": 115,
-                                    "Level": 90
-                                },
-                                {
-                                    "Id": 107,
-                                    "Level": 90
-                                }
-                            ],
-                            "BuildScore": 10095,
-                            "Damage": 294346008,
-                            "Time": 76081,
-                            "Discs": [
-                                214066,
-                                214039,
-                                214038,
-                                214067,
-                                214005,
-                                214010
-                            ],
-                            "Potentials": [
-                                {
-                                    "PotentialId": 516201,
-                                    "Level": 1
-                                },
-                                {
-                                    "PotentialId": 516202,
-                                    "Level": 1
-                                },
-                                {
-                                    "PotentialId": 516205,
-                                    "Level": 6
-                                },
-                                {
-                                    "PotentialId": 516206,
-                                    "Level": 6
-                                },
-                                {
-                                    "PotentialId": 516207,
-                                    "Level": 6
-                                },
-                                {
-                                    "PotentialId": 516212,
-                                    "Level": 6
-                                },
-                                {
-                                    "PotentialId": 516243,
-                                    "Level": 6
-                                },
-                                {
-                                    "PotentialId": 516241,
-                                    "Level": 6
-                                },
-                                {
-                                    "PotentialId": 516211,
-                                    "Level": 1
-                                },
-                                {
-                                    "PotentialId": 511522,
-                                    "Level": 1
-                                },
-                                {
-                                    "PotentialId": 511521,
-                                    "Level": 1
-                                },
-                                {
-                                    "PotentialId": 511533,
-                                    "Level": 6
-                                },
-                                {
-                                    "PotentialId": 511525,
-                                    "Level": 6
-                                },
-                                {
-                                    "PotentialId": 511527,
-                                    "Level": 2
-                                },
-                                {
-                                    "PotentialId": 511526,
-                                    "Level": 6
-                                },
-                                {
-                                    "PotentialId": 510723,
-                                    "Level": 1
-                                },
-                                {
-                                    "PotentialId": 510722,
-                                    "Level": 1
-                                },
-                                {
-                                    "PotentialId": 510727,
-                                    "Level": 1
-                                },
-                                {
-                                    "PotentialId": 510725,
-                                    "Level": 6
-                                },
-                                {
-                                    "PotentialId": 510728,
-                                    "Level": 1
-                                }
-                            ],
-                            "Notes": [
-                                {
-                                    "Tid": 90022,
-                                    "Qty": 57
-                                },
-                                {
-                                    "Tid": 90016,
-                                    "Qty": 55
-                                },
-                                {
-                                    "Tid": 90017,
-                                    "Qty": 30
-                                },
-                                {
-                                    "Tid": 90014,
-                                    "Qty": 18
-                                },
-                                {
-                                    "Tid": 90015,
-                                    "Qty": 15
-                                },
-                                {
-                                    "Tid": 90012,
-                                    "Qty": 30
-                                }
-                            ],
-                            "ActiveSecondaryIds": [
-                                4066104,
-                                4066202,
-                                4039104,
-                                4039201,
-                                4038104,
-                                4038202
-                            ],
-                            "RecordRank": "34",
-                            "BuildCode": "AAAAogAAAHMAAABrzbAA4YbNkAAMAGwJAAAA"
-                        }
-                    ]
                 }
             ],
-            "Total": 9486,
+            "Total": 9489,
             "UsageByFloor": {
                 "all": [
                     {
@@ -59418,68 +59401,68 @@
                                 "rank": 87
                             },
                             {
+                                "id": "509370131",
+                                "name": "리카즈",
+                                "rank": 88
+                            },
+                            {
                                 "id": "501049360",
                                 "name": "마왕",
-                                "rank": 88
+                                "rank": 89
                             },
                             {
                                 "id": "500393953",
                                 "name": "로렐라이",
-                                "rank": 89
+                                "rank": 90
                             },
                             {
                                 "id": "500852835",
                                 "name": "이잉",
-                                "rank": 90
+                                "rank": 91
                             },
                             {
                                 "id": "500500134",
                                 "name": "레반틴",
-                                "rank": 91
+                                "rank": 92
                             },
                             {
                                 "id": "500634669",
                                 "name": "마왕",
-                                "rank": 92
+                                "rank": 93
                             },
                             {
                                 "id": "500371991",
                                 "name": "마커스밀러",
-                                "rank": 93
+                                "rank": 94
                             },
                             {
                                 "id": "500736331",
                                 "name": "랑기리",
-                                "rank": 94
+                                "rank": 95
                             },
                             {
                                 "id": "501225828",
                                 "name": "오더풀스윗드림",
-                                "rank": 95
+                                "rank": 96
                             },
                             {
                                 "id": "509842611",
                                 "name": "라임이",
-                                "rank": 96
+                                "rank": 97
                             },
                             {
                                 "id": "503156899",
                                 "name": "히헤호",
-                                "rank": 97
+                                "rank": 98
                             },
                             {
                                 "id": "500358774",
                                 "name": "지엘",
-                                "rank": 98
+                                "rank": 99
                             },
                             {
                                 "id": "502887366",
                                 "name": "라무",
-                                "rank": 99
-                            },
-                            {
-                                "id": "500921046",
-                                "name": "쿠미코",
                                 "rank": 100
                             }
                         ],
@@ -59911,68 +59894,68 @@
                                 "rank": 87
                             },
                             {
+                                "id": "509370131",
+                                "name": "리카즈",
+                                "rank": 88
+                            },
+                            {
                                 "id": "501049360",
                                 "name": "마왕",
-                                "rank": 88
+                                "rank": 89
                             },
                             {
                                 "id": "500393953",
                                 "name": "로렐라이",
-                                "rank": 89
+                                "rank": 90
                             },
                             {
                                 "id": "500852835",
                                 "name": "이잉",
-                                "rank": 90
+                                "rank": 91
                             },
                             {
                                 "id": "500500134",
                                 "name": "레반틴",
-                                "rank": 91
+                                "rank": 92
                             },
                             {
                                 "id": "500634669",
                                 "name": "마왕",
-                                "rank": 92
+                                "rank": 93
                             },
                             {
                                 "id": "500371991",
                                 "name": "마커스밀러",
-                                "rank": 93
+                                "rank": 94
                             },
                             {
                                 "id": "500736331",
                                 "name": "랑기리",
-                                "rank": 94
+                                "rank": 95
                             },
                             {
                                 "id": "501225828",
                                 "name": "오더풀스윗드림",
-                                "rank": 95
+                                "rank": 96
                             },
                             {
                                 "id": "509842611",
                                 "name": "라임이",
-                                "rank": 96
+                                "rank": 97
                             },
                             {
                                 "id": "503156899",
                                 "name": "히헤호",
-                                "rank": 97
+                                "rank": 98
                             },
                             {
                                 "id": "500358774",
                                 "name": "지엘",
-                                "rank": 98
+                                "rank": 99
                             },
                             {
                                 "id": "502887366",
                                 "name": "라무",
-                                "rank": 99
-                            },
-                            {
-                                "id": "500921046",
-                                "name": "쿠미코",
                                 "rank": 100
                             }
                         ],
@@ -60404,68 +60387,68 @@
                                 "rank": 87
                             },
                             {
+                                "id": "509370131",
+                                "name": "리카즈",
+                                "rank": 88
+                            },
+                            {
                                 "id": "501049360",
                                 "name": "마왕",
-                                "rank": 88
+                                "rank": 89
                             },
                             {
                                 "id": "500393953",
                                 "name": "로렐라이",
-                                "rank": 89
+                                "rank": 90
                             },
                             {
                                 "id": "500852835",
                                 "name": "이잉",
-                                "rank": 90
+                                "rank": 91
                             },
                             {
                                 "id": "500500134",
                                 "name": "레반틴",
-                                "rank": 91
+                                "rank": 92
                             },
                             {
                                 "id": "500634669",
                                 "name": "마왕",
-                                "rank": 92
+                                "rank": 93
                             },
                             {
                                 "id": "500371991",
                                 "name": "마커스밀러",
-                                "rank": 93
+                                "rank": 94
                             },
                             {
                                 "id": "500736331",
                                 "name": "랑기리",
-                                "rank": 94
+                                "rank": 95
                             },
                             {
                                 "id": "501225828",
                                 "name": "오더풀스윗드림",
-                                "rank": 95
+                                "rank": 96
                             },
                             {
                                 "id": "509842611",
                                 "name": "라임이",
-                                "rank": 96
+                                "rank": 97
                             },
                             {
                                 "id": "503156899",
                                 "name": "히헤호",
-                                "rank": 97
+                                "rank": 98
                             },
                             {
                                 "id": "500358774",
                                 "name": "지엘",
-                                "rank": 98
+                                "rank": 99
                             },
                             {
                                 "id": "502887366",
                                 "name": "라무",
-                                "rank": 99
-                            },
-                            {
-                                "id": "500921046",
-                                "name": "쿠미코",
                                 "rank": 100
                             }
                         ],
@@ -61152,95 +61135,95 @@
                                 "score": 13758594
                             },
                             {
+                                "id": "509370131",
+                                "name": "리카즈",
+                                "rank": 88,
+                                "teamScore": -73620,
+                                "score": 13755678
+                            },
+                            {
                                 "id": "501049360",
                                 "name": "마왕",
-                                "rank": 88,
+                                "rank": 89,
                                 "teamScore": -73706,
                                 "score": 13754981
                             },
                             {
                                 "id": "500393953",
                                 "name": "로렐라이",
-                                "rank": 89,
+                                "rank": 90,
                                 "teamScore": -73873,
                                 "score": 13753628
                             },
                             {
                                 "id": "500852835",
                                 "name": "이잉",
-                                "rank": 90,
+                                "rank": 91,
                                 "teamScore": -74152,
                                 "score": 13751369
                             },
                             {
                                 "id": "500500134",
                                 "name": "레반틴",
-                                "rank": 91,
+                                "rank": 92,
                                 "teamScore": -74238,
                                 "score": 13750672
                             },
                             {
                                 "id": "500634669",
                                 "name": "마왕",
-                                "rank": 92,
+                                "rank": 93,
                                 "teamScore": -74273,
                                 "score": 13750388
                             },
                             {
                                 "id": "500371991",
                                 "name": "마커스밀러",
-                                "rank": 93,
+                                "rank": 94,
                                 "teamScore": -74349,
                                 "score": 13749773
                             },
                             {
                                 "id": "500736331",
                                 "name": "랑기리",
-                                "rank": 94,
+                                "rank": 95,
                                 "teamScore": -74416,
                                 "score": 13749230
                             },
                             {
                                 "id": "501225828",
                                 "name": "오더풀스윗드림",
-                                "rank": 95,
+                                "rank": 96,
                                 "teamScore": -74859,
                                 "score": 13745642
                             },
                             {
                                 "id": "509842611",
                                 "name": "라임이",
-                                "rank": 96,
+                                "rank": 97,
                                 "teamScore": -75115,
                                 "score": 13743568
                             },
                             {
                                 "id": "503156899",
                                 "name": "히헤호",
-                                "rank": 97,
+                                "rank": 98,
                                 "teamScore": -75438,
                                 "score": 13740952
                             },
                             {
                                 "id": "500358774",
                                 "name": "지엘",
-                                "rank": 98,
+                                "rank": 99,
                                 "teamScore": -75518,
                                 "score": 13740304
                             },
                             {
                                 "id": "502887366",
                                 "name": "라무",
-                                "rank": 99,
+                                "rank": 100,
                                 "teamScore": -75757,
                                 "score": 13738368
-                            },
-                            {
-                                "id": "500921046",
-                                "name": "쿠미코",
-                                "rank": 100,
-                                "teamScore": -76081,
-                                "score": 13735744
                             }
                         ],
                         "topUser": {
@@ -61940,95 +61923,95 @@
                                 "score": 13758594
                             },
                             {
+                                "id": "509370131",
+                                "name": "리카즈",
+                                "rank": 88,
+                                "teamScore": -73620,
+                                "score": 13755678
+                            },
+                            {
                                 "id": "501049360",
                                 "name": "마왕",
-                                "rank": 88,
+                                "rank": 89,
                                 "teamScore": -73706,
                                 "score": 13754981
                             },
                             {
                                 "id": "500393953",
                                 "name": "로렐라이",
-                                "rank": 89,
+                                "rank": 90,
                                 "teamScore": -73873,
                                 "score": 13753628
                             },
                             {
                                 "id": "500852835",
                                 "name": "이잉",
-                                "rank": 90,
+                                "rank": 91,
                                 "teamScore": -74152,
                                 "score": 13751369
                             },
                             {
                                 "id": "500500134",
                                 "name": "레반틴",
-                                "rank": 91,
+                                "rank": 92,
                                 "teamScore": -74238,
                                 "score": 13750672
                             },
                             {
                                 "id": "500634669",
                                 "name": "마왕",
-                                "rank": 92,
+                                "rank": 93,
                                 "teamScore": -74273,
                                 "score": 13750388
                             },
                             {
                                 "id": "500371991",
                                 "name": "마커스밀러",
-                                "rank": 93,
+                                "rank": 94,
                                 "teamScore": -74349,
                                 "score": 13749773
                             },
                             {
                                 "id": "500736331",
                                 "name": "랑기리",
-                                "rank": 94,
+                                "rank": 95,
                                 "teamScore": -74416,
                                 "score": 13749230
                             },
                             {
                                 "id": "501225828",
                                 "name": "오더풀스윗드림",
-                                "rank": 95,
+                                "rank": 96,
                                 "teamScore": -74859,
                                 "score": 13745642
                             },
                             {
                                 "id": "509842611",
                                 "name": "라임이",
-                                "rank": 96,
+                                "rank": 97,
                                 "teamScore": -75115,
                                 "score": 13743568
                             },
                             {
                                 "id": "503156899",
                                 "name": "히헤호",
-                                "rank": 97,
+                                "rank": 98,
                                 "teamScore": -75438,
                                 "score": 13740952
                             },
                             {
                                 "id": "500358774",
                                 "name": "지엘",
-                                "rank": 98,
+                                "rank": 99,
                                 "teamScore": -75518,
                                 "score": 13740304
                             },
                             {
                                 "id": "502887366",
                                 "name": "라무",
-                                "rank": 99,
+                                "rank": 100,
                                 "teamScore": -75757,
                                 "score": 13738368
-                            },
-                            {
-                                "id": "500921046",
-                                "name": "쿠미코",
-                                "rank": 100,
-                                "teamScore": -76081,
-                                "score": 13735744
                             }
                         ],
                         "topUser": {
@@ -62059,19 +62042,19 @@
                                 "p511525": 71,
                                 "p516211": 68,
                                 "p510733": 64,
-                                "p511527": 63,
-                                "p510727": 42,
-                                "p516213": 36,
+                                "p511527": 62,
+                                "p510727": 41,
+                                "p516213": 37,
                                 "p510729": 28,
                                 "p510721": 27,
                                 "p510730": 25,
-                                "p510726": 23,
+                                "p510726": 24,
                                 "p510742": 20,
                                 "p510741": 8,
                                 "p510743": 8,
-                                "p510728": 8,
                                 "p511531": 7,
                                 "p511529": 7,
+                                "p510728": 7,
                                 "p511530": 5,
                                 "p511532": 3,
                                 "p511541": 2,
@@ -62089,9 +62072,9 @@
                                 "p516207": 95,
                                 "p511526": 95,
                                 "p516212": 88,
-                                "p516211": 59,
-                                "p516213": 24,
-                                "p511525": 22,
+                                "p516211": 60,
+                                "p516213": 25,
+                                "p511525": 21,
                                 "p510733": 21,
                                 "p510730": 8,
                                 "p510726": 6,
@@ -62109,21 +62092,21 @@
                                 "p511521": 97,
                                 "p510723": 91,
                                 "p510722": 76,
-                                "p511527": 59,
-                                "p511525": 49,
+                                "p511527": 58,
+                                "p511525": 50,
                                 "p510733": 43,
-                                "p510727": 41,
+                                "p510727": 40,
                                 "p510721": 27,
                                 "p510729": 22,
                                 "p510742": 19,
+                                "p510726": 18,
                                 "p510730": 17,
-                                "p510726": 17,
                                 "p516213": 12,
-                                "p516211": 9,
                                 "p510741": 8,
+                                "p516211": 8,
                                 "p510743": 8,
-                                "p510728": 8,
                                 "p511531": 7,
+                                "p510728": 7,
                                 "p511529": 6,
                                 "p511530": 5,
                                 "p511532": 3,
@@ -62140,13 +62123,13 @@
                                 "d214066": 97,
                                 "d214038": 97,
                                 "d214067": 90,
-                                "d214030": 83,
+                                "d214030": 84,
                                 "d214039": 75,
                                 "d214051": 51,
-                                "d214005": 50,
+                                "d214005": 49,
                                 "d214020": 18,
-                                "d214007": 12,
-                                "d214010": 8,
+                                "d214007": 13,
+                                "d214010": 7,
                                 "d214003": 1
                             },
                             "main": {
@@ -62157,13 +62140,13 @@
                                 "d214051": 1
                             },
                             "support": {
-                                "d214030": 83,
+                                "d214030": 84,
                                 "d214067": 67,
                                 "d214051": 50,
-                                "d214005": 50,
+                                "d214005": 49,
                                 "d214020": 18,
-                                "d214007": 12,
-                                "d214010": 8,
+                                "d214007": 13,
+                                "d214010": 7,
                                 "d214039": 2,
                                 "d214003": 1
                             }
@@ -83324,7 +83307,7 @@
             }
         },
         "cn": {
-            "LastRefreshTime": "1796003524",
+            "LastRefreshTime": "1796004124",
             "Self": {},
             "Rank": [
                 {
@@ -100222,7 +100205,7 @@
                     ]
                 }
             ],
-            "Total": 36961,
+            "Total": 36971,
             "UsageByFloor": {
                 "all": [
                     {
@@ -162730,12 +162713,173 @@
                     ]
                 },
                 {
+                    "Id": "509370131",
+                    "NickName": "리카즈 (KR)",
+                    "WorldClass": 1,
+                    "HeadIcon": 1310011,
+                    "Score": 13755678,
+                    "Rank": 346,
+                    "TitlePrefix": 11,
+                    "TitleSuffix": 30,
+                    "Honors": [
+                        {
+                            "Id": 112145,
+                            "AffinityLV": 42
+                        },
+                        {
+                            "Id": 117061
+                        },
+                        {
+                            "Id": 118031
+                        }
+                    ],
+                    "Teams": [
+                        {
+                            "Chars": [
+                                {
+                                    "Id": 162,
+                                    "Level": 90
+                                },
+                                {
+                                    "Id": 115,
+                                    "Level": 90
+                                },
+                                {
+                                    "Id": 107,
+                                    "Level": 90
+                                }
+                            ],
+                            "BuildScore": 10260,
+                            "Damage": 294346008,
+                            "Time": 73620,
+                            "Discs": [
+                                214066,
+                                214039,
+                                214038,
+                                214067,
+                                214007,
+                                214030
+                            ],
+                            "Potentials": [
+                                {
+                                    "PotentialId": 516201,
+                                    "Level": 1
+                                },
+                                {
+                                    "PotentialId": 516202,
+                                    "Level": 1
+                                },
+                                {
+                                    "PotentialId": 516206,
+                                    "Level": 6
+                                },
+                                {
+                                    "PotentialId": 516212,
+                                    "Level": 6
+                                },
+                                {
+                                    "PotentialId": 516207,
+                                    "Level": 6
+                                },
+                                {
+                                    "PotentialId": 516205,
+                                    "Level": 6
+                                },
+                                {
+                                    "PotentialId": 516211,
+                                    "Level": 6
+                                },
+                                {
+                                    "PotentialId": 516241,
+                                    "Level": 6
+                                },
+                                {
+                                    "PotentialId": 516243,
+                                    "Level": 6
+                                },
+                                {
+                                    "PotentialId": 516213,
+                                    "Level": 5
+                                },
+                                {
+                                    "PotentialId": 511522,
+                                    "Level": 1
+                                },
+                                {
+                                    "PotentialId": 511521,
+                                    "Level": 1
+                                },
+                                {
+                                    "PotentialId": 511533,
+                                    "Level": 6
+                                },
+                                {
+                                    "PotentialId": 511526,
+                                    "Level": 6
+                                },
+                                {
+                                    "PotentialId": 511525,
+                                    "Level": 1
+                                },
+                                {
+                                    "PotentialId": 510722,
+                                    "Level": 1
+                                },
+                                {
+                                    "PotentialId": 510723,
+                                    "Level": 1
+                                },
+                                {
+                                    "PotentialId": 510726,
+                                    "Level": 1
+                                },
+                                {
+                                    "PotentialId": 510725,
+                                    "Level": 6
+                                }
+                            ],
+                            "Notes": [
+                                {
+                                    "Tid": 90022,
+                                    "Qty": 55
+                                },
+                                {
+                                    "Tid": 90016,
+                                    "Qty": 55
+                                },
+                                {
+                                    "Tid": 90017,
+                                    "Qty": 30
+                                },
+                                {
+                                    "Tid": 90012,
+                                    "Qty": 30
+                                },
+                                {
+                                    "Tid": 90015,
+                                    "Qty": 30
+                                }
+                            ],
+                            "ActiveSecondaryIds": [
+                                4066104,
+                                4066202,
+                                4039104,
+                                4039202,
+                                4038104,
+                                4038202
+                            ],
+                            "RecordRank": "34",
+                            "BuildCode": "AAAAogAAAHMAAABrzbADa4bDgAAMAGxAAAAA"
+                        }
+                    ]
+                },
+                {
                     "Id": "501049360",
                     "NickName": "마왕 (KR)",
                     "WorldClass": 1,
                     "HeadIcon": 16202,
                     "Score": 13754981,
-                    "Rank": 346,
+                    "Rank": 347,
                     "TitlePrefix": 57,
                     "TitleSuffix": 58,
                     "Honors": [
@@ -162910,7 +163054,7 @@
                     "WorldClass": 1,
                     "HeadIcon": 14703,
                     "Score": 13754438,
-                    "Rank": 347,
+                    "Rank": 348,
                     "TitlePrefix": 5,
                     "TitleSuffix": 14,
                     "Honors": [
@@ -163097,7 +163241,7 @@
                     "WorldClass": 1,
                     "HeadIcon": 13403,
                     "Score": 13754090,
-                    "Rank": 348,
+                    "Rank": 349,
                     "TitlePrefix": 43,
                     "TitleSuffix": 52,
                     "Honors": [
@@ -163269,7 +163413,7 @@
                     "WorldClass": 1,
                     "HeadIcon": 14502,
                     "Score": 13754009,
-                    "Rank": 349,
+                    "Rank": 350,
                     "TitlePrefix": 45,
                     "TitleSuffix": 52,
                     "Honors": [
@@ -163448,7 +163592,7 @@
                     "WorldClass": 1,
                     "HeadIcon": 130013,
                     "Score": 13753742,
-                    "Rank": 350,
+                    "Rank": 351,
                     "TitlePrefix": 21,
                     "TitleSuffix": 58,
                     "Honors": [
@@ -163627,7 +163771,7 @@
                     "WorldClass": 1,
                     "HeadIcon": 14403,
                     "Score": 13753628,
-                    "Rank": 351,
+                    "Rank": 352,
                     "TitlePrefix": 3,
                     "TitleSuffix": 2,
                     "Honors": [
@@ -163795,7 +163939,7 @@
                     "WorldClass": 1,
                     "HeadIcon": 1310011,
                     "Score": 13753361,
-                    "Rank": 352,
+                    "Rank": 353,
                     "TitlePrefix": 3,
                     "TitleSuffix": 2,
                     "Honors": [
@@ -163950,7 +164094,7 @@
                     "WorldClass": 1,
                     "HeadIcon": 130002,
                     "Score": 13752551,
-                    "Rank": 353,
+                    "Rank": 354,
                     "TitlePrefix": 51,
                     "TitleSuffix": 10,
                     "Honors": [
@@ -164132,7 +164276,7 @@
                     "WorldClass": 1,
                     "HeadIcon": 130003,
                     "Score": 13752114,
-                    "Rank": 354,
+                    "Rank": 355,
                     "TitlePrefix": 23,
                     "TitleSuffix": 2,
                     "Honors": [
@@ -164291,7 +164435,7 @@
                     "WorldClass": 1,
                     "HeadIcon": 130012,
                     "Score": 13751466,
-                    "Rank": 355,
+                    "Rank": 356,
                     "TitlePrefix": 29,
                     "TitleSuffix": 2,
                     "Honors": [
@@ -164457,7 +164601,7 @@
                     "WorldClass": 1,
                     "HeadIcon": 13403,
                     "Score": 13751369,
-                    "Rank": 356,
+                    "Rank": 357,
                     "TitlePrefix": 9,
                     "TitleSuffix": 52,
                     "Honors": [
@@ -164639,7 +164783,7 @@
                     "WorldClass": 1,
                     "HeadIcon": 14404,
                     "Score": 13750672,
-                    "Rank": 357,
+                    "Rank": 358,
                     "TitlePrefix": 23,
                     "TitleSuffix": 36,
                     "Honors": [
@@ -164816,7 +164960,7 @@
                     "WorldClass": 1,
                     "HeadIcon": 101,
                     "Score": 13750583,
-                    "Rank": 358,
+                    "Rank": 359,
                     "TitlePrefix": 9,
                     "TitleSuffix": 10,
                     "Honors": [
@@ -164979,7 +165123,7 @@
                     "WorldClass": 1,
                     "HeadIcon": 1310011,
                     "Score": 13750583,
-                    "Rank": 358,
+                    "Rank": 359,
                     "TitlePrefix": 43,
                     "TitleSuffix": 44,
                     "Honors": [
@@ -165140,7 +165284,7 @@
                     "WorldClass": 1,
                     "HeadIcon": 16101,
                     "Score": 13750388,
-                    "Rank": 360,
+                    "Rank": 361,
                     "TitlePrefix": 51,
                     "TitleSuffix": 2,
                     "Honors": [
@@ -165300,7 +165444,7 @@
                     "WorldClass": 1,
                     "HeadIcon": 14404,
                     "Score": 13749773,
-                    "Rank": 361,
+                    "Rank": 362,
                     "TitlePrefix": 41,
                     "TitleSuffix": 54,
                     "Honors": [
@@ -165473,7 +165617,7 @@
                     "WorldClass": 1,
                     "HeadIcon": 16201,
                     "Score": 13749506,
-                    "Rank": 362,
+                    "Rank": 363,
                     "TitlePrefix": 1,
                     "TitleSuffix": 44,
                     "Honors": [
@@ -165635,7 +165779,7 @@
                     "WorldClass": 1,
                     "HeadIcon": 1310011,
                     "Score": 13749311,
-                    "Rank": 363,
+                    "Rank": 364,
                     "TitlePrefix": 59,
                     "TitleSuffix": 60,
                     "Honors": [
@@ -165822,7 +165966,7 @@
                     "WorldClass": 1,
                     "HeadIcon": 101,
                     "Score": 13749238,
-                    "Rank": 364,
+                    "Rank": 365,
                     "TitlePrefix": 1,
                     "TitleSuffix": 2,
                     "Honors": [
@@ -165986,7 +166130,7 @@
                     "WorldClass": 1,
                     "HeadIcon": 1310011,
                     "Score": 13749238,
-                    "Rank": 364,
+                    "Rank": 365,
                     "TitlePrefix": 1,
                     "TitleSuffix": 44,
                     "Honors": [
@@ -166145,7 +166289,7 @@
                     "WorldClass": 1,
                     "HeadIcon": 10303,
                     "Score": 13749230,
-                    "Rank": 366,
+                    "Rank": 367,
                     "TitlePrefix": 51,
                     "TitleSuffix": 54,
                     "Honors": [
@@ -166322,7 +166466,7 @@
                     "WorldClass": 1,
                     "HeadIcon": 11205,
                     "Score": 13747238,
-                    "Rank": 367,
+                    "Rank": 368,
                     "TitlePrefix": 1,
                     "TitleSuffix": 2,
                     "Honors": [
@@ -166496,7 +166640,7 @@
                     "WorldClass": 1,
                     "HeadIcon": 1310011,
                     "Score": 13747157,
-                    "Rank": 368,
+                    "Rank": 369,
                     "TitlePrefix": 23,
                     "TitleSuffix": 16,
                     "Honors": [
@@ -166671,7 +166815,7 @@
                     "WorldClass": 1,
                     "HeadIcon": 11205,
                     "Score": 13746970,
-                    "Rank": 369,
+                    "Rank": 370,
                     "TitlePrefix": 3,
                     "TitleSuffix": 2,
                     "Honors": [
@@ -166852,7 +166996,7 @@
                     "WorldClass": 1,
                     "HeadIcon": 1310011,
                     "Score": 13745642,
-                    "Rank": 370,
+                    "Rank": 371,
                     "TitlePrefix": 21,
                     "TitleSuffix": 44,
                     "Honors": [
@@ -167037,7 +167181,7 @@
                     "WorldClass": 1,
                     "HeadIcon": 10304,
                     "Score": 13745537,
-                    "Rank": 371,
+                    "Rank": 372,
                     "TitlePrefix": 59,
                     "TitleSuffix": 60,
                     "Honors": [
@@ -167219,7 +167363,7 @@
                     "WorldClass": 1,
                     "HeadIcon": 16201,
                     "Score": 13744168,
-                    "Rank": 372,
+                    "Rank": 373,
                     "TitlePrefix": 57,
                     "TitleSuffix": 58,
                     "Honors": [
@@ -167393,7 +167537,7 @@
                     "WorldClass": 1,
                     "HeadIcon": 15602,
                     "Score": 13744030,
-                    "Rank": 373,
+                    "Rank": 374,
                     "TitlePrefix": 51,
                     "TitleSuffix": 2,
                     "Honors": [
@@ -167578,7 +167722,7 @@
                     "WorldClass": 1,
                     "HeadIcon": 1310011,
                     "Score": 13743568,
-                    "Rank": 374,
+                    "Rank": 375,
                     "TitlePrefix": 29,
                     "TitleSuffix": 26,
                     "Honors": [
@@ -167748,7 +167892,7 @@
                     "WorldClass": 1,
                     "HeadIcon": 16201,
                     "Score": 13741924,
-                    "Rank": 375,
+                    "Rank": 376,
                     "TitlePrefix": 51,
                     "TitleSuffix": 10,
                     "Honors": [
@@ -167922,7 +168066,7 @@
                     "WorldClass": 1,
                     "HeadIcon": 15501,
                     "Score": 13741762,
-                    "Rank": 376,
+                    "Rank": 377,
                     "TitlePrefix": 45,
                     "TitleSuffix": 58,
                     "Honors": [
@@ -168083,7 +168227,7 @@
                     "WorldClass": 1,
                     "HeadIcon": 101,
                     "Score": 13740952,
-                    "Rank": 377,
+                    "Rank": 378,
                     "TitlePrefix": 11,
                     "TitleSuffix": 14,
                     "Honors": [
@@ -168250,7 +168394,7 @@
                     "WorldClass": 1,
                     "HeadIcon": 10301,
                     "Score": 13740952,
-                    "Rank": 377,
+                    "Rank": 378,
                     "TitlePrefix": 3,
                     "TitleSuffix": 2,
                     "Honors": [
@@ -168428,7 +168572,7 @@
                     "WorldClass": 1,
                     "HeadIcon": 16202,
                     "Score": 13740417,
-                    "Rank": 379,
+                    "Rank": 380,
                     "TitlePrefix": 1,
                     "TitleSuffix": 2,
                     "Honors": [
@@ -168589,7 +168733,7 @@
                     "WorldClass": 1,
                     "HeadIcon": 11501,
                     "Score": 13740304,
-                    "Rank": 380,
+                    "Rank": 381,
                     "TitlePrefix": 57,
                     "TitleSuffix": 58,
                     "Honors": [
@@ -168763,7 +168907,7 @@
                     "WorldClass": 1,
                     "HeadIcon": 14404,
                     "Score": 13739656,
-                    "Rank": 381,
+                    "Rank": 382,
                     "TitlePrefix": 57,
                     "TitleSuffix": 58,
                     "Honors": [
@@ -168926,7 +169070,7 @@
                     "WorldClass": 1,
                     "HeadIcon": 16201,
                     "Score": 13739332,
-                    "Rank": 382,
+                    "Rank": 383,
                     "TitlePrefix": 1,
                     "TitleSuffix": 2,
                     "Honors": [
@@ -169103,7 +169247,7 @@
                     "WorldClass": 1,
                     "HeadIcon": 11205,
                     "Score": 13738878,
-                    "Rank": 383,
+                    "Rank": 384,
                     "TitlePrefix": 3,
                     "TitleSuffix": 2,
                     "Honors": [
@@ -169263,7 +169407,7 @@
                     "WorldClass": 1,
                     "HeadIcon": 130007,
                     "Score": 13738368,
-                    "Rank": 384,
+                    "Rank": 385,
                     "TitlePrefix": 13,
                     "TitleSuffix": 38,
                     "Honors": [
@@ -169441,7 +169585,7 @@
                     "WorldClass": 1,
                     "HeadIcon": 130003,
                     "Score": 13737177,
-                    "Rank": 385,
+                    "Rank": 386,
                     "TitlePrefix": 39,
                     "TitleSuffix": 60,
                     "Honors": [
@@ -169610,177 +169754,6 @@
                             ],
                             "RecordRank": "34",
                             "BuildCode": "AAAAogAAAJsAAABzzbADa4YwCQA8CMOAAAwA"
-                        }
-                    ]
-                },
-                {
-                    "Id": "500921046",
-                    "NickName": "쿠미코 (KR)",
-                    "WorldClass": 1,
-                    "HeadIcon": 16202,
-                    "Score": 13735744,
-                    "Rank": 386,
-                    "TitlePrefix": 5,
-                    "TitleSuffix": 4,
-                    "Honors": [
-                        {
-                            "Id": 140001,
-                            "AffinityLV": 8
-                        },
-                        {
-                            "Id": 112144,
-                            "AffinityLV": 29
-                        },
-                        {
-                            "Id": 112155,
-                            "AffinityLV": 29
-                        }
-                    ],
-                    "Teams": [
-                        {
-                            "Chars": [
-                                {
-                                    "Id": 162,
-                                    "Level": 90
-                                },
-                                {
-                                    "Id": 115,
-                                    "Level": 90
-                                },
-                                {
-                                    "Id": 107,
-                                    "Level": 90
-                                }
-                            ],
-                            "BuildScore": 10095,
-                            "Damage": 294346008,
-                            "Time": 76081,
-                            "Discs": [
-                                214066,
-                                214039,
-                                214038,
-                                214067,
-                                214005,
-                                214010
-                            ],
-                            "Potentials": [
-                                {
-                                    "PotentialId": 516201,
-                                    "Level": 1
-                                },
-                                {
-                                    "PotentialId": 516202,
-                                    "Level": 1
-                                },
-                                {
-                                    "PotentialId": 516205,
-                                    "Level": 6
-                                },
-                                {
-                                    "PotentialId": 516206,
-                                    "Level": 6
-                                },
-                                {
-                                    "PotentialId": 516207,
-                                    "Level": 6
-                                },
-                                {
-                                    "PotentialId": 516212,
-                                    "Level": 6
-                                },
-                                {
-                                    "PotentialId": 516243,
-                                    "Level": 6
-                                },
-                                {
-                                    "PotentialId": 516241,
-                                    "Level": 6
-                                },
-                                {
-                                    "PotentialId": 516211,
-                                    "Level": 1
-                                },
-                                {
-                                    "PotentialId": 511522,
-                                    "Level": 1
-                                },
-                                {
-                                    "PotentialId": 511521,
-                                    "Level": 1
-                                },
-                                {
-                                    "PotentialId": 511533,
-                                    "Level": 6
-                                },
-                                {
-                                    "PotentialId": 511525,
-                                    "Level": 6
-                                },
-                                {
-                                    "PotentialId": 511527,
-                                    "Level": 2
-                                },
-                                {
-                                    "PotentialId": 511526,
-                                    "Level": 6
-                                },
-                                {
-                                    "PotentialId": 510723,
-                                    "Level": 1
-                                },
-                                {
-                                    "PotentialId": 510722,
-                                    "Level": 1
-                                },
-                                {
-                                    "PotentialId": 510727,
-                                    "Level": 1
-                                },
-                                {
-                                    "PotentialId": 510725,
-                                    "Level": 6
-                                },
-                                {
-                                    "PotentialId": 510728,
-                                    "Level": 1
-                                }
-                            ],
-                            "Notes": [
-                                {
-                                    "Tid": 90022,
-                                    "Qty": 57
-                                },
-                                {
-                                    "Tid": 90016,
-                                    "Qty": 55
-                                },
-                                {
-                                    "Tid": 90017,
-                                    "Qty": 30
-                                },
-                                {
-                                    "Tid": 90014,
-                                    "Qty": 18
-                                },
-                                {
-                                    "Tid": 90015,
-                                    "Qty": 15
-                                },
-                                {
-                                    "Tid": 90012,
-                                    "Qty": 30
-                                }
-                            ],
-                            "ActiveSecondaryIds": [
-                                4066104,
-                                4066202,
-                                4039104,
-                                4039201,
-                                4038104,
-                                4038202
-                            ],
-                            "RecordRank": "34",
-                            "BuildCode": "AAAAogAAAHMAAABrzbAA4YbNkAAMAGwJAAAA"
                         }
                     ]
                 },
@@ -178195,22 +178168,15 @@
                     "Id": "706304361",
                     "NickName": "Yuu (EN)",
                     "WorldClass": 1,
-                    "HeadIcon": 1310012,
+                    "HeadIcon": 102,
                     "Score": 13672361,
                     "Rank": 436,
                     "TitlePrefix": 1,
-                    "TitleSuffix": 22,
+                    "TitleSuffix": 58,
                     "Honors": [
-                        {
-                            "Id": 116017
-                        },
-                        {
-                            "Id": 140001,
-                            "AffinityLV": 8
-                        },
-                        {
-                            "Id": 114006
-                        }
+                        {},
+                        {},
+                        {}
                     ],
                     "Teams": [
                         {
@@ -189574,8 +189540,8 @@
                     ]
                 }
             ],
-            "Total": 125137,
-            "LastRefreshTime": "1796004619",
+            "Total": 125167,
+            "LastRefreshTime": "1796004777",
             "UsageByFloor": {
                 "all": [
                     {
@@ -191239,208 +191205,208 @@
                                 "rank": 345
                             },
                             {
+                                "id": "509370131",
+                                "name": "리카즈 (KR)",
+                                "rank": 346
+                            },
+                            {
                                 "id": "501049360",
                                 "name": "마왕 (KR)",
-                                "rank": 346
+                                "rank": 347
                             },
                             {
                                 "id": "100480616",
                                 "name": "惠绪 (CN)",
-                                "rank": 347
+                                "rank": 348
                             },
                             {
                                 "id": "707088020",
                                 "name": "Aither (EN)",
-                                "rank": 348
+                                "rank": 349
                             },
                             {
                                 "id": "910336217",
                                 "name": "轩辕 (TW)",
-                                "rank": 349
+                                "rank": 350
                             },
                             {
                                 "id": "100585538",
                                 "name": "水荥 (CN)",
-                                "rank": 350
+                                "rank": 351
                             },
                             {
                                 "id": "500393953",
                                 "name": "로렐라이 (KR)",
-                                "rank": 351
+                                "rank": 352
                             },
                             {
                                 "id": "901221030",
                                 "name": "Mao (TW)",
-                                "rank": 352
+                                "rank": 353
                             },
                             {
                                 "id": "700384292",
                                 "name": "TC (EN)",
-                                "rank": 353
+                                "rank": 354
                             },
                             {
                                 "id": "704690011",
                                 "name": "Koga (EN)",
-                                "rank": 354
+                                "rank": 355
                             },
                             {
                                 "id": "100888999",
                                 "name": "白築慕 (CN)",
-                                "rank": 355
+                                "rank": 356
                             },
                             {
                                 "id": "500852835",
                                 "name": "이잉 (KR)",
-                                "rank": 356
+                                "rank": 357
                             },
                             {
                                 "id": "500500134",
                                 "name": "레반틴 (KR)",
-                                "rank": 357
+                                "rank": 358
                             },
                             {
                                 "id": "102002126",
                                 "name": "一条咸鱼 (CN)",
-                                "rank": 358
+                                "rank": 359
                             },
                             {
                                 "id": "100339000",
                                 "name": "南城 (CN)",
-                                "rank": 358
+                                "rank": 359
                             },
                             {
                                 "id": "500634669",
                                 "name": "마왕 (KR)",
-                                "rank": 360
+                                "rank": 361
                             },
                             {
                                 "id": "500371991",
                                 "name": "마커스밀러 (KR)",
-                                "rank": 361
+                                "rank": 362
                             },
                             {
                                 "id": "101584375",
                                 "name": "二阶堂希罗 (CN)",
-                                "rank": 362
+                                "rank": 363
                             },
                             {
                                 "id": "101136386",
                                 "name": "玩不了一点 (CN)",
-                                "rank": 363
+                                "rank": 364
                             },
                             {
                                 "id": "910341271",
                                 "name": "成为光系高手 (TW)",
-                                "rank": 364
+                                "rank": 365
                             },
                             {
                                 "id": "100336965",
                                 "name": "懂法舆情 (CN)",
-                                "rank": 364
+                                "rank": 365
                             },
                             {
                                 "id": "500736331",
                                 "name": "랑기리 (KR)",
-                                "rank": 366
+                                "rank": 367
                             },
                             {
                                 "id": "910331990",
                                 "name": "光系高手 (TW)",
-                                "rank": 367
+                                "rank": 368
                             },
                             {
                                 "id": "701835524",
                                 "name": "Aona (EN)",
-                                "rank": 368
+                                "rank": 369
                             },
                             {
                                 "id": "101834595",
                                 "name": "伊织弥 (CN)",
-                                "rank": 369
+                                "rank": 370
                             },
                             {
                                 "id": "501225828",
                                 "name": "오더풀스윗드림 (KR)",
-                                "rank": 370
+                                "rank": 371
                             },
                             {
                                 "id": "900537777",
                                 "name": "糕點貓 (TW)",
-                                "rank": 371
+                                "rank": 372
                             },
                             {
                                 "id": "901645725",
                                 "name": "殺寶 (TW)",
-                                "rank": 372
+                                "rank": 373
                             },
                             {
                                 "id": "910959427",
                                 "name": "星塔女人 (TW)",
-                                "rank": 373
+                                "rank": 374
                             },
                             {
                                 "id": "509842611",
                                 "name": "라임이 (KR)",
-                                "rank": 374
+                                "rank": 375
                             },
                             {
                                 "id": "700352071",
                                 "name": "Alinari (EN)",
-                                "rank": 375
+                                "rank": 376
                             },
                             {
                                 "id": "702031522",
                                 "name": "iminluvuharder (EN)",
-                                "rank": 376
+                                "rank": 377
                             },
                             {
                                 "id": "700909243",
                                 "name": "Cyan (EN)",
-                                "rank": 377
+                                "rank": 378
                             },
                             {
                                 "id": "503156899",
                                 "name": "히헤호 (KR)",
-                                "rank": 377
+                                "rank": 378
                             },
                             {
                                 "id": "101092624",
                                 "name": "木奏 (CN)",
-                                "rank": 379
+                                "rank": 380
                             },
                             {
                                 "id": "500358774",
                                 "name": "지엘 (KR)",
-                                "rank": 380
+                                "rank": 381
                             },
                             {
                                 "id": "910970110",
                                 "name": "運氣怪物 (TW)",
-                                "rank": 381
+                                "rank": 382
                             },
                             {
                                 "id": "707141117",
                                 "name": "Alina (EN)",
-                                "rank": 382
+                                "rank": 383
                             },
                             {
                                 "id": "100624725",
                                 "name": "白 (CN)",
-                                "rank": 383
+                                "rank": 384
                             },
                             {
                                 "id": "502887366",
                                 "name": "라무 (KR)",
-                                "rank": 384
+                                "rank": 385
                             },
                             {
                                 "id": "701503933",
                                 "name": "l3lood (EN)",
-                                "rank": 385
-                            },
-                            {
-                                "id": "500921046",
-                                "name": "쿠미코 (KR)",
                                 "rank": 386
                             },
                             {
@@ -193642,204 +193608,204 @@
                                 "rank": 345
                             },
                             {
+                                "id": "509370131",
+                                "name": "리카즈 (KR)",
+                                "rank": 346
+                            },
+                            {
                                 "id": "501049360",
                                 "name": "마왕 (KR)",
-                                "rank": 346
+                                "rank": 347
                             },
                             {
                                 "id": "100480616",
                                 "name": "惠绪 (CN)",
-                                "rank": 347
+                                "rank": 348
                             },
                             {
                                 "id": "707088020",
                                 "name": "Aither (EN)",
-                                "rank": 348
+                                "rank": 349
                             },
                             {
                                 "id": "910336217",
                                 "name": "轩辕 (TW)",
-                                "rank": 349
+                                "rank": 350
                             },
                             {
                                 "id": "100585538",
                                 "name": "水荥 (CN)",
-                                "rank": 350
+                                "rank": 351
                             },
                             {
                                 "id": "500393953",
                                 "name": "로렐라이 (KR)",
-                                "rank": 351
+                                "rank": 352
                             },
                             {
                                 "id": "901221030",
                                 "name": "Mao (TW)",
-                                "rank": 352
+                                "rank": 353
                             },
                             {
                                 "id": "700384292",
                                 "name": "TC (EN)",
-                                "rank": 353
+                                "rank": 354
                             },
                             {
                                 "id": "704690011",
                                 "name": "Koga (EN)",
-                                "rank": 354
+                                "rank": 355
                             },
                             {
                                 "id": "100888999",
                                 "name": "白築慕 (CN)",
-                                "rank": 355
+                                "rank": 356
                             },
                             {
                                 "id": "500852835",
                                 "name": "이잉 (KR)",
-                                "rank": 356
+                                "rank": 357
                             },
                             {
                                 "id": "500500134",
                                 "name": "레반틴 (KR)",
-                                "rank": 357
+                                "rank": 358
                             },
                             {
                                 "id": "102002126",
                                 "name": "一条咸鱼 (CN)",
-                                "rank": 358
+                                "rank": 359
                             },
                             {
                                 "id": "100339000",
                                 "name": "南城 (CN)",
-                                "rank": 358
+                                "rank": 359
                             },
                             {
                                 "id": "500634669",
                                 "name": "마왕 (KR)",
-                                "rank": 360
+                                "rank": 361
                             },
                             {
                                 "id": "500371991",
                                 "name": "마커스밀러 (KR)",
-                                "rank": 361
+                                "rank": 362
                             },
                             {
                                 "id": "101584375",
                                 "name": "二阶堂希罗 (CN)",
-                                "rank": 362
+                                "rank": 363
                             },
                             {
                                 "id": "101136386",
                                 "name": "玩不了一点 (CN)",
-                                "rank": 363
+                                "rank": 364
                             },
                             {
                                 "id": "910341271",
                                 "name": "成为光系高手 (TW)",
-                                "rank": 364
+                                "rank": 365
                             },
                             {
                                 "id": "100336965",
                                 "name": "懂法舆情 (CN)",
-                                "rank": 364
+                                "rank": 365
                             },
                             {
                                 "id": "500736331",
                                 "name": "랑기리 (KR)",
-                                "rank": 366
+                                "rank": 367
                             },
                             {
                                 "id": "910331990",
                                 "name": "光系高手 (TW)",
-                                "rank": 367
+                                "rank": 368
                             },
                             {
                                 "id": "701835524",
                                 "name": "Aona (EN)",
-                                "rank": 368
+                                "rank": 369
                             },
                             {
                                 "id": "101834595",
                                 "name": "伊织弥 (CN)",
-                                "rank": 369
+                                "rank": 370
                             },
                             {
                                 "id": "501225828",
                                 "name": "오더풀스윗드림 (KR)",
-                                "rank": 370
+                                "rank": 371
                             },
                             {
                                 "id": "900537777",
                                 "name": "糕點貓 (TW)",
-                                "rank": 371
+                                "rank": 372
                             },
                             {
                                 "id": "901645725",
                                 "name": "殺寶 (TW)",
-                                "rank": 372
+                                "rank": 373
                             },
                             {
                                 "id": "910959427",
                                 "name": "星塔女人 (TW)",
-                                "rank": 373
+                                "rank": 374
                             },
                             {
                                 "id": "509842611",
                                 "name": "라임이 (KR)",
-                                "rank": 374
+                                "rank": 375
                             },
                             {
                                 "id": "700352071",
                                 "name": "Alinari (EN)",
-                                "rank": 375
+                                "rank": 376
                             },
                             {
                                 "id": "702031522",
                                 "name": "iminluvuharder (EN)",
-                                "rank": 376
+                                "rank": 377
                             },
                             {
                                 "id": "700909243",
                                 "name": "Cyan (EN)",
-                                "rank": 377
+                                "rank": 378
                             },
                             {
                                 "id": "503156899",
                                 "name": "히헤호 (KR)",
-                                "rank": 377
+                                "rank": 378
                             },
                             {
                                 "id": "101092624",
                                 "name": "木奏 (CN)",
-                                "rank": 379
+                                "rank": 380
                             },
                             {
                                 "id": "500358774",
                                 "name": "지엘 (KR)",
-                                "rank": 380
+                                "rank": 381
                             },
                             {
                                 "id": "910970110",
                                 "name": "運氣怪物 (TW)",
-                                "rank": 381
+                                "rank": 382
                             },
                             {
                                 "id": "707141117",
                                 "name": "Alina (EN)",
-                                "rank": 382
+                                "rank": 383
                             },
                             {
                                 "id": "100624725",
                                 "name": "白 (CN)",
-                                "rank": 383
+                                "rank": 384
                             },
                             {
                                 "id": "502887366",
                                 "name": "라무 (KR)",
-                                "rank": 384
-                            },
-                            {
-                                "id": "500921046",
-                                "name": "쿠미코 (KR)",
-                                "rank": 386
+                                "rank": 385
                             },
                             {
                                 "id": "700674251",
@@ -196030,198 +195996,198 @@
                                 "rank": 345
                             },
                             {
+                                "id": "509370131",
+                                "name": "리카즈 (KR)",
+                                "rank": 346
+                            },
+                            {
                                 "id": "501049360",
                                 "name": "마왕 (KR)",
-                                "rank": 346
+                                "rank": 347
                             },
                             {
                                 "id": "100480616",
                                 "name": "惠绪 (CN)",
-                                "rank": 347
+                                "rank": 348
                             },
                             {
                                 "id": "100585538",
                                 "name": "水荥 (CN)",
-                                "rank": 350
+                                "rank": 351
                             },
                             {
                                 "id": "500393953",
                                 "name": "로렐라이 (KR)",
-                                "rank": 351
+                                "rank": 352
                             },
                             {
                                 "id": "901221030",
                                 "name": "Mao (TW)",
-                                "rank": 352
+                                "rank": 353
                             },
                             {
                                 "id": "700384292",
                                 "name": "TC (EN)",
-                                "rank": 353
+                                "rank": 354
                             },
                             {
                                 "id": "704690011",
                                 "name": "Koga (EN)",
-                                "rank": 354
+                                "rank": 355
                             },
                             {
                                 "id": "100888999",
                                 "name": "白築慕 (CN)",
-                                "rank": 355
+                                "rank": 356
                             },
                             {
                                 "id": "500852835",
                                 "name": "이잉 (KR)",
-                                "rank": 356
+                                "rank": 357
                             },
                             {
                                 "id": "500500134",
                                 "name": "레반틴 (KR)",
-                                "rank": 357
+                                "rank": 358
                             },
                             {
                                 "id": "102002126",
                                 "name": "一条咸鱼 (CN)",
-                                "rank": 358
+                                "rank": 359
                             },
                             {
                                 "id": "100339000",
                                 "name": "南城 (CN)",
-                                "rank": 358
+                                "rank": 359
                             },
                             {
                                 "id": "500634669",
                                 "name": "마왕 (KR)",
-                                "rank": 360
+                                "rank": 361
                             },
                             {
                                 "id": "500371991",
                                 "name": "마커스밀러 (KR)",
-                                "rank": 361
+                                "rank": 362
                             },
                             {
                                 "id": "101584375",
                                 "name": "二阶堂希罗 (CN)",
-                                "rank": 362
+                                "rank": 363
                             },
                             {
                                 "id": "101136386",
                                 "name": "玩不了一点 (CN)",
-                                "rank": 363
+                                "rank": 364
                             },
                             {
                                 "id": "910341271",
                                 "name": "成为光系高手 (TW)",
-                                "rank": 364
+                                "rank": 365
                             },
                             {
                                 "id": "100336965",
                                 "name": "懂法舆情 (CN)",
-                                "rank": 364
+                                "rank": 365
                             },
                             {
                                 "id": "500736331",
                                 "name": "랑기리 (KR)",
-                                "rank": 366
+                                "rank": 367
                             },
                             {
                                 "id": "910331990",
                                 "name": "光系高手 (TW)",
-                                "rank": 367
+                                "rank": 368
                             },
                             {
                                 "id": "701835524",
                                 "name": "Aona (EN)",
-                                "rank": 368
+                                "rank": 369
                             },
                             {
                                 "id": "101834595",
                                 "name": "伊织弥 (CN)",
-                                "rank": 369
+                                "rank": 370
                             },
                             {
                                 "id": "501225828",
                                 "name": "오더풀스윗드림 (KR)",
-                                "rank": 370
+                                "rank": 371
                             },
                             {
                                 "id": "900537777",
                                 "name": "糕點貓 (TW)",
-                                "rank": 371
+                                "rank": 372
                             },
                             {
                                 "id": "901645725",
                                 "name": "殺寶 (TW)",
-                                "rank": 372
+                                "rank": 373
                             },
                             {
                                 "id": "910959427",
                                 "name": "星塔女人 (TW)",
-                                "rank": 373
+                                "rank": 374
                             },
                             {
                                 "id": "509842611",
                                 "name": "라임이 (KR)",
-                                "rank": 374
+                                "rank": 375
                             },
                             {
                                 "id": "700352071",
                                 "name": "Alinari (EN)",
-                                "rank": 375
+                                "rank": 376
                             },
                             {
                                 "id": "702031522",
                                 "name": "iminluvuharder (EN)",
-                                "rank": 376
+                                "rank": 377
                             },
                             {
                                 "id": "700909243",
                                 "name": "Cyan (EN)",
-                                "rank": 377
+                                "rank": 378
                             },
                             {
                                 "id": "503156899",
                                 "name": "히헤호 (KR)",
-                                "rank": 377
+                                "rank": 378
                             },
                             {
                                 "id": "101092624",
                                 "name": "木奏 (CN)",
-                                "rank": 379
+                                "rank": 380
                             },
                             {
                                 "id": "500358774",
                                 "name": "지엘 (KR)",
-                                "rank": 380
+                                "rank": 381
                             },
                             {
                                 "id": "910970110",
                                 "name": "運氣怪物 (TW)",
-                                "rank": 381
+                                "rank": 382
                             },
                             {
                                 "id": "707141117",
                                 "name": "Alina (EN)",
-                                "rank": 382
+                                "rank": 383
                             },
                             {
                                 "id": "100624725",
                                 "name": "白 (CN)",
-                                "rank": 383
+                                "rank": 384
                             },
                             {
                                 "id": "502887366",
                                 "name": "라무 (KR)",
-                                "rank": 384
+                                "rank": 385
                             },
                             {
                                 "id": "701503933",
                                 "name": "l3lood (EN)",
-                                "rank": 385
-                            },
-                            {
-                                "id": "500921046",
-                                "name": "쿠미코 (KR)",
                                 "rank": 386
                             },
                             {
@@ -196868,17 +196834,17 @@
                             {
                                 "id": "707088020",
                                 "name": "Aither (EN)",
-                                "rank": 348
+                                "rank": 349
                             },
                             {
                                 "id": "910336217",
                                 "name": "轩辕 (TW)",
-                                "rank": 349
+                                "rank": 350
                             },
                             {
                                 "id": "701503933",
                                 "name": "l3lood (EN)",
-                                "rank": 385
+                                "rank": 386
                             },
                             {
                                 "id": "701020020",
@@ -199528,270 +199494,270 @@
                                 "score": 13756877
                             },
                             {
+                                "id": "509370131",
+                                "name": "리카즈 (KR)",
+                                "rank": 346,
+                                "teamScore": -73620,
+                                "score": 13755678
+                            },
+                            {
                                 "id": "501049360",
                                 "name": "마왕 (KR)",
-                                "rank": 346,
+                                "rank": 347,
                                 "teamScore": -73706,
                                 "score": 13754981
                             },
                             {
                                 "id": "100480616",
                                 "name": "惠绪 (CN)",
-                                "rank": 347,
+                                "rank": 348,
                                 "teamScore": -73773,
                                 "score": 13754438
                             },
                             {
                                 "id": "100585538",
                                 "name": "水荥 (CN)",
-                                "rank": 350,
+                                "rank": 351,
                                 "teamScore": -73859,
                                 "score": 13753742
                             },
                             {
                                 "id": "500393953",
                                 "name": "로렐라이 (KR)",
-                                "rank": 351,
+                                "rank": 352,
                                 "teamScore": -73873,
                                 "score": 13753628
                             },
                             {
                                 "id": "901221030",
                                 "name": "Mao (TW)",
-                                "rank": 352,
+                                "rank": 353,
                                 "teamScore": -73906,
                                 "score": 13753361
                             },
                             {
                                 "id": "700384292",
                                 "name": "TC (EN)",
-                                "rank": 353,
+                                "rank": 354,
                                 "teamScore": -74006,
                                 "score": 13752551
                             },
                             {
                                 "id": "704690011",
                                 "name": "Koga (EN)",
-                                "rank": 354,
+                                "rank": 355,
                                 "teamScore": -74060,
                                 "score": 13752114
                             },
                             {
                                 "id": "100888999",
                                 "name": "白築慕 (CN)",
-                                "rank": 355,
+                                "rank": 356,
                                 "teamScore": -74140,
                                 "score": 13751466
                             },
                             {
                                 "id": "500852835",
                                 "name": "이잉 (KR)",
-                                "rank": 356,
+                                "rank": 357,
                                 "teamScore": -74152,
                                 "score": 13751369
                             },
                             {
                                 "id": "500500134",
                                 "name": "레반틴 (KR)",
-                                "rank": 357,
+                                "rank": 358,
                                 "teamScore": -74238,
                                 "score": 13750672
                             },
                             {
                                 "id": "102002126",
                                 "name": "一条咸鱼 (CN)",
-                                "rank": 358,
+                                "rank": 359,
                                 "teamScore": -74249,
                                 "score": 13750583
                             },
                             {
                                 "id": "100339000",
                                 "name": "南城 (CN)",
-                                "rank": 358,
+                                "rank": 359,
                                 "teamScore": -74249,
                                 "score": 13750583
                             },
                             {
                                 "id": "500634669",
                                 "name": "마왕 (KR)",
-                                "rank": 360,
+                                "rank": 361,
                                 "teamScore": -74273,
                                 "score": 13750388
                             },
                             {
                                 "id": "500371991",
                                 "name": "마커스밀러 (KR)",
-                                "rank": 361,
+                                "rank": 362,
                                 "teamScore": -74349,
                                 "score": 13749773
                             },
                             {
                                 "id": "101584375",
                                 "name": "二阶堂希罗 (CN)",
-                                "rank": 362,
+                                "rank": 363,
                                 "teamScore": -74382,
                                 "score": 13749506
                             },
                             {
                                 "id": "101136386",
                                 "name": "玩不了一点 (CN)",
-                                "rank": 363,
+                                "rank": 364,
                                 "teamScore": -74406,
                                 "score": 13749311
                             },
                             {
                                 "id": "910341271",
                                 "name": "成为光系高手 (TW)",
-                                "rank": 364,
+                                "rank": 365,
                                 "teamScore": -74415,
                                 "score": 13749238
                             },
                             {
                                 "id": "100336965",
                                 "name": "懂法舆情 (CN)",
-                                "rank": 364,
+                                "rank": 365,
                                 "teamScore": -74415,
                                 "score": 13749238
                             },
                             {
                                 "id": "500736331",
                                 "name": "랑기리 (KR)",
-                                "rank": 366,
+                                "rank": 367,
                                 "teamScore": -74416,
                                 "score": 13749230
                             },
                             {
                                 "id": "910331990",
                                 "name": "光系高手 (TW)",
-                                "rank": 367,
+                                "rank": 368,
                                 "teamScore": -74662,
                                 "score": 13747238
                             },
                             {
                                 "id": "701835524",
                                 "name": "Aona (EN)",
-                                "rank": 368,
+                                "rank": 369,
                                 "teamScore": -74672,
                                 "score": 13747157
                             },
                             {
                                 "id": "101834595",
                                 "name": "伊织弥 (CN)",
-                                "rank": 369,
+                                "rank": 370,
                                 "teamScore": -74695,
                                 "score": 13746970
                             },
                             {
                                 "id": "501225828",
                                 "name": "오더풀스윗드림 (KR)",
-                                "rank": 370,
+                                "rank": 371,
                                 "teamScore": -74859,
                                 "score": 13745642
                             },
                             {
                                 "id": "900537777",
                                 "name": "糕點貓 (TW)",
-                                "rank": 371,
+                                "rank": 372,
                                 "teamScore": -74872,
                                 "score": 13745537
                             },
                             {
                                 "id": "901645725",
                                 "name": "殺寶 (TW)",
-                                "rank": 372,
+                                "rank": 373,
                                 "teamScore": -75041,
                                 "score": 13744168
                             },
                             {
                                 "id": "910959427",
                                 "name": "星塔女人 (TW)",
-                                "rank": 373,
+                                "rank": 374,
                                 "teamScore": -75058,
                                 "score": 13744030
                             },
                             {
                                 "id": "509842611",
                                 "name": "라임이 (KR)",
-                                "rank": 374,
+                                "rank": 375,
                                 "teamScore": -75115,
                                 "score": 13743568
                             },
                             {
                                 "id": "700352071",
                                 "name": "Alinari (EN)",
-                                "rank": 375,
+                                "rank": 376,
                                 "teamScore": -75318,
                                 "score": 13741924
                             },
                             {
                                 "id": "702031522",
                                 "name": "iminluvuharder (EN)",
-                                "rank": 376,
+                                "rank": 377,
                                 "teamScore": -75338,
                                 "score": 13741762
                             },
                             {
                                 "id": "700909243",
                                 "name": "Cyan (EN)",
-                                "rank": 377,
+                                "rank": 378,
                                 "teamScore": -75438,
                                 "score": 13740952
                             },
                             {
                                 "id": "503156899",
                                 "name": "히헤호 (KR)",
-                                "rank": 377,
+                                "rank": 378,
                                 "teamScore": -75438,
                                 "score": 13740952
                             },
                             {
                                 "id": "101092624",
                                 "name": "木奏 (CN)",
-                                "rank": 379,
+                                "rank": 380,
                                 "teamScore": -75504,
                                 "score": 13740417
                             },
                             {
                                 "id": "500358774",
                                 "name": "지엘 (KR)",
-                                "rank": 380,
+                                "rank": 381,
                                 "teamScore": -75518,
                                 "score": 13740304
                             },
                             {
                                 "id": "910970110",
                                 "name": "運氣怪物 (TW)",
-                                "rank": 381,
+                                "rank": 382,
                                 "teamScore": -75598,
                                 "score": 13739656
                             },
                             {
                                 "id": "707141117",
                                 "name": "Alina (EN)",
-                                "rank": 382,
+                                "rank": 383,
                                 "teamScore": -75638,
                                 "score": 13739332
                             },
                             {
                                 "id": "100624725",
                                 "name": "白 (CN)",
-                                "rank": 383,
+                                "rank": 384,
                                 "teamScore": -75694,
                                 "score": 13738878
                             },
                             {
                                 "id": "502887366",
                                 "name": "라무 (KR)",
-                                "rank": 384,
+                                "rank": 385,
                                 "teamScore": -75757,
                                 "score": 13738368
-                            },
-                            {
-                                "id": "500921046",
-                                "name": "쿠미코 (KR)",
-                                "rank": 386,
-                                "teamScore": -76081,
-                                "score": 13735744
                             },
                             {
                                 "id": "700674251",
@@ -200559,14 +200525,14 @@
                             {
                                 "id": "707088020",
                                 "name": "Aither (EN)",
-                                "rank": 348,
+                                "rank": 349,
                                 "teamScore": -73816,
                                 "score": 13754090
                             },
                             {
                                 "id": "910336217",
                                 "name": "轩辕 (TW)",
-                                "rank": 349,
+                                "rank": 350,
                                 "teamScore": -73826,
                                 "score": 13754009
                             },
@@ -200769,7 +200735,7 @@
                             {
                                 "id": "701503933",
                                 "name": "l3lood (EN)",
-                                "rank": 385,
+                                "rank": 386,
                                 "teamScore": -75904,
                                 "score": 13737177
                             }
@@ -203446,270 +203412,270 @@
                                 "score": 13756877
                             },
                             {
+                                "id": "509370131",
+                                "name": "리카즈 (KR)",
+                                "rank": 346,
+                                "teamScore": -73620,
+                                "score": 13755678
+                            },
+                            {
                                 "id": "501049360",
                                 "name": "마왕 (KR)",
-                                "rank": 346,
+                                "rank": 347,
                                 "teamScore": -73706,
                                 "score": 13754981
                             },
                             {
                                 "id": "100480616",
                                 "name": "惠绪 (CN)",
-                                "rank": 347,
+                                "rank": 348,
                                 "teamScore": -73773,
                                 "score": 13754438
                             },
                             {
                                 "id": "100585538",
                                 "name": "水荥 (CN)",
-                                "rank": 350,
+                                "rank": 351,
                                 "teamScore": -73859,
                                 "score": 13753742
                             },
                             {
                                 "id": "500393953",
                                 "name": "로렐라이 (KR)",
-                                "rank": 351,
+                                "rank": 352,
                                 "teamScore": -73873,
                                 "score": 13753628
                             },
                             {
                                 "id": "901221030",
                                 "name": "Mao (TW)",
-                                "rank": 352,
+                                "rank": 353,
                                 "teamScore": -73906,
                                 "score": 13753361
                             },
                             {
                                 "id": "700384292",
                                 "name": "TC (EN)",
-                                "rank": 353,
+                                "rank": 354,
                                 "teamScore": -74006,
                                 "score": 13752551
                             },
                             {
                                 "id": "704690011",
                                 "name": "Koga (EN)",
-                                "rank": 354,
+                                "rank": 355,
                                 "teamScore": -74060,
                                 "score": 13752114
                             },
                             {
                                 "id": "100888999",
                                 "name": "白築慕 (CN)",
-                                "rank": 355,
+                                "rank": 356,
                                 "teamScore": -74140,
                                 "score": 13751466
                             },
                             {
                                 "id": "500852835",
                                 "name": "이잉 (KR)",
-                                "rank": 356,
+                                "rank": 357,
                                 "teamScore": -74152,
                                 "score": 13751369
                             },
                             {
                                 "id": "500500134",
                                 "name": "레반틴 (KR)",
-                                "rank": 357,
+                                "rank": 358,
                                 "teamScore": -74238,
                                 "score": 13750672
                             },
                             {
                                 "id": "102002126",
                                 "name": "一条咸鱼 (CN)",
-                                "rank": 358,
+                                "rank": 359,
                                 "teamScore": -74249,
                                 "score": 13750583
                             },
                             {
                                 "id": "100339000",
                                 "name": "南城 (CN)",
-                                "rank": 358,
+                                "rank": 359,
                                 "teamScore": -74249,
                                 "score": 13750583
                             },
                             {
                                 "id": "500634669",
                                 "name": "마왕 (KR)",
-                                "rank": 360,
+                                "rank": 361,
                                 "teamScore": -74273,
                                 "score": 13750388
                             },
                             {
                                 "id": "500371991",
                                 "name": "마커스밀러 (KR)",
-                                "rank": 361,
+                                "rank": 362,
                                 "teamScore": -74349,
                                 "score": 13749773
                             },
                             {
                                 "id": "101584375",
                                 "name": "二阶堂希罗 (CN)",
-                                "rank": 362,
+                                "rank": 363,
                                 "teamScore": -74382,
                                 "score": 13749506
                             },
                             {
                                 "id": "101136386",
                                 "name": "玩不了一点 (CN)",
-                                "rank": 363,
+                                "rank": 364,
                                 "teamScore": -74406,
                                 "score": 13749311
                             },
                             {
                                 "id": "910341271",
                                 "name": "成为光系高手 (TW)",
-                                "rank": 364,
+                                "rank": 365,
                                 "teamScore": -74415,
                                 "score": 13749238
                             },
                             {
                                 "id": "100336965",
                                 "name": "懂法舆情 (CN)",
-                                "rank": 364,
+                                "rank": 365,
                                 "teamScore": -74415,
                                 "score": 13749238
                             },
                             {
                                 "id": "500736331",
                                 "name": "랑기리 (KR)",
-                                "rank": 366,
+                                "rank": 367,
                                 "teamScore": -74416,
                                 "score": 13749230
                             },
                             {
                                 "id": "910331990",
                                 "name": "光系高手 (TW)",
-                                "rank": 367,
+                                "rank": 368,
                                 "teamScore": -74662,
                                 "score": 13747238
                             },
                             {
                                 "id": "701835524",
                                 "name": "Aona (EN)",
-                                "rank": 368,
+                                "rank": 369,
                                 "teamScore": -74672,
                                 "score": 13747157
                             },
                             {
                                 "id": "101834595",
                                 "name": "伊织弥 (CN)",
-                                "rank": 369,
+                                "rank": 370,
                                 "teamScore": -74695,
                                 "score": 13746970
                             },
                             {
                                 "id": "501225828",
                                 "name": "오더풀스윗드림 (KR)",
-                                "rank": 370,
+                                "rank": 371,
                                 "teamScore": -74859,
                                 "score": 13745642
                             },
                             {
                                 "id": "900537777",
                                 "name": "糕點貓 (TW)",
-                                "rank": 371,
+                                "rank": 372,
                                 "teamScore": -74872,
                                 "score": 13745537
                             },
                             {
                                 "id": "901645725",
                                 "name": "殺寶 (TW)",
-                                "rank": 372,
+                                "rank": 373,
                                 "teamScore": -75041,
                                 "score": 13744168
                             },
                             {
                                 "id": "910959427",
                                 "name": "星塔女人 (TW)",
-                                "rank": 373,
+                                "rank": 374,
                                 "teamScore": -75058,
                                 "score": 13744030
                             },
                             {
                                 "id": "509842611",
                                 "name": "라임이 (KR)",
-                                "rank": 374,
+                                "rank": 375,
                                 "teamScore": -75115,
                                 "score": 13743568
                             },
                             {
                                 "id": "700352071",
                                 "name": "Alinari (EN)",
-                                "rank": 375,
+                                "rank": 376,
                                 "teamScore": -75318,
                                 "score": 13741924
                             },
                             {
                                 "id": "702031522",
                                 "name": "iminluvuharder (EN)",
-                                "rank": 376,
+                                "rank": 377,
                                 "teamScore": -75338,
                                 "score": 13741762
                             },
                             {
                                 "id": "700909243",
                                 "name": "Cyan (EN)",
-                                "rank": 377,
+                                "rank": 378,
                                 "teamScore": -75438,
                                 "score": 13740952
                             },
                             {
                                 "id": "503156899",
                                 "name": "히헤호 (KR)",
-                                "rank": 377,
+                                "rank": 378,
                                 "teamScore": -75438,
                                 "score": 13740952
                             },
                             {
                                 "id": "101092624",
                                 "name": "木奏 (CN)",
-                                "rank": 379,
+                                "rank": 380,
                                 "teamScore": -75504,
                                 "score": 13740417
                             },
                             {
                                 "id": "500358774",
                                 "name": "지엘 (KR)",
-                                "rank": 380,
+                                "rank": 381,
                                 "teamScore": -75518,
                                 "score": 13740304
                             },
                             {
                                 "id": "910970110",
                                 "name": "運氣怪物 (TW)",
-                                "rank": 381,
+                                "rank": 382,
                                 "teamScore": -75598,
                                 "score": 13739656
                             },
                             {
                                 "id": "707141117",
                                 "name": "Alina (EN)",
-                                "rank": 382,
+                                "rank": 383,
                                 "teamScore": -75638,
                                 "score": 13739332
                             },
                             {
                                 "id": "100624725",
                                 "name": "白 (CN)",
-                                "rank": 383,
+                                "rank": 384,
                                 "teamScore": -75694,
                                 "score": 13738878
                             },
                             {
                                 "id": "502887366",
                                 "name": "라무 (KR)",
-                                "rank": 384,
+                                "rank": 385,
                                 "teamScore": -75757,
                                 "score": 13738368
-                            },
-                            {
-                                "id": "500921046",
-                                "name": "쿠미코 (KR)",
-                                "rank": 386,
-                                "teamScore": -76081,
-                                "score": 13735744
                             },
                             {
                                 "id": "700674251",
@@ -204459,12 +204425,12 @@
                                 "p510722": 418,
                                 "p516211": 414,
                                 "p510723": 402,
-                                "p516213": 299,
+                                "p516213": 300,
                                 "p511525": 258,
                                 "p510733": 207,
-                                "p511527": 194,
-                                "p510727": 180,
-                                "p510726": 171,
+                                "p511527": 193,
+                                "p510727": 179,
+                                "p510726": 172,
                                 "p510730": 157,
                                 "p510721": 114,
                                 "p510729": 101,
@@ -204473,8 +204439,8 @@
                                 "p510743": 36,
                                 "p510741": 30,
                                 "p511530": 27,
-                                "p510728": 25,
                                 "p511529": 25,
+                                "p510728": 24,
                                 "p511532": 21,
                                 "p511541": 18,
                                 "p510731": 13,
@@ -204495,10 +204461,10 @@
                                 "p511526": 456,
                                 "p516207": 447,
                                 "p516212": 431,
-                                "p516211": 393,
-                                "p516213": 227,
+                                "p516211": 394,
+                                "p516213": 228,
                                 "p510730": 63,
-                                "p511525": 59,
+                                "p511525": 58,
                                 "p510726": 36,
                                 "p510733": 31,
                                 "p510729": 9,
@@ -204518,11 +204484,11 @@
                                 "p511521": 467,
                                 "p510722": 418,
                                 "p510723": 402,
-                                "p511525": 199,
-                                "p511527": 187,
-                                "p510727": 177,
+                                "p511525": 200,
+                                "p511527": 186,
                                 "p510733": 176,
-                                "p510726": 135,
+                                "p510727": 176,
+                                "p510726": 136,
                                 "p510721": 114,
                                 "p510730": 94,
                                 "p510729": 92,
@@ -204532,10 +204498,10 @@
                                 "p510743": 35,
                                 "p510741": 30,
                                 "p511530": 26,
-                                "p510728": 24,
+                                "p510728": 23,
                                 "p511529": 22,
-                                "p516211": 21,
                                 "p511532": 21,
+                                "p516211": 20,
                                 "p516207": 18,
                                 "p511541": 17,
                                 "p510731": 13,
@@ -204560,12 +204526,12 @@
                                 "d214066": 467,
                                 "d214038": 466,
                                 "d214067": 411,
-                                "d214030": 374,
+                                "d214030": 375,
                                 "d214039": 369,
                                 "d214051": 307,
-                                "d214005": 190,
-                                "d214007": 77,
-                                "d214010": 67,
+                                "d214005": 189,
+                                "d214007": 78,
+                                "d214010": 66,
                                 "d214020": 52,
                                 "d214003": 16,
                                 "d214017": 3,
@@ -204581,12 +204547,12 @@
                                 "d214030": 1
                             },
                             "support": {
-                                "d214030": 373,
+                                "d214030": 374,
                                 "d214067": 319,
                                 "d214051": 288,
-                                "d214005": 190,
-                                "d214007": 77,
-                                "d214010": 67,
+                                "d214005": 189,
+                                "d214007": 78,
+                                "d214010": 66,
                                 "d214020": 52,
                                 "d214003": 16,
                                 "d214039": 13,
@@ -204624,7 +204590,7 @@
                             {
                                 "id": "701503933",
                                 "name": "l3lood (EN)",
-                                "rank": 385,
+                                "rank": 386,
                                 "teamScore": -75904,
                                 "score": 13737177
                             }
@@ -205401,14 +205367,14 @@
                             {
                                 "id": "707088020",
                                 "name": "Aither (EN)",
-                                "rank": 348,
+                                "rank": 349,
                                 "teamScore": -73816,
                                 "score": 13754090
                             },
                             {
                                 "id": "910336217",
                                 "name": "轩辕 (TW)",
-                                "rank": 349,
+                                "rank": 350,
                                 "teamScore": -73826,
                                 "score": 13754009
                             },
