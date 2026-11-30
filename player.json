@@ -2902,6 +2902,12 @@
         "icon": 13902,
         "region": "jp"
     },
+    "300338218": {
+        "name": "Galm",
+        "pastname": [],
+        "icon": 1310011,
+        "region": "jp"
+    },
     "300338260": {
         "name": "teno",
         "pastname": [],
@@ -2950,9 +2956,11 @@
         "region": "jp"
     },
     "300340533": {
-        "name": "ナズナの帽子",
-        "pastname": [],
-        "icon": 15602,
+        "name": "スグハのアホ毛",
+        "pastname": [
+            "ナズナの帽子"
+        ],
+        "icon": 16101,
         "region": "jp"
     },
     "300341185": {
@@ -3074,12 +3082,6 @@
         "icon": 130008,
         "region": "jp"
     },
-    "300350334": {
-        "name": "miz",
-        "pastname": [],
-        "icon": 11401,
-        "region": "jp"
-    },
     "300353685": {
         "name": "しーつ",
         "pastname": [],
@@ -3145,6 +3147,12 @@
         "name": "永遠の名無し",
         "pastname": [],
         "icon": 11401,
+        "region": "jp"
+    },
+    "300368810": {
+        "name": "アキレア",
+        "pastname": [],
+        "icon": 13402,
         "region": "jp"
     },
     "300369707": {
@@ -3215,12 +3223,6 @@
         "name": "戈止",
         "pastname": [],
         "icon": 16002,
-        "region": "jp"
-    },
-    "300397361": {
-        "name": "のらねこのずぅ",
-        "pastname": [],
-        "icon": 102,
         "region": "jp"
     },
     "300398161": {
@@ -3497,12 +3499,6 @@
         "icon": 130003,
         "region": "jp"
     },
-    "300500542": {
-        "name": "あいこすくん",
-        "pastname": [],
-        "icon": 14701,
-        "region": "jp"
-    },
     "300505068": {
         "name": "ユウト77",
         "pastname": [],
@@ -3659,6 +3655,12 @@
         "name": "yosaki",
         "pastname": [],
         "icon": 16001,
+        "region": "jp"
+    },
+    "300579518": {
+        "name": "びみょー",
+        "pastname": [],
+        "icon": 14502,
         "region": "jp"
     },
     "300584057": {
@@ -3891,6 +3893,12 @@
         "icon": 11103,
         "region": "jp"
     },
+    "300746424": {
+        "name": "キミ",
+        "pastname": [],
+        "icon": 15603,
+        "region": "jp"
+    },
     "300757683": {
         "name": "加藤羽未",
         "pastname": [],
@@ -3916,12 +3924,6 @@
         "name": "saku",
         "pastname": [],
         "icon": 130008,
-        "region": "jp"
-    },
-    "300793951": {
-        "name": "リリカ",
-        "pastname": [],
-        "icon": 14403,
         "region": "jp"
     },
     "300799973": {
@@ -4297,12 +4299,6 @@
         "icon": 101,
         "region": "jp"
     },
-    "301145671": {
-        "name": "かぼすん",
-        "pastname": [],
-        "icon": 15601,
-        "region": "jp"
-    },
     "301151926": {
         "name": "ぴあ",
         "pastname": [],
@@ -4310,12 +4306,13 @@
         "region": "jp"
     },
     "301191750": {
-        "name": "牛よりゲイキス",
+        "name": "ごち",
         "pastname": [
+            "牛よりゲイキス",
             "あるて",
             "後地"
         ],
-        "icon": 16002,
+        "icon": 16102,
         "region": "jp"
     },
     "301211201": {
@@ -4478,6 +4475,12 @@
         "icon": 14301,
         "region": "jp"
     },
+    "301507356": {
+        "name": "リリィ",
+        "pastname": [],
+        "icon": 1310011,
+        "region": "jp"
+    },
     "301509448": {
         "name": "すむーてぃ",
         "pastname": [],
@@ -4526,10 +4529,10 @@
         "icon": 130007,
         "region": "jp"
     },
-    "301657757": {
-        "name": "アトリア",
+    "301653489": {
+        "name": "ホワイト",
         "pastname": [],
-        "icon": 130003,
+        "icon": 13002,
         "region": "jp"
     },
     "301660814": {
@@ -4580,6 +4583,12 @@
         "name": "ジュンキチ",
         "pastname": [],
         "icon": 13403,
+        "region": "jp"
+    },
+    "301728924": {
+        "name": "がーーｓ",
+        "pastname": [],
+        "icon": 102,
         "region": "jp"
     },
     "301741421": {
@@ -4638,12 +4647,6 @@
         "name": "おれさま",
         "pastname": [],
         "icon": 15002,
-        "region": "jp"
-    },
-    "301855317": {
-        "name": "FECT_00",
-        "pastname": [],
-        "icon": 13402,
         "region": "jp"
     },
     "301868446": {
@@ -4840,12 +4843,6 @@
         "name": "ハルさん",
         "pastname": [],
         "icon": 11003,
-        "region": "jp"
-    },
-    "302498447": {
-        "name": "sin改",
-        "pastname": [],
-        "icon": 16002,
         "region": "jp"
     },
     "302513475": {
@@ -5441,22 +5438,10 @@
         "icon": 16202,
         "region": "jp"
     },
-    "308491829": {
-        "name": "RUX",
-        "pastname": [],
-        "icon": 130013,
-        "region": "jp"
-    },
     "308499048": {
         "name": "つかつか",
         "pastname": [],
         "icon": 16201,
-        "region": "jp"
-    },
-    "308511919": {
-        "name": "kazu",
-        "pastname": [],
-        "icon": 16202,
         "region": "jp"
     },
     "500332398": {
@@ -6476,6 +6461,12 @@
         "name": "펭덕",
         "pastname": [],
         "icon": 14403,
+        "region": "kr"
+    },
+    "500703064": {
+        "name": "고블린",
+        "pastname": [],
+        "icon": 130005,
         "region": "kr"
     },
     "500703494": {
@@ -7896,6 +7887,12 @@
         "icon": 16201,
         "region": "kr"
     },
+    "509657729": {
+        "name": "마왕체험주간",
+        "pastname": [],
+        "icon": 1310011,
+        "region": "kr"
+    },
     "509710459": {
         "name": "소라",
         "pastname": [],
@@ -8297,7 +8294,7 @@
     "700346869": {
         "name": "Nan0teck",
         "pastname": [],
-        "icon": 10704,
+        "icon": 1310011,
         "region": "en"
     },
     "700346870": {
@@ -9446,12 +9443,6 @@
         "icon": 10304,
         "region": "en"
     },
-    "700642081": {
-        "name": "Gaeun",
-        "pastname": [],
-        "icon": 101,
-        "region": "en"
-    },
     "700648271": {
         "name": "omi",
         "pastname": [],
@@ -9590,12 +9581,6 @@
         "icon": 11203,
         "region": "en"
     },
-    "700730863": {
-        "name": "Rainysin",
-        "pastname": [],
-        "icon": 14401,
-        "region": "en"
-    },
     "700733170": {
         "name": "Andarion",
         "pastname": [],
@@ -9708,6 +9693,12 @@
         "name": "Yoni",
         "pastname": [],
         "icon": 1310012,
+        "region": "en"
+    },
+    "700789674": {
+        "name": "paste",
+        "pastname": [],
+        "icon": 101,
         "region": "en"
     },
     "700792221": {
@@ -9938,12 +9929,6 @@
         "icon": 102,
         "region": "en"
     },
-    "700965863": {
-        "name": "Satori",
-        "pastname": [],
-        "icon": 14403,
-        "region": "en"
-    },
     "700966093": {
         "name": "Akimitsu",
         "pastname": [],
@@ -10133,12 +10118,6 @@
         "name": "Kimzo",
         "pastname": [],
         "icon": 16201,
-        "region": "en"
-    },
-    "701315030": {
-        "name": "Tuntin",
-        "pastname": [],
-        "icon": 11301,
         "region": "en"
     },
     "701316401": {
@@ -10511,6 +10490,12 @@
         "name": "KIKUNOJO",
         "pastname": [],
         "icon": 13502,
+        "region": "en"
+    },
+    "701691652": {
+        "name": "yarintrouble",
+        "pastname": [],
+        "icon": 11001,
         "region": "en"
     },
     "701695523": {
@@ -10910,6 +10895,12 @@
         "name": "Huimu",
         "pastname": [],
         "icon": 13501,
+        "region": "en"
+    },
+    "706554157": {
+        "name": "Dan-Cho",
+        "pastname": [],
+        "icon": 14203,
         "region": "en"
     },
     "706569273": {
@@ -11366,6 +11357,12 @@
         "icon": 15602,
         "region": "tw"
     },
+    "900345945": {
+        "name": "糊塗塌客",
+        "pastname": [],
+        "icon": 13002,
+        "region": "tw"
+    },
     "900346256": {
         "name": "早點出彩別歪",
         "pastname": [],
@@ -11406,6 +11403,12 @@
         "name": "EX咖哩蚌",
         "pastname": [],
         "icon": 130003,
+        "region": "tw"
+    },
+    "900347644": {
+        "name": "亞克列爾",
+        "pastname": [],
+        "icon": 1300142,
         "region": "tw"
     },
     "900348338": {
@@ -11586,6 +11589,12 @@
         "name": "ACha",
         "pastname": [],
         "icon": 14403,
+        "region": "tw"
+    },
+    "900356961": {
+        "name": "神樂",
+        "pastname": [],
+        "icon": 14902,
         "region": "tw"
     },
     "900357190": {
@@ -12055,6 +12064,12 @@
         "icon": 130005,
         "region": "tw"
     },
+    "900405211": {
+        "name": "幽靈小兵",
+        "pastname": [],
+        "icon": 16202,
+        "region": "tw"
+    },
     "900405668": {
         "name": "WildMaou",
         "pastname": [],
@@ -12113,6 +12128,12 @@
         "name": "U7",
         "pastname": [],
         "icon": 15603,
+        "region": "tw"
+    },
+    "900411617": {
+        "name": "ダインスレイフ",
+        "pastname": [],
+        "icon": 15702,
         "region": "tw"
     },
     "900412041": {
@@ -13347,7 +13368,7 @@
     "905097932": {
         "name": "第十六夜",
         "pastname": [],
-        "icon": 14502,
+        "icon": 1310011,
         "region": "tw"
     },
     "905726887": {
@@ -13482,6 +13503,12 @@
         "icon": 14502,
         "region": "tw"
     },
+    "906283549": {
+        "name": "Terry",
+        "pastname": [],
+        "icon": 1300141,
+        "region": "tw"
+    },
     "906296458": {
         "name": "小小惡魔",
         "pastname": [],
@@ -13611,7 +13638,7 @@
     "908860934": {
         "name": "反撃の巨獣",
         "pastname": [],
-        "icon": 16102,
+        "icon": 1300141,
         "region": "tw"
     },
     "908882199": {
@@ -14008,6 +14035,12 @@
         "icon": 130010,
         "region": "tw"
     },
+    "910923624": {
+        "name": "Yaster",
+        "pastname": [],
+        "icon": 14401,
+        "region": "tw"
+    },
     "910924567": {
         "name": "曉",
         "pastname": [],
@@ -14018,6 +14051,12 @@
         "name": "Enson",
         "pastname": [],
         "icon": 15702,
+        "region": "tw"
+    },
+    "910926978": {
+        "name": "露",
+        "pastname": [],
+        "icon": 101,
         "region": "tw"
     },
     "910940460": {
