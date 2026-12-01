@@ -3,23 +3,23 @@
     "uid": "14291125765",
     "gameUid": "701427440",
     "gameName": "AutumnVN",
-    "updatedAt": "2026-11-27T20:00:43.165Z",
+    "updatedAt": "2026-12-01T03:05:28.998Z",
     "totals": {
-        "pulls": 958,
-        "items": 958,
+        "pulls": 965,
+        "items": 965,
         "rateUpItems": 41,
         "rateUpSSR": 9,
         "byRarity": {
-            "R": 810,
-            "SR": 126,
+            "R": 816,
+            "SR": 127,
             "SSR": 22
         },
         "byType": {
             "Char": 95,
-            "Disc": 863
+            "Disc": 870
         },
         "banners": 74,
-        "activeBanners": 7,
+        "activeBanners": 5,
         "bannersWithHistory": 16,
         "sparks": 1,
         "sparkedBannerIds": [
@@ -168,17 +168,17 @@
             "bannerIds": [
                 2
             ],
-            "pulls": 169,
-            "items": 169,
+            "pulls": 176,
+            "items": 176,
             "rateUpItems": 0,
             "rateUpSSR": 0,
             "byRarity": {
-                "R": 149,
-                "SR": 18,
+                "R": 155,
+                "SR": 19,
                 "SSR": 2
             },
             "byType": {
-                "Disc": 169
+                "Disc": 176
             }
         },
         {
@@ -7959,7 +7959,7 @@
             "image": "Cover_11143",
             "startTime": "2026-11-17T12:00:00+08:00",
             "endTime": "2026-12-01T10:59:59+08:00",
-            "active": true,
+            "active": false,
             "rateUp5Star": [
                 {
                     "id": 143,
@@ -7989,22 +7989,13 @@
                 "firstPullTime": null,
                 "lastPullTime": null
             },
-            "pity": {
-                "totalTimes": 940,
-                "gachaTotalTimes": 0,
-                "daysCount": 0,
-                "aupMissTimes": 0,
-                "amissTimes": 0,
-                "aupGuaranteeTimes": 18,
-                "receivedFirstTenReward": false,
-                "receivedGuaranteeReward": false
-            },
+            "pity": null,
             "spark": {
                 "sparkable": true,
                 "threshold": 120,
                 "countedPulls": 0,
                 "historyItems": 0,
-                "bannerPulls": 0,
+                "bannerPulls": null,
                 "sparked": false
             },
             "history": []
@@ -12607,7 +12598,7 @@
             "image": "Cover_21143",
             "startTime": "2026-11-17T12:00:00+08:00",
             "endTime": "2026-12-01T10:59:59+08:00",
-            "active": true,
+            "active": false,
             "rateUp5Star": [
                 {
                     "id": 214016,
@@ -12637,22 +12628,13 @@
                 "firstPullTime": null,
                 "lastPullTime": null
             },
-            "pity": {
-                "totalTimes": 177,
-                "gachaTotalTimes": 0,
-                "daysCount": 0,
-                "aupMissTimes": 51,
-                "amissTimes": 51,
-                "aupGuaranteeTimes": 2,
-                "receivedFirstTenReward": false,
-                "receivedGuaranteeReward": false
-            },
+            "pity": null,
             "spark": {
                 "sparkable": false,
                 "threshold": 120,
                 "countedPulls": 0,
                 "historyItems": 0,
-                "bannerPulls": 0,
+                "bannerPulls": null,
                 "sparked": false
             },
             "history": []
@@ -12774,27 +12756,27 @@
             "rateUp5Star": [],
             "rateUp4Star": [],
             "stats": {
-                "pulls": 169,
-                "items": 169,
+                "pulls": 176,
+                "items": 176,
                 "rateUpItems": 0,
                 "rateUpSSR": 0,
                 "byRarity": {
-                    "R": 149,
-                    "SR": 18,
+                    "R": 155,
+                    "SR": 19,
                     "SSR": 2
                 },
                 "byType": {
-                    "Disc": 169
+                    "Disc": 176
                 },
                 "firstPullTime": 1777683119,
-                "lastPullTime": 1795092287
+                "lastPullTime": 1796092753
             },
             "pity": {
-                "totalTimes": 413,
-                "gachaTotalTimes": 413,
-                "daysCount": 0,
+                "totalTimes": 420,
+                "gachaTotalTimes": 420,
+                "daysCount": 7,
                 "aupMissTimes": 0,
-                "amissTimes": 44,
+                "amissTimes": 51,
                 "aupGuaranteeTimes": 0,
                 "receivedFirstTenReward": false,
                 "receivedGuaranteeReward": false
@@ -12802,12 +12784,117 @@
             "spark": {
                 "sparkable": false,
                 "threshold": 120,
-                "countedPulls": 169,
-                "historyItems": 169,
-                "bannerPulls": 413,
+                "countedPulls": 176,
+                "historyItems": 176,
+                "bannerPulls": 420,
                 "sparked": false
             },
             "history": [
+                {
+                    "time": 1796092753,
+                    "timeISO": "2026-12-01T02:39:13.000Z",
+                    "ids": [
+                        211005
+                    ],
+                    "items": [
+                        {
+                            "id": 211005,
+                            "name": "Lonely Dunes",
+                            "type": "Disc",
+                            "rarity": "R"
+                        }
+                    ]
+                },
+                {
+                    "time": 1796092748,
+                    "timeISO": "2026-12-01T02:39:08.000Z",
+                    "ids": [
+                        211004
+                    ],
+                    "items": [
+                        {
+                            "id": 211004,
+                            "name": "Pink Dream",
+                            "type": "Disc",
+                            "rarity": "R"
+                        }
+                    ]
+                },
+                {
+                    "time": 1796092743,
+                    "timeISO": "2026-12-01T02:39:03.000Z",
+                    "ids": [
+                        212007
+                    ],
+                    "items": [
+                        {
+                            "id": 212007,
+                            "name": "Brave the Wind",
+                            "type": "Disc",
+                            "rarity": "R"
+                        }
+                    ]
+                },
+                {
+                    "time": 1796092739,
+                    "timeISO": "2026-12-01T02:38:59.000Z",
+                    "ids": [
+                        213011
+                    ],
+                    "items": [
+                        {
+                            "id": 213011,
+                            "name": "Meow Rhythm",
+                            "type": "Disc",
+                            "rarity": "SR"
+                        }
+                    ]
+                },
+                {
+                    "time": 1796092734,
+                    "timeISO": "2026-12-01T02:38:54.000Z",
+                    "ids": [
+                        211007
+                    ],
+                    "items": [
+                        {
+                            "id": 211007,
+                            "name": "Starlit Hope",
+                            "type": "Disc",
+                            "rarity": "R"
+                        }
+                    ]
+                },
+                {
+                    "time": 1796092729,
+                    "timeISO": "2026-12-01T02:38:49.000Z",
+                    "ids": [
+                        211007
+                    ],
+                    "items": [
+                        {
+                            "id": 211007,
+                            "name": "Starlit Hope",
+                            "type": "Disc",
+                            "rarity": "R"
+                        }
+                    ]
+                },
+                {
+                    "time": 1796092723,
+                    "timeISO": "2026-12-01T02:38:43.000Z",
+                    "ids": [
+                        211001
+                    ],
+                    "items": [
+                        {
+                            "id": 211001,
+                            "name": "Crisp Morning",
+                            "type": "Disc",
+                            "rarity": "R"
+                        }
+                    ]
+                },
                 {
                     "time": 1795092287,
                     "timeISO": "2026-11-19T12:44:47.000Z",
@@ -15634,6 +15721,83 @@
         }
     },
     "history": [
+        {
+            "bannerId": 2,
+            "bannerName": "Memories Rewind",
+            "storageId": 4,
+            "time": 1796092753,
+            "timeISO": "2026-12-01T02:39:13.000Z",
+            "count": 1,
+            "ids": [
+                211005
+            ]
+        },
+        {
+            "bannerId": 2,
+            "bannerName": "Memories Rewind",
+            "storageId": 4,
+            "time": 1796092748,
+            "timeISO": "2026-12-01T02:39:08.000Z",
+            "count": 1,
+            "ids": [
+                211004
+            ]
+        },
+        {
+            "bannerId": 2,
+            "bannerName": "Memories Rewind",
+            "storageId": 4,
+            "time": 1796092743,
+            "timeISO": "2026-12-01T02:39:03.000Z",
+            "count": 1,
+            "ids": [
+                212007
+            ]
+        },
+        {
+            "bannerId": 2,
+            "bannerName": "Memories Rewind",
+            "storageId": 4,
+            "time": 1796092739,
+            "timeISO": "2026-12-01T02:38:59.000Z",
+            "count": 1,
+            "ids": [
+                213011
+            ]
+        },
+        {
+            "bannerId": 2,
+            "bannerName": "Memories Rewind",
+            "storageId": 4,
+            "time": 1796092734,
+            "timeISO": "2026-12-01T02:38:54.000Z",
+            "count": 1,
+            "ids": [
+                211007
+            ]
+        },
+        {
+            "bannerId": 2,
+            "bannerName": "Memories Rewind",
+            "storageId": 4,
+            "time": 1796092729,
+            "timeISO": "2026-12-01T02:38:49.000Z",
+            "count": 1,
+            "ids": [
+                211007
+            ]
+        },
+        {
+            "bannerId": 2,
+            "bannerName": "Memories Rewind",
+            "storageId": 4,
+            "time": 1796092723,
+            "timeISO": "2026-12-01T02:38:43.000Z",
+            "count": 1,
+            "ids": [
+                211001
+            ]
+        },
         {
             "bannerId": 2,
             "bannerName": "Memories Rewind",
