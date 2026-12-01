@@ -3,13 +3,13 @@
         "Id": "502781392",
         "NickName": "바이푸",
         "HeadIcon": 14404,
-        "Score": 969006,
-        "Rank": 92,
+        "Score": 1074143,
+        "Rank": 69,
         "TitlePrefix": 41,
         "TitleSuffix": 44,
         "Teams": [
             {
-                "BuildScore": 10320,
+                "BuildScore": 10245,
                 "Chars": [
                     {
                         "Id": 162,
@@ -24,27 +24,31 @@
                         "Level": 90
                     }
                 ],
-                "LevelScore": 533869,
+                "LevelScore": 639006,
                 "LevelId": 30,
                 "Discs": [
                     214066,
                     214038,
                     214039,
+                    214030,
                     214067,
-                    214005,
-                    214003
+                    214005
                 ],
                 "Potentials": [
-                    {
-                        "PotentialId": 516202,
-                        "Level": 1
-                    },
                     {
                         "PotentialId": 516201,
                         "Level": 1
                     },
                     {
-                        "PotentialId": 516206,
+                        "PotentialId": 516202,
+                        "Level": 1
+                    },
+                    {
+                        "PotentialId": 516212,
+                        "Level": 6
+                    },
+                    {
+                        "PotentialId": 516205,
                         "Level": 6
                     },
                     {
@@ -56,31 +60,23 @@
                         "Level": 6
                     },
                     {
-                        "PotentialId": 516212,
-                        "Level": 6
-                    },
-                    {
                         "PotentialId": 516207,
                         "Level": 6
                     },
                     {
-                        "PotentialId": 516205,
+                        "PotentialId": 516206,
                         "Level": 6
-                    },
-                    {
-                        "PotentialId": 511521,
-                        "Level": 1
                     },
                     {
                         "PotentialId": 511522,
                         "Level": 1
                     },
                     {
-                        "PotentialId": 511526,
-                        "Level": 6
+                        "PotentialId": 511521,
+                        "Level": 1
                     },
                     {
-                        "PotentialId": 511533,
+                        "PotentialId": 511526,
                         "Level": 6
                     },
                     {
@@ -89,7 +85,11 @@
                     },
                     {
                         "PotentialId": 511525,
-                        "Level": 3
+                        "Level": 6
+                    },
+                    {
+                        "PotentialId": 511533,
+                        "Level": 6
                     },
                     {
                         "PotentialId": 510722,
@@ -100,58 +100,58 @@
                         "Level": 1
                     },
                     {
+                        "PotentialId": 510727,
+                        "Level": 1
+                    },
+                    {
                         "PotentialId": 510725,
                         "Level": 6
                     },
                     {
-                        "PotentialId": 510729,
-                        "Level": 6
-                    },
-                    {
-                        "PotentialId": 510727,
-                        "Level": 1
+                        "PotentialId": 510733,
+                        "Level": 4
                     }
                 ],
                 "Notes": [
-                    {
-                        "Tid": 90022,
-                        "Qty": 46
-                    },
-                    {
-                        "Tid": 90016,
-                        "Qty": 40
-                    },
-                    {
-                        "Tid": 90017,
-                        "Qty": 45
-                    },
-                    {
-                        "Tid": 90015,
-                        "Qty": 45
-                    },
-                    {
-                        "Tid": 90013,
-                        "Qty": 3
-                    },
                     {
                         "Tid": 90012,
                         "Qty": 30
                     },
                     {
+                        "Tid": 90022,
+                        "Qty": 57
+                    },
+                    {
+                        "Tid": 90016,
+                        "Qty": 70
+                    },
+                    {
+                        "Tid": 90017,
+                        "Qty": 15
+                    },
+                    {
+                        "Tid": 90013,
+                        "Qty": 15
+                    },
+                    {
+                        "Tid": 90015,
+                        "Qty": 15
+                    },
+                    {
                         "Tid": 90014,
-                        "Qty": 19
+                        "Qty": 9
                     }
                 ],
                 "ActiveSecondaryIds": [
-                    4066103,
+                    4066104,
                     4066202,
-                    4038103,
+                    4038104,
                     4038202,
-                    4039103,
-                    4039203
+                    4039104,
+                    4039201
                 ],
-                "RecordRank": "35",
-                "BuildCode": "AAAAogAAAHMAAABrzbAAYYbHiAAMAGwIAGAA"
+                "RecordRank": "34",
+                "BuildCode": "AAAAogAAAHMAAABrzbAAYYbNiAAMAGwIAAgA"
             },
             {
                 "BuildScore": 10155,
