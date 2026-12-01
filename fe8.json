@@ -21236,7 +21236,7 @@
             }
         },
         "jp": {
-            "LastRefreshTime": "1796100249",
+            "LastRefreshTime": "1796100849",
             "Self": {},
             "Rank": [
                 {
@@ -21896,17 +21896,17 @@
                     "NickName": "抹茶",
                     "WorldClass": 1,
                     "HeadIcon": 15501,
-                    "Score": 14072363,
+                    "Score": 14073983,
                     "Rank": 5,
                     "TitlePrefix": 51,
                     "TitleSuffix": 38,
                     "Honors": [
                         {
-                            "Id": 119901,
+                            "Id": 119902,
                             "AffinityLV": 18
                         },
                         {
-                            "Id": 119902,
+                            "Id": 119901,
                             "AffinityLV": 18
                         },
                         {
@@ -21932,7 +21932,7 @@
                             ],
                             "BuildScore": 11415,
                             "Damage": 294346008,
-                            "Time": 34523,
+                            "Time": 34323,
                             "Discs": [
                                 214066,
                                 214038,
@@ -38302,7 +38302,7 @@
                     ]
                 }
             ],
-            "Total": 41695,
+            "Total": 41702,
             "UsageByFloor": {
                 "all": [
                     {
@@ -39916,8 +39916,8 @@
                                 "id": "301456191",
                                 "name": "抹茶",
                                 "rank": 5,
-                                "teamScore": -34523,
-                                "score": 14072363
+                                "teamScore": -34323,
+                                "score": 14073983
                             },
                             {
                                 "id": "300405475",
@@ -40704,8 +40704,8 @@
                                 "id": "301456191",
                                 "name": "抹茶",
                                 "rank": 5,
-                                "teamScore": -34523,
-                                "score": 14072363
+                                "teamScore": -34323,
+                                "score": 14073983
                             },
                             {
                                 "id": "300405475",
@@ -41828,7 +41828,7 @@
             }
         },
         "kr": {
-            "LastRefreshTime": "1796100099",
+            "LastRefreshTime": "1796100699",
             "Self": {},
             "Rank": [
                 {
@@ -58907,7 +58907,7 @@
                     ]
                 }
             ],
-            "Total": 9825,
+            "Total": 9826,
             "UsageByFloor": {
                 "all": [
                     {
@@ -105129,12 +105129,179 @@
                     ]
                 },
                 {
+                    "Id": "301456191",
+                    "NickName": "抹茶 (JP)",
+                    "WorldClass": 1,
+                    "HeadIcon": 15501,
+                    "Score": 14073983,
+                    "Rank": 11,
+                    "TitlePrefix": 51,
+                    "TitleSuffix": 38,
+                    "Honors": [
+                        {
+                            "Id": 119902,
+                            "AffinityLV": 18
+                        },
+                        {
+                            "Id": 119901,
+                            "AffinityLV": 18
+                        },
+                        {
+                            "Id": 119903,
+                            "AffinityLV": 18
+                        }
+                    ],
+                    "Teams": [
+                        {
+                            "Chars": [
+                                {
+                                    "Id": 162,
+                                    "Level": 90
+                                },
+                                {
+                                    "Id": 115,
+                                    "Level": 90
+                                },
+                                {
+                                    "Id": 107,
+                                    "Level": 90
+                                }
+                            ],
+                            "BuildScore": 11415,
+                            "Damage": 294346008,
+                            "Time": 34323,
+                            "Discs": [
+                                214066,
+                                214038,
+                                214039,
+                                214067,
+                                214051,
+                                214030
+                            ],
+                            "Potentials": [
+                                {
+                                    "PotentialId": 516201,
+                                    "Level": 1
+                                },
+                                {
+                                    "PotentialId": 516202,
+                                    "Level": 1
+                                },
+                                {
+                                    "PotentialId": 516243,
+                                    "Level": 6
+                                },
+                                {
+                                    "PotentialId": 516211,
+                                    "Level": 3
+                                },
+                                {
+                                    "PotentialId": 516212,
+                                    "Level": 6
+                                },
+                                {
+                                    "PotentialId": 516207,
+                                    "Level": 6
+                                },
+                                {
+                                    "PotentialId": 516206,
+                                    "Level": 6
+                                },
+                                {
+                                    "PotentialId": 516241,
+                                    "Level": 6
+                                },
+                                {
+                                    "PotentialId": 516205,
+                                    "Level": 6
+                                },
+                                {
+                                    "PotentialId": 511522,
+                                    "Level": 1
+                                },
+                                {
+                                    "PotentialId": 511521,
+                                    "Level": 1
+                                },
+                                {
+                                    "PotentialId": 511526,
+                                    "Level": 6
+                                },
+                                {
+                                    "PotentialId": 511533,
+                                    "Level": 6
+                                },
+                                {
+                                    "PotentialId": 511525,
+                                    "Level": 1
+                                },
+                                {
+                                    "PotentialId": 510723,
+                                    "Level": 1
+                                },
+                                {
+                                    "PotentialId": 510722,
+                                    "Level": 1
+                                },
+                                {
+                                    "PotentialId": 510725,
+                                    "Level": 6
+                                },
+                                {
+                                    "PotentialId": 510733,
+                                    "Level": 1
+                                }
+                            ],
+                            "Notes": [
+                                {
+                                    "Tid": 90022,
+                                    "Qty": 72
+                                },
+                                {
+                                    "Tid": 90016,
+                                    "Qty": 77
+                                },
+                                {
+                                    "Tid": 90012,
+                                    "Qty": 60
+                                },
+                                {
+                                    "Tid": 90017,
+                                    "Qty": 15
+                                },
+                                {
+                                    "Tid": 90015,
+                                    "Qty": 15
+                                },
+                                {
+                                    "Tid": 90014,
+                                    "Qty": 18
+                                },
+                                {
+                                    "Tid": 90013,
+                                    "Qty": 4
+                                }
+                            ],
+                            "ActiveSecondaryIds": [
+                                4066105,
+                                4066204,
+                                4038105,
+                                4038204,
+                                4039105,
+                                4039201
+                            ],
+                            "RecordRank": "38",
+                            "BuildCode": "AAAAogAAAHMAAABrzbAB4YbDgAAMAGwAAAIA"
+                        }
+                    ]
+                },
+                {
                     "Id": "508314405",
                     "NickName": "마나 (KR)",
                     "WorldClass": 1,
                     "HeadIcon": 130008,
                     "Score": 14073449,
-                    "Rank": 11,
+                    "Rank": 12,
                     "TitlePrefix": 29,
                     "TitleSuffix": 44,
                     "Honors": [
@@ -105287,173 +105454,6 @@
                             ],
                             "RecordRank": "39",
                             "BuildCode": "AAAAogAAAHMAAABrzbAAaYbNiAAMAGwIAAAI"
-                        }
-                    ]
-                },
-                {
-                    "Id": "301456191",
-                    "NickName": "抹茶 (JP)",
-                    "WorldClass": 1,
-                    "HeadIcon": 15501,
-                    "Score": 14072363,
-                    "Rank": 12,
-                    "TitlePrefix": 51,
-                    "TitleSuffix": 38,
-                    "Honors": [
-                        {
-                            "Id": 119901,
-                            "AffinityLV": 18
-                        },
-                        {
-                            "Id": 119902,
-                            "AffinityLV": 18
-                        },
-                        {
-                            "Id": 119903,
-                            "AffinityLV": 18
-                        }
-                    ],
-                    "Teams": [
-                        {
-                            "Chars": [
-                                {
-                                    "Id": 162,
-                                    "Level": 90
-                                },
-                                {
-                                    "Id": 115,
-                                    "Level": 90
-                                },
-                                {
-                                    "Id": 107,
-                                    "Level": 90
-                                }
-                            ],
-                            "BuildScore": 11415,
-                            "Damage": 294346008,
-                            "Time": 34523,
-                            "Discs": [
-                                214066,
-                                214038,
-                                214039,
-                                214067,
-                                214051,
-                                214030
-                            ],
-                            "Potentials": [
-                                {
-                                    "PotentialId": 516201,
-                                    "Level": 1
-                                },
-                                {
-                                    "PotentialId": 516202,
-                                    "Level": 1
-                                },
-                                {
-                                    "PotentialId": 516243,
-                                    "Level": 6
-                                },
-                                {
-                                    "PotentialId": 516211,
-                                    "Level": 3
-                                },
-                                {
-                                    "PotentialId": 516212,
-                                    "Level": 6
-                                },
-                                {
-                                    "PotentialId": 516207,
-                                    "Level": 6
-                                },
-                                {
-                                    "PotentialId": 516206,
-                                    "Level": 6
-                                },
-                                {
-                                    "PotentialId": 516241,
-                                    "Level": 6
-                                },
-                                {
-                                    "PotentialId": 516205,
-                                    "Level": 6
-                                },
-                                {
-                                    "PotentialId": 511522,
-                                    "Level": 1
-                                },
-                                {
-                                    "PotentialId": 511521,
-                                    "Level": 1
-                                },
-                                {
-                                    "PotentialId": 511526,
-                                    "Level": 6
-                                },
-                                {
-                                    "PotentialId": 511533,
-                                    "Level": 6
-                                },
-                                {
-                                    "PotentialId": 511525,
-                                    "Level": 1
-                                },
-                                {
-                                    "PotentialId": 510723,
-                                    "Level": 1
-                                },
-                                {
-                                    "PotentialId": 510722,
-                                    "Level": 1
-                                },
-                                {
-                                    "PotentialId": 510725,
-                                    "Level": 6
-                                },
-                                {
-                                    "PotentialId": 510733,
-                                    "Level": 1
-                                }
-                            ],
-                            "Notes": [
-                                {
-                                    "Tid": 90022,
-                                    "Qty": 72
-                                },
-                                {
-                                    "Tid": 90016,
-                                    "Qty": 77
-                                },
-                                {
-                                    "Tid": 90012,
-                                    "Qty": 60
-                                },
-                                {
-                                    "Tid": 90017,
-                                    "Qty": 15
-                                },
-                                {
-                                    "Tid": 90015,
-                                    "Qty": 15
-                                },
-                                {
-                                    "Tid": 90014,
-                                    "Qty": 18
-                                },
-                                {
-                                    "Tid": 90013,
-                                    "Qty": 4
-                                }
-                            ],
-                            "ActiveSecondaryIds": [
-                                4066105,
-                                4066204,
-                                4038105,
-                                4038204,
-                                4039105,
-                                4039201
-                            ],
-                            "RecordRank": "38",
-                            "BuildCode": "AAAAogAAAHMAAABrzbAB4YbDgAAMAGwAAAIA"
                         }
                     ]
                 },
@@ -188852,8 +188852,8 @@
                     ]
                 }
             ],
-            "Total": 130608,
-            "LastRefreshTime": "1796100627",
+            "Total": 130616,
+            "LastRefreshTime": "1796100849",
             "UsageByFloor": {
                 "all": [
                     {
@@ -188907,13 +188907,13 @@
                                 "rank": 10
                             },
                             {
-                                "id": "508314405",
-                                "name": "마나 (KR)",
+                                "id": "301456191",
+                                "name": "抹茶 (JP)",
                                 "rank": 11
                             },
                             {
-                                "id": "301456191",
-                                "name": "抹茶 (JP)",
+                                "id": "508314405",
+                                "name": "마나 (KR)",
                                 "rank": 12
                             },
                             {
@@ -191330,13 +191330,13 @@
                                 "rank": 10
                             },
                             {
-                                "id": "508314405",
-                                "name": "마나 (KR)",
+                                "id": "301456191",
+                                "name": "抹茶 (JP)",
                                 "rank": 11
                             },
                             {
-                                "id": "301456191",
-                                "name": "抹茶 (JP)",
+                                "id": "508314405",
+                                "name": "마나 (KR)",
                                 "rank": 12
                             },
                             {
@@ -193733,13 +193733,13 @@
                                 "rank": 10
                             },
                             {
-                                "id": "508314405",
-                                "name": "마나 (KR)",
+                                "id": "301456191",
+                                "name": "抹茶 (JP)",
                                 "rank": 11
                             },
                             {
-                                "id": "301456191",
-                                "name": "抹茶 (JP)",
+                                "id": "508314405",
+                                "name": "마나 (KR)",
                                 "rank": 12
                             },
                             {
@@ -196547,18 +196547,18 @@
                                 "score": 14076422
                             },
                             {
-                                "id": "508314405",
-                                "name": "마나 (KR)",
-                                "rank": 11,
-                                "teamScore": -34389,
-                                "score": 14073449
-                            },
-                            {
                                 "id": "301456191",
                                 "name": "抹茶 (JP)",
+                                "rank": 11,
+                                "teamScore": -34323,
+                                "score": 14073983
+                            },
+                            {
+                                "id": "508314405",
+                                "name": "마나 (KR)",
                                 "rank": 12,
-                                "teamScore": -34523,
-                                "score": 14072363
+                                "teamScore": -34389,
+                                "score": 14073449
                             },
                             {
                                 "id": "500461584",
@@ -200348,18 +200348,18 @@
                                 "score": 14076422
                             },
                             {
-                                "id": "508314405",
-                                "name": "마나 (KR)",
-                                "rank": 11,
-                                "teamScore": -34389,
-                                "score": 14073449
-                            },
-                            {
                                 "id": "301456191",
                                 "name": "抹茶 (JP)",
+                                "rank": 11,
+                                "teamScore": -34323,
+                                "score": 14073983
+                            },
+                            {
+                                "id": "508314405",
+                                "name": "마나 (KR)",
                                 "rank": 12,
-                                "teamScore": -34523,
-                                "score": 14072363
+                                "teamScore": -34389,
+                                "score": 14073449
                             },
                             {
                                 "id": "500461584",
