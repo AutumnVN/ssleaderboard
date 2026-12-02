@@ -62145,7 +62145,7 @@
             }
         },
         "tw": {
-            "LastRefreshTime": "1796184634",
+            "LastRefreshTime": "1796185234",
             "Self": {},
             "Rank": [
                 {
@@ -63358,7 +63358,7 @@
                     "NickName": "Slio",
                     "WorldClass": 1,
                     "HeadIcon": 130002,
-                    "Score": 13954039,
+                    "Score": 13957740,
                     "Rank": 8,
                     "TitlePrefix": 51,
                     "TitleSuffix": 2,
@@ -63391,7 +63391,7 @@
                             ],
                             "BuildScore": 10500,
                             "Damage": 294346008,
-                            "Time": 49131,
+                            "Time": 48674,
                             "Discs": [
                                 214066,
                                 214038,
@@ -68337,7 +68337,7 @@
                         },
                         {
                             "Id": 112162,
-                            "AffinityLV": 34
+                            "AffinityLV": 35
                         }
                     ],
                     "Teams": [
@@ -79420,7 +79420,7 @@
                     ]
                 }
             ],
-            "Total": 11633,
+            "Total": 11634,
             "UsageByFloor": {
                 "all": [
                     {
@@ -81055,8 +81055,8 @@
                                 "id": "900349853",
                                 "name": "Slio",
                                 "rank": 8,
-                                "teamScore": -49131,
-                                "score": 13954039
+                                "teamScore": -48674,
+                                "score": 13957740
                             },
                             {
                                 "id": "901342812",
@@ -81843,8 +81843,8 @@
                                 "id": "900349853",
                                 "name": "Slio",
                                 "rank": 8,
-                                "teamScore": -49131,
-                                "score": 13954039
+                                "teamScore": -48674,
+                                "score": 13957740
                             },
                             {
                                 "id": "901342812",
@@ -120840,12 +120840,184 @@
                     ]
                 },
                 {
+                    "Id": "900349853",
+                    "NickName": "Slio (TW)",
+                    "WorldClass": 1,
+                    "HeadIcon": 130002,
+                    "Score": 13957740,
+                    "Rank": 105,
+                    "TitlePrefix": 51,
+                    "TitleSuffix": 2,
+                    "Honors": [
+                        {
+                            "Id": 111012
+                        },
+                        {
+                            "Id": 117051
+                        },
+                        {
+                            "Id": 118121
+                        }
+                    ],
+                    "Teams": [
+                        {
+                            "Chars": [
+                                {
+                                    "Id": 162,
+                                    "Level": 90
+                                },
+                                {
+                                    "Id": 115,
+                                    "Level": 90
+                                },
+                                {
+                                    "Id": 107,
+                                    "Level": 90
+                                }
+                            ],
+                            "BuildScore": 10500,
+                            "Damage": 294346008,
+                            "Time": 48674,
+                            "Discs": [
+                                214066,
+                                214038,
+                                214039,
+                                214051,
+                                214030,
+                                214005
+                            ],
+                            "Potentials": [
+                                {
+                                    "PotentialId": 516201,
+                                    "Level": 1
+                                },
+                                {
+                                    "PotentialId": 516202,
+                                    "Level": 1
+                                },
+                                {
+                                    "PotentialId": 516243,
+                                    "Level": 6
+                                },
+                                {
+                                    "PotentialId": 516205,
+                                    "Level": 6
+                                },
+                                {
+                                    "PotentialId": 516207,
+                                    "Level": 6
+                                },
+                                {
+                                    "PotentialId": 516241,
+                                    "Level": 6
+                                },
+                                {
+                                    "PotentialId": 516206,
+                                    "Level": 6
+                                },
+                                {
+                                    "PotentialId": 516211,
+                                    "Level": 3
+                                },
+                                {
+                                    "PotentialId": 516212,
+                                    "Level": 6
+                                },
+                                {
+                                    "PotentialId": 516213,
+                                    "Level": 2
+                                },
+                                {
+                                    "PotentialId": 511522,
+                                    "Level": 1
+                                },
+                                {
+                                    "PotentialId": 511521,
+                                    "Level": 1
+                                },
+                                {
+                                    "PotentialId": 511533,
+                                    "Level": 6
+                                },
+                                {
+                                    "PotentialId": 511526,
+                                    "Level": 6
+                                },
+                                {
+                                    "PotentialId": 510722,
+                                    "Level": 1
+                                },
+                                {
+                                    "PotentialId": 510723,
+                                    "Level": 1
+                                },
+                                {
+                                    "PotentialId": 510725,
+                                    "Level": 6
+                                },
+                                {
+                                    "PotentialId": 510733,
+                                    "Level": 1
+                                },
+                                {
+                                    "PotentialId": 510730,
+                                    "Level": 1
+                                }
+                            ],
+                            "Notes": [
+                                {
+                                    "Tid": 90012,
+                                    "Qty": 30
+                                },
+                                {
+                                    "Tid": 90016,
+                                    "Qty": 70
+                                },
+                                {
+                                    "Tid": 90022,
+                                    "Qty": 71
+                                },
+                                {
+                                    "Tid": 90017,
+                                    "Qty": 22
+                                },
+                                {
+                                    "Tid": 90013,
+                                    "Qty": 3
+                                },
+                                {
+                                    "Tid": 90015,
+                                    "Qty": 15
+                                },
+                                {
+                                    "Tid": 90011,
+                                    "Qty": 10
+                                },
+                                {
+                                    "Tid": 90014,
+                                    "Qty": 3
+                                }
+                            ],
+                            "ActiveSecondaryIds": [
+                                4066105,
+                                4066202,
+                                4038105,
+                                4038202,
+                                4039105,
+                                4039201
+                            ],
+                            "RecordRank": "35",
+                            "BuildCode": "AAAAogAAAHMAAABrzbAB5YbBgAAMAGwAIAIA"
+                        }
+                    ]
+                },
+                {
                     "Id": "100552283",
                     "NickName": "木易随永 (CN)",
                     "WorldClass": 1,
                     "HeadIcon": 1310011,
                     "Score": 13954662,
-                    "Rank": 105,
+                    "Rank": 106,
                     "TitlePrefix": 45,
                     "TitleSuffix": 52,
                     "Honors": [
@@ -121005,178 +121177,6 @@
                             ],
                             "RecordRank": "36",
                             "BuildCode": "AAAAogAAAHMAAABrzbADbYbBgAQcAGwAAAoI"
-                        }
-                    ]
-                },
-                {
-                    "Id": "900349853",
-                    "NickName": "Slio (TW)",
-                    "WorldClass": 1,
-                    "HeadIcon": 130002,
-                    "Score": 13954039,
-                    "Rank": 106,
-                    "TitlePrefix": 51,
-                    "TitleSuffix": 2,
-                    "Honors": [
-                        {
-                            "Id": 111012
-                        },
-                        {
-                            "Id": 117051
-                        },
-                        {
-                            "Id": 118121
-                        }
-                    ],
-                    "Teams": [
-                        {
-                            "Chars": [
-                                {
-                                    "Id": 162,
-                                    "Level": 90
-                                },
-                                {
-                                    "Id": 115,
-                                    "Level": 90
-                                },
-                                {
-                                    "Id": 107,
-                                    "Level": 90
-                                }
-                            ],
-                            "BuildScore": 10500,
-                            "Damage": 294346008,
-                            "Time": 49131,
-                            "Discs": [
-                                214066,
-                                214038,
-                                214039,
-                                214051,
-                                214030,
-                                214005
-                            ],
-                            "Potentials": [
-                                {
-                                    "PotentialId": 516201,
-                                    "Level": 1
-                                },
-                                {
-                                    "PotentialId": 516202,
-                                    "Level": 1
-                                },
-                                {
-                                    "PotentialId": 516243,
-                                    "Level": 6
-                                },
-                                {
-                                    "PotentialId": 516205,
-                                    "Level": 6
-                                },
-                                {
-                                    "PotentialId": 516207,
-                                    "Level": 6
-                                },
-                                {
-                                    "PotentialId": 516241,
-                                    "Level": 6
-                                },
-                                {
-                                    "PotentialId": 516206,
-                                    "Level": 6
-                                },
-                                {
-                                    "PotentialId": 516211,
-                                    "Level": 3
-                                },
-                                {
-                                    "PotentialId": 516212,
-                                    "Level": 6
-                                },
-                                {
-                                    "PotentialId": 516213,
-                                    "Level": 2
-                                },
-                                {
-                                    "PotentialId": 511522,
-                                    "Level": 1
-                                },
-                                {
-                                    "PotentialId": 511521,
-                                    "Level": 1
-                                },
-                                {
-                                    "PotentialId": 511533,
-                                    "Level": 6
-                                },
-                                {
-                                    "PotentialId": 511526,
-                                    "Level": 6
-                                },
-                                {
-                                    "PotentialId": 510722,
-                                    "Level": 1
-                                },
-                                {
-                                    "PotentialId": 510723,
-                                    "Level": 1
-                                },
-                                {
-                                    "PotentialId": 510725,
-                                    "Level": 6
-                                },
-                                {
-                                    "PotentialId": 510733,
-                                    "Level": 1
-                                },
-                                {
-                                    "PotentialId": 510730,
-                                    "Level": 1
-                                }
-                            ],
-                            "Notes": [
-                                {
-                                    "Tid": 90012,
-                                    "Qty": 30
-                                },
-                                {
-                                    "Tid": 90016,
-                                    "Qty": 70
-                                },
-                                {
-                                    "Tid": 90022,
-                                    "Qty": 71
-                                },
-                                {
-                                    "Tid": 90017,
-                                    "Qty": 22
-                                },
-                                {
-                                    "Tid": 90013,
-                                    "Qty": 3
-                                },
-                                {
-                                    "Tid": 90015,
-                                    "Qty": 15
-                                },
-                                {
-                                    "Tid": 90011,
-                                    "Qty": 10
-                                },
-                                {
-                                    "Tid": 90014,
-                                    "Qty": 3
-                                }
-                            ],
-                            "ActiveSecondaryIds": [
-                                4066105,
-                                4066202,
-                                4038105,
-                                4038202,
-                                4039105,
-                                4039201
-                            ],
-                            "RecordRank": "35",
-                            "BuildCode": "AAAAogAAAHMAAABrzbAB5YbBgAAMAGwAIAIA"
                         }
                     ]
                 },
@@ -169077,7 +169077,7 @@
                         },
                         {
                             "Id": 112162,
-                            "AffinityLV": 34
+                            "AffinityLV": 35
                         }
                     ],
                     "Teams": [
@@ -188793,8 +188793,8 @@
                     ]
                 }
             ],
-            "Total": 133943,
-            "LastRefreshTime": "1796184913",
+            "Total": 133944,
+            "LastRefreshTime": "1796185234",
             "UsageByFloor": {
                 "all": [
                     {
@@ -189323,13 +189323,13 @@
                                 "rank": 104
                             },
                             {
-                                "id": "100552283",
-                                "name": "木易随永 (CN)",
+                                "id": "900349853",
+                                "name": "Slio (TW)",
                                 "rank": 105
                             },
                             {
-                                "id": "900349853",
-                                "name": "Slio (TW)",
+                                "id": "100552283",
+                                "name": "木易随永 (CN)",
                                 "rank": 106
                             },
                             {
@@ -191751,13 +191751,13 @@
                                 "rank": 104
                             },
                             {
-                                "id": "100552283",
-                                "name": "木易随永 (CN)",
+                                "id": "900349853",
+                                "name": "Slio (TW)",
                                 "rank": 105
                             },
                             {
-                                "id": "900349853",
-                                "name": "Slio (TW)",
+                                "id": "100552283",
+                                "name": "木易随永 (CN)",
                                 "rank": 106
                             },
                             {
@@ -194169,13 +194169,13 @@
                                 "rank": 104
                             },
                             {
-                                "id": "100552283",
-                                "name": "木易随永 (CN)",
+                                "id": "900349853",
+                                "name": "Slio (TW)",
                                 "rank": 105
                             },
                             {
-                                "id": "900349853",
-                                "name": "Slio (TW)",
+                                "id": "100552283",
+                                "name": "木易随永 (CN)",
                                 "rank": 106
                             },
                             {
@@ -197122,18 +197122,18 @@
                                 "score": 13958170
                             },
                             {
-                                "id": "100552283",
-                                "name": "木易随永 (CN)",
-                                "rank": 105,
-                                "teamScore": -49054,
-                                "score": 13954662
-                            },
-                            {
                                 "id": "900349853",
                                 "name": "Slio (TW)",
+                                "rank": 105,
+                                "teamScore": -48674,
+                                "score": 13957740
+                            },
+                            {
+                                "id": "100552283",
+                                "name": "木易随永 (CN)",
                                 "rank": 106,
-                                "teamScore": -49131,
-                                "score": 13954039
+                                "teamScore": -49054,
+                                "score": 13954662
                             },
                             {
                                 "id": "100585753",
@@ -200815,18 +200815,18 @@
                                 "score": 13958170
                             },
                             {
-                                "id": "100552283",
-                                "name": "木易随永 (CN)",
-                                "rank": 105,
-                                "teamScore": -49054,
-                                "score": 13954662
-                            },
-                            {
                                 "id": "900349853",
                                 "name": "Slio (TW)",
+                                "rank": 105,
+                                "teamScore": -48674,
+                                "score": 13957740
+                            },
+                            {
+                                "id": "100552283",
+                                "name": "木易随永 (CN)",
                                 "rank": 106,
-                                "teamScore": -49131,
-                                "score": 13954039
+                                "teamScore": -49054,
+                                "score": 13954662
                             },
                             {
                                 "id": "100585753",
