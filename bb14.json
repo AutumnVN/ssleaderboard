@@ -1,13 +1,13 @@
 {
     "region": {
         "en": {
-            "LastRefreshTime": "1796312438",
+            "LastRefreshTime": "1796313039",
             "Self": {
                 "Id": "701427440",
                 "NickName": "AutumnVN",
                 "HeadIcon": 15602,
                 "Score": 661244,
-                "Rank": 916,
+                "Rank": 918,
                 "TitlePrefix": 57,
                 "TitleSuffix": 58,
                 "Teams": [
@@ -16293,11 +16293,317 @@
                     ]
                 },
                 {
+                    "Id": "707086625",
+                    "NickName": "Watharo",
+                    "HeadIcon": 16101,
+                    "Score": 1520975,
+                    "Rank": 51,
+                    "TitlePrefix": 45,
+                    "TitleSuffix": 2,
+                    "Teams": [
+                        {
+                            "BuildScore": 10650,
+                            "Chars": [
+                                {
+                                    "Id": 162,
+                                    "Level": 90
+                                },
+                                {
+                                    "Id": 107,
+                                    "Level": 90
+                                },
+                                {
+                                    "Id": 115,
+                                    "Level": 90
+                                }
+                            ],
+                            "LevelScore": 929319,
+                            "LevelId": 30,
+                            "Discs": [
+                                214038,
+                                214066,
+                                214039,
+                                214030,
+                                214010,
+                                214067
+                            ],
+                            "Potentials": [
+                                {
+                                    "PotentialId": 516201,
+                                    "Level": 1
+                                },
+                                {
+                                    "PotentialId": 516202,
+                                    "Level": 1
+                                },
+                                {
+                                    "PotentialId": 516211,
+                                    "Level": 6
+                                },
+                                {
+                                    "PotentialId": 516207,
+                                    "Level": 6
+                                },
+                                {
+                                    "PotentialId": 516205,
+                                    "Level": 6
+                                },
+                                {
+                                    "PotentialId": 516241,
+                                    "Level": 6
+                                },
+                                {
+                                    "PotentialId": 516206,
+                                    "Level": 6
+                                },
+                                {
+                                    "PotentialId": 516212,
+                                    "Level": 6
+                                },
+                                {
+                                    "PotentialId": 516243,
+                                    "Level": 6
+                                },
+                                {
+                                    "PotentialId": 516213,
+                                    "Level": 1
+                                },
+                                {
+                                    "PotentialId": 510722,
+                                    "Level": 1
+                                },
+                                {
+                                    "PotentialId": 510723,
+                                    "Level": 1
+                                },
+                                {
+                                    "PotentialId": 510725,
+                                    "Level": 6
+                                },
+                                {
+                                    "PotentialId": 510742,
+                                    "Level": 2
+                                },
+                                {
+                                    "PotentialId": 511522,
+                                    "Level": 1
+                                },
+                                {
+                                    "PotentialId": 511521,
+                                    "Level": 1
+                                },
+                                {
+                                    "PotentialId": 511531,
+                                    "Level": 2
+                                },
+                                {
+                                    "PotentialId": 511526,
+                                    "Level": 6
+                                },
+                                {
+                                    "PotentialId": 511533,
+                                    "Level": 6
+                                }
+                            ],
+                            "Notes": [
+                                {
+                                    "Tid": 90012,
+                                    "Qty": 30
+                                },
+                                {
+                                    "Tid": 90022,
+                                    "Qty": 70
+                                },
+                                {
+                                    "Tid": 90016,
+                                    "Qty": 70
+                                },
+                                {
+                                    "Tid": 90014,
+                                    "Qty": 18
+                                },
+                                {
+                                    "Tid": 90015,
+                                    "Qty": 15
+                                },
+                                {
+                                    "Tid": 90017,
+                                    "Qty": 15
+                                }
+                            ],
+                            "ActiveSecondaryIds": [
+                                4038105,
+                                4038202,
+                                4066105,
+                                4066202,
+                                4039105,
+                                4039201
+                            ],
+                            "RecordRank": "36",
+                            "BuildCode": "AAAAogAAAGsAAABzzbADY4ZsAAAAEMGACAwA"
+                        },
+                        {
+                            "BuildScore": 9795,
+                            "Chars": [
+                                {
+                                    "Id": 156,
+                                    "Level": 90
+                                },
+                                {
+                                    "Id": 149,
+                                    "Level": 90
+                                },
+                                {
+                                    "Id": 161,
+                                    "Level": 90
+                                }
+                            ],
+                            "LevelScore": 591656,
+                            "LevelId": 31,
+                            "Discs": [
+                                214037,
+                                214068,
+                                214023,
+                                214069,
+                                214033,
+                                214036
+                            ],
+                            "Potentials": [
+                                {
+                                    "PotentialId": 515601,
+                                    "Level": 1
+                                },
+                                {
+                                    "PotentialId": 515602,
+                                    "Level": 1
+                                },
+                                {
+                                    "PotentialId": 515606,
+                                    "Level": 6
+                                },
+                                {
+                                    "PotentialId": 515613,
+                                    "Level": 6
+                                },
+                                {
+                                    "PotentialId": 515611,
+                                    "Level": 6
+                                },
+                                {
+                                    "PotentialId": 515610,
+                                    "Level": 6
+                                },
+                                {
+                                    "PotentialId": 515612,
+                                    "Level": 6
+                                },
+                                {
+                                    "PotentialId": 515643,
+                                    "Level": 6
+                                },
+                                {
+                                    "PotentialId": 514923,
+                                    "Level": 1
+                                },
+                                {
+                                    "PotentialId": 514922,
+                                    "Level": 1
+                                },
+                                {
+                                    "PotentialId": 514931,
+                                    "Level": 6
+                                },
+                                {
+                                    "PotentialId": 514930,
+                                    "Level": 1
+                                },
+                                {
+                                    "PotentialId": 514932,
+                                    "Level": 6
+                                },
+                                {
+                                    "PotentialId": 514933,
+                                    "Level": 6
+                                },
+                                {
+                                    "PotentialId": 516122,
+                                    "Level": 1
+                                },
+                                {
+                                    "PotentialId": 516121,
+                                    "Level": 1
+                                },
+                                {
+                                    "PotentialId": 516125,
+                                    "Level": 6
+                                },
+                                {
+                                    "PotentialId": 516133,
+                                    "Level": 6
+                                },
+                                {
+                                    "PotentialId": 516132,
+                                    "Level": 1
+                                },
+                                {
+                                    "PotentialId": 516127,
+                                    "Level": 3
+                                }
+                            ],
+                            "Notes": [
+                                {
+                                    "Tid": 90021,
+                                    "Qty": 70
+                                },
+                                {
+                                    "Tid": 90016,
+                                    "Qty": 55
+                                },
+                                {
+                                    "Tid": 90012,
+                                    "Qty": 25
+                                },
+                                {
+                                    "Tid": 90017,
+                                    "Qty": 25
+                                },
+                                {
+                                    "Tid": 90013,
+                                    "Qty": 11
+                                },
+                                {
+                                    "Tid": 90011,
+                                    "Qty": 15
+                                }
+                            ],
+                            "ActiveSecondaryIds": [
+                                4037104,
+                                4037201,
+                                4068104,
+                                4068201,
+                                4023101,
+                                4023201
+                            ],
+                            "RecordRank": "33",
+                            "BuildCode": "AAAAnAAAAJUAAAChwYAbbAZgADsMAMwYAIwA"
+                        }
+                    ],
+                    "Honors": [
+                        {
+                            "Id": 114005
+                        },
+                        {
+                            "Id": 118121
+                        },
+                        {}
+                    ]
+                },
+                {
                     "Id": "701485352",
                     "NickName": "nekosama",
                     "HeadIcon": 13401,
                     "Score": 1518392,
-                    "Rank": 51,
+                    "Rank": 52,
                     "TitlePrefix": 5,
                     "TitleSuffix": 6,
                     "Teams": [
@@ -16616,7 +16922,7 @@
                     "NickName": "Kuma",
                     "HeadIcon": 1310011,
                     "Score": 1511165,
-                    "Rank": 52,
+                    "Rank": 53,
                     "TitlePrefix": 19,
                     "TitleSuffix": 14,
                     "Teams": [
@@ -16924,7 +17230,7 @@
                     "NickName": "Aona",
                     "HeadIcon": 1310011,
                     "Score": 1508557,
-                    "Rank": 53,
+                    "Rank": 54,
                     "TitlePrefix": 23,
                     "TitleSuffix": 16,
                     "Teams": [
@@ -17263,7 +17569,7 @@
                     "NickName": "LaViR",
                     "HeadIcon": 102,
                     "Score": 1507512,
-                    "Rank": 54,
+                    "Rank": 55,
                     "TitlePrefix": 1,
                     "TitleSuffix": 2,
                     "Teams": [
@@ -17585,316 +17891,6 @@
                     "Honors": [
                         {},
                         {},
-                        {}
-                    ]
-                },
-                {
-                    "Id": "707086625",
-                    "NickName": "Watharo",
-                    "HeadIcon": 16101,
-                    "Score": 1504440,
-                    "Rank": 55,
-                    "TitlePrefix": 45,
-                    "TitleSuffix": 2,
-                    "Teams": [
-                        {
-                            "BuildScore": 10650,
-                            "Chars": [
-                                {
-                                    "Id": 162,
-                                    "Level": 90
-                                },
-                                {
-                                    "Id": 107,
-                                    "Level": 90
-                                },
-                                {
-                                    "Id": 115,
-                                    "Level": 90
-                                }
-                            ],
-                            "LevelScore": 929319,
-                            "LevelId": 30,
-                            "Discs": [
-                                214038,
-                                214066,
-                                214039,
-                                214030,
-                                214010,
-                                214067
-                            ],
-                            "Potentials": [
-                                {
-                                    "PotentialId": 516201,
-                                    "Level": 1
-                                },
-                                {
-                                    "PotentialId": 516202,
-                                    "Level": 1
-                                },
-                                {
-                                    "PotentialId": 516211,
-                                    "Level": 6
-                                },
-                                {
-                                    "PotentialId": 516207,
-                                    "Level": 6
-                                },
-                                {
-                                    "PotentialId": 516205,
-                                    "Level": 6
-                                },
-                                {
-                                    "PotentialId": 516241,
-                                    "Level": 6
-                                },
-                                {
-                                    "PotentialId": 516206,
-                                    "Level": 6
-                                },
-                                {
-                                    "PotentialId": 516212,
-                                    "Level": 6
-                                },
-                                {
-                                    "PotentialId": 516243,
-                                    "Level": 6
-                                },
-                                {
-                                    "PotentialId": 516213,
-                                    "Level": 1
-                                },
-                                {
-                                    "PotentialId": 510722,
-                                    "Level": 1
-                                },
-                                {
-                                    "PotentialId": 510723,
-                                    "Level": 1
-                                },
-                                {
-                                    "PotentialId": 510725,
-                                    "Level": 6
-                                },
-                                {
-                                    "PotentialId": 510742,
-                                    "Level": 2
-                                },
-                                {
-                                    "PotentialId": 511522,
-                                    "Level": 1
-                                },
-                                {
-                                    "PotentialId": 511521,
-                                    "Level": 1
-                                },
-                                {
-                                    "PotentialId": 511531,
-                                    "Level": 2
-                                },
-                                {
-                                    "PotentialId": 511526,
-                                    "Level": 6
-                                },
-                                {
-                                    "PotentialId": 511533,
-                                    "Level": 6
-                                }
-                            ],
-                            "Notes": [
-                                {
-                                    "Tid": 90012,
-                                    "Qty": 30
-                                },
-                                {
-                                    "Tid": 90022,
-                                    "Qty": 70
-                                },
-                                {
-                                    "Tid": 90016,
-                                    "Qty": 70
-                                },
-                                {
-                                    "Tid": 90014,
-                                    "Qty": 18
-                                },
-                                {
-                                    "Tid": 90015,
-                                    "Qty": 15
-                                },
-                                {
-                                    "Tid": 90017,
-                                    "Qty": 15
-                                }
-                            ],
-                            "ActiveSecondaryIds": [
-                                4038105,
-                                4038202,
-                                4066105,
-                                4066202,
-                                4039105,
-                                4039201
-                            ],
-                            "RecordRank": "36",
-                            "BuildCode": "AAAAogAAAGsAAABzzbADY4ZsAAAAEMGACAwA"
-                        },
-                        {
-                            "BuildScore": 10755,
-                            "Chars": [
-                                {
-                                    "Id": 156,
-                                    "Level": 90
-                                },
-                                {
-                                    "Id": 149,
-                                    "Level": 90
-                                },
-                                {
-                                    "Id": 161,
-                                    "Level": 90
-                                }
-                            ],
-                            "LevelScore": 575121,
-                            "LevelId": 31,
-                            "Discs": [
-                                214037,
-                                214068,
-                                214023,
-                                214069,
-                                214033,
-                                214036
-                            ],
-                            "Potentials": [
-                                {
-                                    "PotentialId": 515603,
-                                    "Level": 1
-                                },
-                                {
-                                    "PotentialId": 515602,
-                                    "Level": 1
-                                },
-                                {
-                                    "PotentialId": 515611,
-                                    "Level": 6
-                                },
-                                {
-                                    "PotentialId": 515610,
-                                    "Level": 6
-                                },
-                                {
-                                    "PotentialId": 515606,
-                                    "Level": 6
-                                },
-                                {
-                                    "PotentialId": 515643,
-                                    "Level": 6
-                                },
-                                {
-                                    "PotentialId": 515613,
-                                    "Level": 6
-                                },
-                                {
-                                    "PotentialId": 515612,
-                                    "Level": 6
-                                },
-                                {
-                                    "PotentialId": 515608,
-                                    "Level": 1
-                                },
-                                {
-                                    "PotentialId": 514923,
-                                    "Level": 1
-                                },
-                                {
-                                    "PotentialId": 514922,
-                                    "Level": 1
-                                },
-                                {
-                                    "PotentialId": 514931,
-                                    "Level": 6
-                                },
-                                {
-                                    "PotentialId": 514933,
-                                    "Level": 6
-                                },
-                                {
-                                    "PotentialId": 514932,
-                                    "Level": 6
-                                },
-                                {
-                                    "PotentialId": 514930,
-                                    "Level": 1
-                                },
-                                {
-                                    "PotentialId": 516121,
-                                    "Level": 1
-                                },
-                                {
-                                    "PotentialId": 516122,
-                                    "Level": 1
-                                },
-                                {
-                                    "PotentialId": 516125,
-                                    "Level": 6
-                                },
-                                {
-                                    "PotentialId": 516132,
-                                    "Level": 4
-                                },
-                                {
-                                    "PotentialId": 516133,
-                                    "Level": 6
-                                }
-                            ],
-                            "Notes": [
-                                {
-                                    "Tid": 90021,
-                                    "Qty": 60
-                                },
-                                {
-                                    "Tid": 90016,
-                                    "Qty": 55
-                                },
-                                {
-                                    "Tid": 90012,
-                                    "Qty": 32
-                                },
-                                {
-                                    "Tid": 90017,
-                                    "Qty": 25
-                                },
-                                {
-                                    "Tid": 90011,
-                                    "Qty": 35
-                                },
-                                {
-                                    "Tid": 90013,
-                                    "Qty": 13
-                                },
-                                {
-                                    "Tid": 90015,
-                                    "Qty": 9
-                                }
-                            ],
-                            "ActiveSecondaryIds": [
-                                4037104,
-                                4037202,
-                                4068104,
-                                4068202,
-                                4023102,
-                                4023202
-                            ],
-                            "RecordRank": "36",
-                            "BuildCode": "AAAAnAAAAJUAAAChYYEbbAZgADsMAMwAAgwA"
-                        }
-                    ],
-                    "Honors": [
-                        {
-                            "Id": 114005
-                        },
-                        {
-                            "Id": 118121
-                        },
                         {}
                     ]
                 },
@@ -32522,7 +32518,7 @@
                     ]
                 }
             ],
-            "Total": 7751,
+            "Total": 7761,
             "UsageByFloor": {
                 "30": [
                     {
@@ -32751,23 +32747,23 @@
                                 "rank": 50
                             },
                             {
+                                "id": "707086625",
+                                "name": "Watharo",
+                                "rank": 51
+                            },
+                            {
                                 "id": "700860283",
                                 "name": "Kuma",
-                                "rank": 52
+                                "rank": 53
                             },
                             {
                                 "id": "701835524",
                                 "name": "Aona",
-                                "rank": 53
+                                "rank": 54
                             },
                             {
                                 "id": "700721407",
                                 "name": "LaViR",
-                                "rank": 54
-                            },
-                            {
-                                "id": "707086625",
-                                "name": "Watharo",
                                 "rank": 55
                             },
                             {
@@ -33209,23 +33205,23 @@
                                 "rank": 50
                             },
                             {
+                                "id": "707086625",
+                                "name": "Watharo",
+                                "rank": 51
+                            },
+                            {
                                 "id": "700860283",
                                 "name": "Kuma",
-                                "rank": 52
+                                "rank": 53
                             },
                             {
                                 "id": "701835524",
                                 "name": "Aona",
-                                "rank": 53
+                                "rank": 54
                             },
                             {
                                 "id": "700721407",
                                 "name": "LaViR",
-                                "rank": 54
-                            },
-                            {
-                                "id": "707086625",
-                                "name": "Watharo",
                                 "rank": 55
                             },
                             {
@@ -33657,23 +33653,23 @@
                                 "rank": 50
                             },
                             {
+                                "id": "707086625",
+                                "name": "Watharo",
+                                "rank": 51
+                            },
+                            {
                                 "id": "700860283",
                                 "name": "Kuma",
-                                "rank": 52
+                                "rank": 53
                             },
                             {
                                 "id": "701835524",
                                 "name": "Aona",
-                                "rank": 53
+                                "rank": 54
                             },
                             {
                                 "id": "700721407",
                                 "name": "LaViR",
-                                "rank": 54
-                            },
-                            {
-                                "id": "707086625",
-                                "name": "Watharo",
                                 "rank": 55
                             },
                             {
@@ -34062,7 +34058,7 @@
                             {
                                 "id": "701485352",
                                 "name": "nekosama",
-                                "rank": 51
+                                "rank": 52
                             },
                             {
                                 "id": "701678193",
@@ -34080,7 +34076,7 @@
                             {
                                 "id": "701485352",
                                 "name": "nekosama",
-                                "rank": 51
+                                "rank": 52
                             },
                             {
                                 "id": "701678193",
@@ -34124,7 +34120,7 @@
                             {
                                 "id": "701485352",
                                 "name": "nekosama",
-                                "rank": 51
+                                "rank": 52
                             }
                         ],
                         "rank": 11
@@ -34352,28 +34348,28 @@
                                 "rank": 50
                             },
                             {
+                                "id": "707086625",
+                                "name": "Watharo",
+                                "rank": 51
+                            },
+                            {
                                 "id": "701485352",
                                 "name": "nekosama",
-                                "rank": 51
+                                "rank": 52
                             },
                             {
                                 "id": "700860283",
                                 "name": "Kuma",
-                                "rank": 52
+                                "rank": 53
                             },
                             {
                                 "id": "701835524",
                                 "name": "Aona",
-                                "rank": 53
+                                "rank": 54
                             },
                             {
                                 "id": "700721407",
                                 "name": "LaViR",
-                                "rank": 54
-                            },
-                            {
-                                "id": "707086625",
-                                "name": "Watharo",
                                 "rank": 55
                             },
                             {
@@ -34800,23 +34796,23 @@
                                 "rank": 50
                             },
                             {
+                                "id": "707086625",
+                                "name": "Watharo",
+                                "rank": 51
+                            },
+                            {
                                 "id": "701485352",
                                 "name": "nekosama",
-                                "rank": 51
+                                "rank": 52
                             },
                             {
                                 "id": "700860283",
                                 "name": "Kuma",
-                                "rank": 52
+                                "rank": 53
                             },
                             {
                                 "id": "700721407",
                                 "name": "LaViR",
-                                "rank": 54
-                            },
-                            {
-                                "id": "707086625",
-                                "name": "Watharo",
                                 "rank": 55
                             },
                             {
@@ -35198,14 +35194,14 @@
                                 "rank": 49
                             },
                             {
-                                "id": "701835524",
-                                "name": "Aona",
-                                "rank": 53
-                            },
-                            {
                                 "id": "707086625",
                                 "name": "Watharo",
-                                "rank": 55
+                                "rank": 51
+                            },
+                            {
+                                "id": "701835524",
+                                "name": "Aona",
+                                "rank": 54
                             },
                             {
                                 "id": "700759305",
@@ -35438,17 +35434,17 @@
                             {
                                 "id": "700860283",
                                 "name": "Kuma",
-                                "rank": 52
+                                "rank": 53
                             },
                             {
                                 "id": "701835524",
                                 "name": "Aona",
-                                "rank": 53
+                                "rank": 54
                             },
                             {
                                 "id": "700721407",
                                 "name": "LaViR",
-                                "rank": 54
+                                "rank": 55
                             },
                             {
                                 "id": "701752760",
@@ -35531,7 +35527,7 @@
                             {
                                 "id": "701485352",
                                 "name": "nekosama",
-                                "rank": 51
+                                "rank": 52
                             },
                             {
                                 "id": "701678193",
@@ -36007,28 +36003,28 @@
                                 "rank": 50
                             },
                             {
+                                "id": "707086625",
+                                "name": "Watharo",
+                                "rank": 51
+                            },
+                            {
                                 "id": "701485352",
                                 "name": "nekosama",
-                                "rank": 51
+                                "rank": 52
                             },
                             {
                                 "id": "700860283",
                                 "name": "Kuma",
-                                "rank": 52
+                                "rank": 53
                             },
                             {
                                 "id": "701835524",
                                 "name": "Aona",
-                                "rank": 53
+                                "rank": 54
                             },
                             {
                                 "id": "700721407",
                                 "name": "LaViR",
-                                "rank": 54
-                            },
-                            {
-                                "id": "707086625",
-                                "name": "Watharo",
                                 "rank": 55
                             },
                             {
@@ -36480,28 +36476,28 @@
                                 "rank": 50
                             },
                             {
+                                "id": "707086625",
+                                "name": "Watharo",
+                                "rank": 51
+                            },
+                            {
                                 "id": "701485352",
                                 "name": "nekosama",
-                                "rank": 51
+                                "rank": 52
                             },
                             {
                                 "id": "700860283",
                                 "name": "Kuma",
-                                "rank": 52
+                                "rank": 53
                             },
                             {
                                 "id": "701835524",
                                 "name": "Aona",
-                                "rank": 53
+                                "rank": 54
                             },
                             {
                                 "id": "700721407",
                                 "name": "LaViR",
-                                "rank": 54
-                            },
-                            {
-                                "id": "707086625",
-                                "name": "Watharo",
                                 "rank": 55
                             },
                             {
@@ -36958,23 +36954,23 @@
                                 "rank": 50
                             },
                             {
+                                "id": "707086625",
+                                "name": "Watharo",
+                                "rank": 51
+                            },
+                            {
                                 "id": "700860283",
                                 "name": "Kuma",
-                                "rank": 52
+                                "rank": 53
                             },
                             {
                                 "id": "701835524",
                                 "name": "Aona",
-                                "rank": 53
+                                "rank": 54
                             },
                             {
                                 "id": "700721407",
                                 "name": "LaViR",
-                                "rank": 54
-                            },
-                            {
-                                "id": "707086625",
-                                "name": "Watharo",
                                 "rank": 55
                             },
                             {
@@ -37421,23 +37417,23 @@
                                 "rank": 50
                             },
                             {
+                                "id": "707086625",
+                                "name": "Watharo",
+                                "rank": 51
+                            },
+                            {
                                 "id": "700860283",
                                 "name": "Kuma",
-                                "rank": 52
+                                "rank": 53
                             },
                             {
                                 "id": "701835524",
                                 "name": "Aona",
-                                "rank": 53
+                                "rank": 54
                             },
                             {
                                 "id": "700721407",
                                 "name": "LaViR",
-                                "rank": 54
-                            },
-                            {
-                                "id": "707086625",
-                                "name": "Watharo",
                                 "rank": 55
                             },
                             {
@@ -37849,23 +37845,23 @@
                                 "rank": 50
                             },
                             {
+                                "id": "707086625",
+                                "name": "Watharo",
+                                "rank": 51
+                            },
+                            {
                                 "id": "701485352",
                                 "name": "nekosama",
-                                "rank": 51
+                                "rank": 52
                             },
                             {
                                 "id": "700860283",
                                 "name": "Kuma",
-                                "rank": 52
+                                "rank": 53
                             },
                             {
                                 "id": "700721407",
                                 "name": "LaViR",
-                                "rank": 54
-                            },
-                            {
-                                "id": "707086625",
-                                "name": "Watharo",
                                 "rank": 55
                             },
                             {
@@ -38247,14 +38243,14 @@
                                 "rank": 49
                             },
                             {
-                                "id": "701835524",
-                                "name": "Aona",
-                                "rank": 53
-                            },
-                            {
                                 "id": "707086625",
                                 "name": "Watharo",
-                                "rank": 55
+                                "rank": 51
+                            },
+                            {
+                                "id": "701835524",
+                                "name": "Aona",
+                                "rank": 54
                             },
                             {
                                 "id": "700759305",
@@ -38487,17 +38483,17 @@
                             {
                                 "id": "700860283",
                                 "name": "Kuma",
-                                "rank": 52
+                                "rank": 53
                             },
                             {
                                 "id": "701835524",
                                 "name": "Aona",
-                                "rank": 53
+                                "rank": 54
                             },
                             {
                                 "id": "700721407",
                                 "name": "LaViR",
-                                "rank": 54
+                                "rank": 55
                             },
                             {
                                 "id": "701752760",
@@ -38783,7 +38779,7 @@
                             {
                                 "id": "701485352",
                                 "name": "nekosama",
-                                "rank": 51
+                                "rank": 52
                             },
                             {
                                 "id": "701678193",
@@ -38829,7 +38825,7 @@
                             {
                                 "id": "701485352",
                                 "name": "nekosama",
-                                "rank": 51
+                                "rank": 52
                             },
                             {
                                 "id": "701678193",
@@ -38932,7 +38928,7 @@
                             {
                                 "id": "701485352",
                                 "name": "nekosama",
-                                "rank": 51
+                                "rank": 52
                             }
                         ],
                         "rank": 21
@@ -39116,7 +39112,7 @@
                             {
                                 "id": "701835524",
                                 "name": "Aona",
-                                "rank": 53,
+                                "rank": 54,
                                 "teamScore": 1025024,
                                 "score": 1025024
                             },
@@ -39165,7 +39161,7 @@
                             {
                                 "id": "700860283",
                                 "name": "Kuma",
-                                "rank": 52,
+                                "rank": 53,
                                 "teamScore": 970529,
                                 "score": 970529
                             },
@@ -39200,7 +39196,7 @@
                             {
                                 "id": "707086625",
                                 "name": "Watharo",
-                                "rank": 55,
+                                "rank": 51,
                                 "teamScore": 929319,
                                 "score": 929319
                             },
@@ -39291,7 +39287,7 @@
                             {
                                 "id": "700721407",
                                 "name": "LaViR",
-                                "rank": 54,
+                                "rank": 55,
                                 "teamScore": 823444,
                                 "score": 823444
                             },
@@ -39746,7 +39742,7 @@
                             {
                                 "id": "701485352",
                                 "name": "nekosama",
-                                "rank": 51,
+                                "rank": 52,
                                 "teamScore": 652376,
                                 "score": 652376
                             }
@@ -39754,7 +39750,7 @@
                         "topUser": {
                             "id": "701485352",
                             "name": "nekosama",
-                            "rank": 51,
+                            "rank": 52,
                             "teamScore": 652376,
                             "score": 652376
                         },
@@ -40138,6 +40134,13 @@
                                 "score": 613165
                             },
                             {
+                                "id": "707086625",
+                                "name": "Watharo",
+                                "rank": 51,
+                                "teamScore": 591656,
+                                "score": 591656
+                            },
+                            {
                                 "id": "701404124",
                                 "name": "Mysto",
                                 "rank": 62,
@@ -40150,13 +40153,6 @@
                                 "rank": 56,
                                 "teamScore": 576675,
                                 "score": 576675
-                            },
-                            {
-                                "id": "707086625",
-                                "name": "Watharo",
-                                "rank": 55,
-                                "teamScore": 575121,
-                                "score": 575121
                             },
                             {
                                 "id": "700346870",
@@ -40315,7 +40311,7 @@
                             {
                                 "id": "700721407",
                                 "name": "LaViR",
-                                "rank": 54,
+                                "rank": 55,
                                 "teamScore": 684068,
                                 "score": 684068
                             },
@@ -40350,7 +40346,7 @@
                             {
                                 "id": "700860283",
                                 "name": "Kuma",
-                                "rank": 52,
+                                "rank": 53,
                                 "teamScore": 540636,
                                 "score": 540636
                             },
@@ -40518,7 +40514,7 @@
                             {
                                 "id": "701485352",
                                 "name": "nekosama",
-                                "rank": 51,
+                                "rank": 52,
                                 "teamScore": 866016,
                                 "score": 866016
                             },
@@ -40707,7 +40703,7 @@
                             {
                                 "id": "701835524",
                                 "name": "Aona",
-                                "rank": 53,
+                                "rank": 54,
                                 "teamScore": 483533,
                                 "score": 483533
                             }
@@ -40715,7 +40711,7 @@
                         "topUser": {
                             "id": "701835524",
                             "name": "Aona",
-                            "rank": 53,
+                            "rank": 54,
                             "teamScore": 483533,
                             "score": 483533
                         },
@@ -40912,7 +40908,7 @@
                             {
                                 "id": "701835524",
                                 "name": "Aona",
-                                "rank": 53,
+                                "rank": 54,
                                 "teamScore": 1025024,
                                 "score": 1025024
                             },
@@ -40961,7 +40957,7 @@
                             {
                                 "id": "700860283",
                                 "name": "Kuma",
-                                "rank": 52,
+                                "rank": 53,
                                 "teamScore": 970529,
                                 "score": 970529
                             },
@@ -40996,7 +40992,7 @@
                             {
                                 "id": "707086625",
                                 "name": "Watharo",
-                                "rank": 55,
+                                "rank": 51,
                                 "teamScore": 929319,
                                 "score": 929319
                             },
@@ -41087,7 +41083,7 @@
                             {
                                 "id": "700721407",
                                 "name": "LaViR",
-                                "rank": 54,
+                                "rank": 55,
                                 "teamScore": 823444,
                                 "score": 823444
                             },
@@ -41715,6 +41711,13 @@
                                 "score": 613165
                             },
                             {
+                                "id": "707086625",
+                                "name": "Watharo",
+                                "rank": 51,
+                                "teamScore": 591656,
+                                "score": 591656
+                            },
+                            {
                                 "id": "701404124",
                                 "name": "Mysto",
                                 "rank": 62,
@@ -41727,13 +41730,6 @@
                                 "rank": 56,
                                 "teamScore": 576675,
                                 "score": 576675
-                            },
-                            {
-                                "id": "707086625",
-                                "name": "Watharo",
-                                "rank": 55,
-                                "teamScore": 575121,
-                                "score": 575121
                             },
                             {
                                 "id": "700346870",
@@ -41892,7 +41888,7 @@
                             {
                                 "id": "700721407",
                                 "name": "LaViR",
-                                "rank": 54,
+                                "rank": 55,
                                 "teamScore": 684068,
                                 "score": 684068
                             },
@@ -41927,7 +41923,7 @@
                             {
                                 "id": "700860283",
                                 "name": "Kuma",
-                                "rank": 52,
+                                "rank": 53,
                                 "teamScore": 540636,
                                 "score": 540636
                             },
@@ -42193,7 +42189,7 @@
                             {
                                 "id": "701485352",
                                 "name": "nekosama",
-                                "rank": 51,
+                                "rank": 52,
                                 "teamScore": 866016,
                                 "score": 866016
                             },
@@ -42417,7 +42413,7 @@
                             {
                                 "id": "701485352",
                                 "name": "nekosama",
-                                "rank": 51,
+                                "rank": 52,
                                 "teamScore": 652376,
                                 "score": 652376
                             }
@@ -42425,7 +42421,7 @@
                         "topUser": {
                             "id": "701485352",
                             "name": "nekosama",
-                            "rank": 51,
+                            "rank": 52,
                             "teamScore": 652376,
                             "score": 652376
                         },
@@ -42445,7 +42441,7 @@
                             {
                                 "id": "701835524",
                                 "name": "Aona",
-                                "rank": 53,
+                                "rank": 54,
                                 "teamScore": 483533,
                                 "score": 483533
                             }
@@ -42453,7 +42449,7 @@
                         "topUser": {
                             "id": "701835524",
                             "name": "Aona",
-                            "rank": 53,
+                            "rank": 54,
                             "teamScore": 483533,
                             "score": 483533
                         },
@@ -42638,7 +42634,7 @@
                             {
                                 "id": "701835524",
                                 "name": "Aona",
-                                "rank": 53,
+                                "rank": 54,
                                 "teamScore": 1025024,
                                 "score": 1025024
                             },
@@ -42687,7 +42683,7 @@
                             {
                                 "id": "700860283",
                                 "name": "Kuma",
-                                "rank": 52,
+                                "rank": 53,
                                 "teamScore": 970529,
                                 "score": 970529
                             },
@@ -42722,7 +42718,7 @@
                             {
                                 "id": "707086625",
                                 "name": "Watharo",
-                                "rank": 55,
+                                "rank": 51,
                                 "teamScore": 929319,
                                 "score": 929319
                             },
@@ -42813,7 +42809,7 @@
                             {
                                 "id": "700721407",
                                 "name": "LaViR",
-                                "rank": 54,
+                                "rank": 55,
                                 "teamScore": 823444,
                                 "score": 823444
                             },
@@ -43744,7 +43740,7 @@
                             {
                                 "id": "701485352",
                                 "name": "nekosama",
-                                "rank": 51,
+                                "rank": 52,
                                 "teamScore": 652376,
                                 "score": 652376
                             }
@@ -43752,7 +43748,7 @@
                         "topUser": {
                             "id": "701485352",
                             "name": "nekosama",
-                            "rank": 51,
+                            "rank": 52,
                             "teamScore": 652376,
                             "score": 652376
                         },
@@ -44523,6 +44519,13 @@
                                 "score": 613165
                             },
                             {
+                                "id": "707086625",
+                                "name": "Watharo",
+                                "rank": 51,
+                                "teamScore": 591656,
+                                "score": 591656
+                            },
+                            {
                                 "id": "701404124",
                                 "name": "Mysto",
                                 "rank": 62,
@@ -44535,13 +44538,6 @@
                                 "rank": 56,
                                 "teamScore": 576675,
                                 "score": 576675
-                            },
-                            {
-                                "id": "707086625",
-                                "name": "Watharo",
-                                "rank": 55,
-                                "teamScore": 575121,
-                                "score": 575121
                             },
                             {
                                 "id": "700346870",
@@ -44640,15 +44636,15 @@
                                 "p514931": 61,
                                 "p515643": 60,
                                 "p514930": 59,
-                                "p515601": 53,
+                                "p515601": 54,
                                 "p515611": 49,
-                                "p516127": 42,
+                                "p516127": 43,
                                 "p516126": 42,
                                 "p516132": 12,
                                 "p516141": 8,
-                                "p515603": 8,
-                                "p515608": 8,
                                 "p516131": 8,
+                                "p515603": 7,
+                                "p515608": 7,
                                 "p516143": 5,
                                 "p516129": 4,
                                 "p514943": 4,
@@ -44680,8 +44676,7 @@
                                 "p516131": 2,
                                 "p514943": 2,
                                 "p514930": 1,
-                                "p515609": 1,
-                                "p516132": 1
+                                "p515609": 1
                             },
                             "low": {
                                 "p515602": 61,
@@ -44690,14 +44685,14 @@
                                 "p514923": 61,
                                 "p514922": 61,
                                 "p514930": 58,
-                                "p515601": 53,
+                                "p515601": 54,
                                 "p516126": 25,
                                 "p515611": 20,
-                                "p516127": 18,
-                                "p516132": 11,
+                                "p516127": 19,
+                                "p516132": 12,
                                 "p516141": 8,
-                                "p515603": 8,
-                                "p515608": 8,
+                                "p515603": 7,
+                                "p515608": 7,
                                 "p516131": 6,
                                 "p516143": 5,
                                 "p516129": 4,
@@ -44876,7 +44871,7 @@
                             {
                                 "id": "701485352",
                                 "name": "nekosama",
-                                "rank": 51,
+                                "rank": 52,
                                 "teamScore": 866016,
                                 "score": 866016
                             },
@@ -45054,7 +45049,7 @@
                             {
                                 "id": "700721407",
                                 "name": "LaViR",
-                                "rank": 54,
+                                "rank": 55,
                                 "teamScore": 684068,
                                 "score": 684068
                             },
@@ -45089,7 +45084,7 @@
                             {
                                 "id": "700860283",
                                 "name": "Kuma",
-                                "rank": 52,
+                                "rank": 53,
                                 "teamScore": 540636,
                                 "score": 540636
                             },
@@ -45610,7 +45605,7 @@
                             {
                                 "id": "701835524",
                                 "name": "Aona",
-                                "rank": 53,
+                                "rank": 54,
                                 "teamScore": 483533,
                                 "score": 483533
                             }
@@ -45618,7 +45613,7 @@
                         "topUser": {
                             "id": "701835524",
                             "name": "Aona",
-                            "rank": 53,
+                            "rank": 54,
                             "teamScore": 483533,
                             "score": 483533
                         },
@@ -45989,7 +45984,7 @@
                             {
                                 "id": "701835524",
                                 "name": "Aona",
-                                "rank": 53,
+                                "rank": 54,
                                 "teamScore": 1025024,
                                 "score": 1025024
                             },
@@ -46038,7 +46033,7 @@
                             {
                                 "id": "700860283",
                                 "name": "Kuma",
-                                "rank": 52,
+                                "rank": 53,
                                 "teamScore": 970529,
                                 "score": 970529
                             },
@@ -46073,7 +46068,7 @@
                             {
                                 "id": "707086625",
                                 "name": "Watharo",
-                                "rank": 55,
+                                "rank": 51,
                                 "teamScore": 929319,
                                 "score": 929319
                             },
@@ -46164,7 +46159,7 @@
                             {
                                 "id": "700721407",
                                 "name": "LaViR",
-                                "rank": 54,
+                                "rank": 55,
                                 "teamScore": 823444,
                                 "score": 823444
                             },
@@ -47167,6 +47162,13 @@
                                 "score": 613165
                             },
                             {
+                                "id": "707086625",
+                                "name": "Watharo",
+                                "rank": 51,
+                                "teamScore": 591656,
+                                "score": 591656
+                            },
+                            {
                                 "id": "701404124",
                                 "name": "Mysto",
                                 "rank": 62,
@@ -47179,13 +47181,6 @@
                                 "rank": 56,
                                 "teamScore": 576675,
                                 "score": 576675
-                            },
-                            {
-                                "id": "707086625",
-                                "name": "Watharo",
-                                "rank": 55,
-                                "teamScore": 575121,
-                                "score": 575121
                             },
                             {
                                 "id": "700346870",
@@ -47284,15 +47279,15 @@
                                 "p514931": 61,
                                 "p515643": 60,
                                 "p514930": 59,
-                                "p515601": 53,
+                                "p515601": 54,
                                 "p515611": 49,
-                                "p516127": 42,
+                                "p516127": 43,
                                 "p516126": 42,
                                 "p516132": 12,
                                 "p516141": 8,
-                                "p515603": 8,
-                                "p515608": 8,
                                 "p516131": 8,
+                                "p515603": 7,
+                                "p515608": 7,
                                 "p516143": 5,
                                 "p516129": 4,
                                 "p514943": 4,
@@ -47324,8 +47319,7 @@
                                 "p516131": 2,
                                 "p514943": 2,
                                 "p514930": 1,
-                                "p515609": 1,
-                                "p516132": 1
+                                "p515609": 1
                             },
                             "low": {
                                 "p515602": 61,
@@ -47334,14 +47328,14 @@
                                 "p514923": 61,
                                 "p514922": 61,
                                 "p514930": 58,
-                                "p515601": 53,
+                                "p515601": 54,
                                 "p516126": 25,
                                 "p515611": 20,
-                                "p516127": 18,
-                                "p516132": 11,
+                                "p516127": 19,
+                                "p516132": 12,
                                 "p516141": 8,
-                                "p515603": 8,
-                                "p515608": 8,
+                                "p515603": 7,
+                                "p515608": 7,
                                 "p516131": 6,
                                 "p516143": 5,
                                 "p516129": 4,
@@ -47915,7 +47909,7 @@
                             {
                                 "id": "701485352",
                                 "name": "nekosama",
-                                "rank": 51,
+                                "rank": 52,
                                 "teamScore": 866016,
                                 "score": 866016
                             },
@@ -48093,7 +48087,7 @@
                             {
                                 "id": "700721407",
                                 "name": "LaViR",
-                                "rank": 54,
+                                "rank": 55,
                                 "teamScore": 684068,
                                 "score": 684068
                             },
@@ -48128,7 +48122,7 @@
                             {
                                 "id": "700860283",
                                 "name": "Kuma",
-                                "rank": 52,
+                                "rank": 53,
                                 "teamScore": 540636,
                                 "score": 540636
                             },
@@ -48649,7 +48643,7 @@
                             {
                                 "id": "701485352",
                                 "name": "nekosama",
-                                "rank": 51,
+                                "rank": 52,
                                 "teamScore": 652376,
                                 "score": 652376
                             }
@@ -48657,7 +48651,7 @@
                         "topUser": {
                             "id": "701485352",
                             "name": "nekosama",
-                            "rank": 51,
+                            "rank": 52,
                             "teamScore": 652376,
                             "score": 652376
                         },
@@ -48868,7 +48862,7 @@
                             {
                                 "id": "701835524",
                                 "name": "Aona",
-                                "rank": 53,
+                                "rank": 54,
                                 "teamScore": 483533,
                                 "score": 483533
                             }
@@ -48876,7 +48870,7 @@
                         "topUser": {
                             "id": "701835524",
                             "name": "Aona",
-                            "rank": 53,
+                            "rank": 54,
                             "teamScore": 483533,
                             "score": 483533
                         },
@@ -48960,7 +48954,7 @@
             }
         },
         "jp": {
-            "LastRefreshTime": "1796312550",
+            "LastRefreshTime": "1796313151",
             "Rank": [
                 {
                     "Id": "307278210",
@@ -79393,7 +79387,7 @@
                 },
                 {
                     "Id": "301509448",
-                    "NickName": "すむーてぃ",
+                    "NickName": "卍るブシャー",
                     "HeadIcon": 130003,
                     "Score": 1766961,
                     "Rank": 96,
@@ -81018,7 +81012,7 @@
                     ]
                 }
             ],
-            "Total": 7959,
+            "Total": 7972,
             "UsageByFloor": {
                 "30": [
                     {
@@ -82356,7 +82350,7 @@
                             },
                             {
                                 "id": "301509448",
-                                "name": "すむーてぃ",
+                                "name": "卍るブシャー",
                                 "rank": 96
                             },
                             {
@@ -82424,7 +82418,7 @@
                             },
                             {
                                 "id": "301509448",
-                                "name": "すむーてぃ",
+                                "name": "卍るブシャー",
                                 "rank": 96
                             },
                             {
@@ -82510,7 +82504,7 @@
                             },
                             {
                                 "id": "301509448",
-                                "name": "すむーてぃ",
+                                "name": "卍るブシャー",
                                 "rank": 96
                             }
                         ],
@@ -82961,7 +82955,7 @@
                             },
                             {
                                 "id": "301509448",
-                                "name": "すむーてぃ",
+                                "name": "卍るブシャー",
                                 "rank": 96
                             },
                             {
@@ -83229,7 +83223,7 @@
                             },
                             {
                                 "id": "301509448",
-                                "name": "すむーてぃ",
+                                "name": "卍るブシャー",
                                 "rank": 96
                             },
                             {
@@ -83600,7 +83594,7 @@
                             },
                             {
                                 "id": "301509448",
-                                "name": "すむーてぃ",
+                                "name": "卍るブシャー",
                                 "rank": 96
                             },
                             {
@@ -84725,7 +84719,7 @@
                             },
                             {
                                 "id": "301509448",
-                                "name": "すむーてぃ",
+                                "name": "卍るブシャー",
                                 "rank": 96
                             },
                             {
@@ -85914,7 +85908,7 @@
                             },
                             {
                                 "id": "301509448",
-                                "name": "すむーてぃ",
+                                "name": "卍るブシャー",
                                 "rank": 96
                             },
                             {
@@ -86182,7 +86176,7 @@
                             },
                             {
                                 "id": "301509448",
-                                "name": "すむーてぃ",
+                                "name": "卍るブシャー",
                                 "rank": 96
                             },
                             {
@@ -86945,7 +86939,7 @@
                             },
                             {
                                 "id": "301509448",
-                                "name": "すむーてぃ",
+                                "name": "卍るブシャー",
                                 "rank": 96
                             },
                             {
@@ -87013,7 +87007,7 @@
                             },
                             {
                                 "id": "301509448",
-                                "name": "すむーてぃ",
+                                "name": "卍るブシャー",
                                 "rank": 96
                             },
                             {
@@ -87357,7 +87351,7 @@
                             },
                             {
                                 "id": "301509448",
-                                "name": "すむーてぃ",
+                                "name": "卍るブシャー",
                                 "rank": 96
                             }
                         ],
@@ -88217,7 +88211,7 @@
                         "users": [
                             {
                                 "id": "301509448",
-                                "name": "すむーてぃ",
+                                "name": "卍るブシャー",
                                 "rank": 96,
                                 "teamScore": 833546,
                                 "score": 833546
@@ -88246,7 +88240,7 @@
                         ],
                         "topUser": {
                             "id": "301509448",
-                            "name": "すむーてぃ",
+                            "name": "卍るブシャー",
                             "rank": 96,
                             "teamScore": 833546,
                             "score": 833546
@@ -89255,7 +89249,7 @@
                             },
                             {
                                 "id": "301509448",
-                                "name": "すむーてぃ",
+                                "name": "卍るブシャー",
                                 "rank": 96,
                                 "teamScore": 933415,
                                 "score": 933415
@@ -90811,7 +90805,7 @@
                         "users": [
                             {
                                 "id": "301509448",
-                                "name": "すむーてぃ",
+                                "name": "卍るブシャー",
                                 "rank": 96,
                                 "teamScore": 833546,
                                 "score": 833546
@@ -90840,7 +90834,7 @@
                         ],
                         "topUser": {
                             "id": "301509448",
-                            "name": "すむーてぃ",
+                            "name": "卍るブシャー",
                             "rank": 96,
                             "teamScore": 833546,
                             "score": 833546
@@ -91119,7 +91113,7 @@
                             },
                             {
                                 "id": "301509448",
-                                "name": "すむーてぃ",
+                                "name": "卍るブシャー",
                                 "rank": 96,
                                 "teamScore": 933415,
                                 "score": 933415
@@ -92726,7 +92720,7 @@
                         "users": [
                             {
                                 "id": "301509448",
-                                "name": "すむーてぃ",
+                                "name": "卍るブシャー",
                                 "rank": 96,
                                 "teamScore": 833546,
                                 "score": 833546
@@ -92755,7 +92749,7 @@
                         ],
                         "topUser": {
                             "id": "301509448",
-                            "name": "すむーてぃ",
+                            "name": "卍るブシャー",
                             "rank": 96,
                             "teamScore": 833546,
                             "score": 833546
@@ -94289,7 +94283,7 @@
                             },
                             {
                                 "id": "301509448",
-                                "name": "すむーてぃ",
+                                "name": "卍るブシャー",
                                 "rank": 96,
                                 "teamScore": 933415,
                                 "score": 933415
@@ -97839,7 +97833,7 @@
                             },
                             {
                                 "id": "301509448",
-                                "name": "すむーてぃ",
+                                "name": "卍るブシャー",
                                 "rank": 96,
                                 "teamScore": 933415,
                                 "score": 933415
@@ -98419,7 +98413,7 @@
                         "users": [
                             {
                                 "id": "301509448",
-                                "name": "すむーてぃ",
+                                "name": "卍るブシャー",
                                 "rank": 96,
                                 "teamScore": 833546,
                                 "score": 833546
@@ -98448,7 +98442,7 @@
                         ],
                         "topUser": {
                             "id": "301509448",
-                            "name": "すむーてぃ",
+                            "name": "卍るブシャー",
                             "rank": 96,
                             "teamScore": 833546,
                             "score": 833546
@@ -98972,7 +98966,7 @@
             }
         },
         "kr": {
-            "LastRefreshTime": "1796312463",
+            "LastRefreshTime": "1796313063",
             "Rank": [
                 {
                     "Id": "507501904",
@@ -130861,7 +130855,7 @@
                     ]
                 }
             ],
-            "Total": 1971,
+            "Total": 1973,
             "UsageByFloor": {
                 "30": [
                     {
@@ -312136,7 +312130,7 @@
                 },
                 {
                     "Id": "301509448",
-                    "NickName": "すむーてぃ (JP)",
+                    "NickName": "卍るブシャー (JP)",
                     "HeadIcon": 130003,
                     "Score": 1766961,
                     "Rank": 216,
@@ -351826,11 +351820,317 @@
                     ]
                 },
                 {
+                    "Id": "707086625",
+                    "NickName": "Watharo (EN)",
+                    "HeadIcon": 16101,
+                    "Score": 1520975,
+                    "Rank": 340,
+                    "TitlePrefix": 45,
+                    "TitleSuffix": 2,
+                    "Teams": [
+                        {
+                            "BuildScore": 10650,
+                            "Chars": [
+                                {
+                                    "Id": 162,
+                                    "Level": 90
+                                },
+                                {
+                                    "Id": 107,
+                                    "Level": 90
+                                },
+                                {
+                                    "Id": 115,
+                                    "Level": 90
+                                }
+                            ],
+                            "LevelScore": 929319,
+                            "LevelId": 30,
+                            "Discs": [
+                                214038,
+                                214066,
+                                214039,
+                                214030,
+                                214010,
+                                214067
+                            ],
+                            "Potentials": [
+                                {
+                                    "PotentialId": 516201,
+                                    "Level": 1
+                                },
+                                {
+                                    "PotentialId": 516202,
+                                    "Level": 1
+                                },
+                                {
+                                    "PotentialId": 516211,
+                                    "Level": 6
+                                },
+                                {
+                                    "PotentialId": 516207,
+                                    "Level": 6
+                                },
+                                {
+                                    "PotentialId": 516205,
+                                    "Level": 6
+                                },
+                                {
+                                    "PotentialId": 516241,
+                                    "Level": 6
+                                },
+                                {
+                                    "PotentialId": 516206,
+                                    "Level": 6
+                                },
+                                {
+                                    "PotentialId": 516212,
+                                    "Level": 6
+                                },
+                                {
+                                    "PotentialId": 516243,
+                                    "Level": 6
+                                },
+                                {
+                                    "PotentialId": 516213,
+                                    "Level": 1
+                                },
+                                {
+                                    "PotentialId": 510722,
+                                    "Level": 1
+                                },
+                                {
+                                    "PotentialId": 510723,
+                                    "Level": 1
+                                },
+                                {
+                                    "PotentialId": 510725,
+                                    "Level": 6
+                                },
+                                {
+                                    "PotentialId": 510742,
+                                    "Level": 2
+                                },
+                                {
+                                    "PotentialId": 511522,
+                                    "Level": 1
+                                },
+                                {
+                                    "PotentialId": 511521,
+                                    "Level": 1
+                                },
+                                {
+                                    "PotentialId": 511531,
+                                    "Level": 2
+                                },
+                                {
+                                    "PotentialId": 511526,
+                                    "Level": 6
+                                },
+                                {
+                                    "PotentialId": 511533,
+                                    "Level": 6
+                                }
+                            ],
+                            "Notes": [
+                                {
+                                    "Tid": 90012,
+                                    "Qty": 30
+                                },
+                                {
+                                    "Tid": 90022,
+                                    "Qty": 70
+                                },
+                                {
+                                    "Tid": 90016,
+                                    "Qty": 70
+                                },
+                                {
+                                    "Tid": 90014,
+                                    "Qty": 18
+                                },
+                                {
+                                    "Tid": 90015,
+                                    "Qty": 15
+                                },
+                                {
+                                    "Tid": 90017,
+                                    "Qty": 15
+                                }
+                            ],
+                            "ActiveSecondaryIds": [
+                                4038105,
+                                4038202,
+                                4066105,
+                                4066202,
+                                4039105,
+                                4039201
+                            ],
+                            "RecordRank": "36",
+                            "BuildCode": "AAAAogAAAGsAAABzzbADY4ZsAAAAEMGACAwA"
+                        },
+                        {
+                            "BuildScore": 9795,
+                            "Chars": [
+                                {
+                                    "Id": 156,
+                                    "Level": 90
+                                },
+                                {
+                                    "Id": 149,
+                                    "Level": 90
+                                },
+                                {
+                                    "Id": 161,
+                                    "Level": 90
+                                }
+                            ],
+                            "LevelScore": 591656,
+                            "LevelId": 31,
+                            "Discs": [
+                                214037,
+                                214068,
+                                214023,
+                                214069,
+                                214033,
+                                214036
+                            ],
+                            "Potentials": [
+                                {
+                                    "PotentialId": 515601,
+                                    "Level": 1
+                                },
+                                {
+                                    "PotentialId": 515602,
+                                    "Level": 1
+                                },
+                                {
+                                    "PotentialId": 515606,
+                                    "Level": 6
+                                },
+                                {
+                                    "PotentialId": 515613,
+                                    "Level": 6
+                                },
+                                {
+                                    "PotentialId": 515611,
+                                    "Level": 6
+                                },
+                                {
+                                    "PotentialId": 515610,
+                                    "Level": 6
+                                },
+                                {
+                                    "PotentialId": 515612,
+                                    "Level": 6
+                                },
+                                {
+                                    "PotentialId": 515643,
+                                    "Level": 6
+                                },
+                                {
+                                    "PotentialId": 514923,
+                                    "Level": 1
+                                },
+                                {
+                                    "PotentialId": 514922,
+                                    "Level": 1
+                                },
+                                {
+                                    "PotentialId": 514931,
+                                    "Level": 6
+                                },
+                                {
+                                    "PotentialId": 514930,
+                                    "Level": 1
+                                },
+                                {
+                                    "PotentialId": 514932,
+                                    "Level": 6
+                                },
+                                {
+                                    "PotentialId": 514933,
+                                    "Level": 6
+                                },
+                                {
+                                    "PotentialId": 516122,
+                                    "Level": 1
+                                },
+                                {
+                                    "PotentialId": 516121,
+                                    "Level": 1
+                                },
+                                {
+                                    "PotentialId": 516125,
+                                    "Level": 6
+                                },
+                                {
+                                    "PotentialId": 516133,
+                                    "Level": 6
+                                },
+                                {
+                                    "PotentialId": 516132,
+                                    "Level": 1
+                                },
+                                {
+                                    "PotentialId": 516127,
+                                    "Level": 3
+                                }
+                            ],
+                            "Notes": [
+                                {
+                                    "Tid": 90021,
+                                    "Qty": 70
+                                },
+                                {
+                                    "Tid": 90016,
+                                    "Qty": 55
+                                },
+                                {
+                                    "Tid": 90012,
+                                    "Qty": 25
+                                },
+                                {
+                                    "Tid": 90017,
+                                    "Qty": 25
+                                },
+                                {
+                                    "Tid": 90013,
+                                    "Qty": 11
+                                },
+                                {
+                                    "Tid": 90011,
+                                    "Qty": 15
+                                }
+                            ],
+                            "ActiveSecondaryIds": [
+                                4037104,
+                                4037201,
+                                4068104,
+                                4068201,
+                                4023101,
+                                4023201
+                            ],
+                            "RecordRank": "33",
+                            "BuildCode": "AAAAnAAAAJUAAAChwYAbbAZgADsMAMwYAIwA"
+                        }
+                    ],
+                    "Honors": [
+                        {
+                            "Id": 114005
+                        },
+                        {
+                            "Id": 118121
+                        },
+                        {}
+                    ]
+                },
+                {
                     "Id": "100513022",
                     "NickName": "日到我宫脱的屑 (CN)",
                     "HeadIcon": 1310011,
                     "Score": 1520575,
-                    "Rank": 340,
+                    "Rank": 341,
                     "TitlePrefix": 21,
                     "TitleSuffix": 44,
                     "Teams": [
@@ -352126,7 +352426,7 @@
                     "NickName": "odangyu (KR)",
                     "HeadIcon": 1310011,
                     "Score": 1518946,
-                    "Rank": 341,
+                    "Rank": 342,
                     "TitlePrefix": 41,
                     "TitleSuffix": 2,
                     "Teams": [
@@ -352457,7 +352757,7 @@
                     "NickName": "nekosama (EN)",
                     "HeadIcon": 13401,
                     "Score": 1518392,
-                    "Rank": 342,
+                    "Rank": 343,
                     "TitlePrefix": 5,
                     "TitleSuffix": 6,
                     "Teams": [
@@ -352776,7 +353076,7 @@
                     "NickName": "星流 (TW)",
                     "HeadIcon": 13002,
                     "Score": 1514880,
-                    "Rank": 343,
+                    "Rank": 344,
                     "TitlePrefix": 57,
                     "TitleSuffix": 58,
                     "Teams": [
@@ -353108,7 +353408,7 @@
                     "NickName": "Kuma (EN)",
                     "HeadIcon": 1310011,
                     "Score": 1511165,
-                    "Rank": 344,
+                    "Rank": 345,
                     "TitlePrefix": 19,
                     "TitleSuffix": 14,
                     "Teams": [
@@ -353416,7 +353716,7 @@
                     "NickName": "Aona (EN)",
                     "HeadIcon": 1310011,
                     "Score": 1508557,
-                    "Rank": 345,
+                    "Rank": 346,
                     "TitlePrefix": 23,
                     "TitleSuffix": 16,
                     "Teams": [
@@ -353755,7 +354055,7 @@
                     "NickName": "LaViR (EN)",
                     "HeadIcon": 102,
                     "Score": 1507512,
-                    "Rank": 346,
+                    "Rank": 347,
                     "TitlePrefix": 1,
                     "TitleSuffix": 2,
                     "Teams": [
@@ -354077,316 +354377,6 @@
                     "Honors": [
                         {},
                         {},
-                        {}
-                    ]
-                },
-                {
-                    "Id": "707086625",
-                    "NickName": "Watharo (EN)",
-                    "HeadIcon": 16101,
-                    "Score": 1504440,
-                    "Rank": 347,
-                    "TitlePrefix": 45,
-                    "TitleSuffix": 2,
-                    "Teams": [
-                        {
-                            "BuildScore": 10650,
-                            "Chars": [
-                                {
-                                    "Id": 162,
-                                    "Level": 90
-                                },
-                                {
-                                    "Id": 107,
-                                    "Level": 90
-                                },
-                                {
-                                    "Id": 115,
-                                    "Level": 90
-                                }
-                            ],
-                            "LevelScore": 929319,
-                            "LevelId": 30,
-                            "Discs": [
-                                214038,
-                                214066,
-                                214039,
-                                214030,
-                                214010,
-                                214067
-                            ],
-                            "Potentials": [
-                                {
-                                    "PotentialId": 516201,
-                                    "Level": 1
-                                },
-                                {
-                                    "PotentialId": 516202,
-                                    "Level": 1
-                                },
-                                {
-                                    "PotentialId": 516211,
-                                    "Level": 6
-                                },
-                                {
-                                    "PotentialId": 516207,
-                                    "Level": 6
-                                },
-                                {
-                                    "PotentialId": 516205,
-                                    "Level": 6
-                                },
-                                {
-                                    "PotentialId": 516241,
-                                    "Level": 6
-                                },
-                                {
-                                    "PotentialId": 516206,
-                                    "Level": 6
-                                },
-                                {
-                                    "PotentialId": 516212,
-                                    "Level": 6
-                                },
-                                {
-                                    "PotentialId": 516243,
-                                    "Level": 6
-                                },
-                                {
-                                    "PotentialId": 516213,
-                                    "Level": 1
-                                },
-                                {
-                                    "PotentialId": 510722,
-                                    "Level": 1
-                                },
-                                {
-                                    "PotentialId": 510723,
-                                    "Level": 1
-                                },
-                                {
-                                    "PotentialId": 510725,
-                                    "Level": 6
-                                },
-                                {
-                                    "PotentialId": 510742,
-                                    "Level": 2
-                                },
-                                {
-                                    "PotentialId": 511522,
-                                    "Level": 1
-                                },
-                                {
-                                    "PotentialId": 511521,
-                                    "Level": 1
-                                },
-                                {
-                                    "PotentialId": 511531,
-                                    "Level": 2
-                                },
-                                {
-                                    "PotentialId": 511526,
-                                    "Level": 6
-                                },
-                                {
-                                    "PotentialId": 511533,
-                                    "Level": 6
-                                }
-                            ],
-                            "Notes": [
-                                {
-                                    "Tid": 90012,
-                                    "Qty": 30
-                                },
-                                {
-                                    "Tid": 90022,
-                                    "Qty": 70
-                                },
-                                {
-                                    "Tid": 90016,
-                                    "Qty": 70
-                                },
-                                {
-                                    "Tid": 90014,
-                                    "Qty": 18
-                                },
-                                {
-                                    "Tid": 90015,
-                                    "Qty": 15
-                                },
-                                {
-                                    "Tid": 90017,
-                                    "Qty": 15
-                                }
-                            ],
-                            "ActiveSecondaryIds": [
-                                4038105,
-                                4038202,
-                                4066105,
-                                4066202,
-                                4039105,
-                                4039201
-                            ],
-                            "RecordRank": "36",
-                            "BuildCode": "AAAAogAAAGsAAABzzbADY4ZsAAAAEMGACAwA"
-                        },
-                        {
-                            "BuildScore": 10755,
-                            "Chars": [
-                                {
-                                    "Id": 156,
-                                    "Level": 90
-                                },
-                                {
-                                    "Id": 149,
-                                    "Level": 90
-                                },
-                                {
-                                    "Id": 161,
-                                    "Level": 90
-                                }
-                            ],
-                            "LevelScore": 575121,
-                            "LevelId": 31,
-                            "Discs": [
-                                214037,
-                                214068,
-                                214023,
-                                214069,
-                                214033,
-                                214036
-                            ],
-                            "Potentials": [
-                                {
-                                    "PotentialId": 515603,
-                                    "Level": 1
-                                },
-                                {
-                                    "PotentialId": 515602,
-                                    "Level": 1
-                                },
-                                {
-                                    "PotentialId": 515611,
-                                    "Level": 6
-                                },
-                                {
-                                    "PotentialId": 515610,
-                                    "Level": 6
-                                },
-                                {
-                                    "PotentialId": 515606,
-                                    "Level": 6
-                                },
-                                {
-                                    "PotentialId": 515643,
-                                    "Level": 6
-                                },
-                                {
-                                    "PotentialId": 515613,
-                                    "Level": 6
-                                },
-                                {
-                                    "PotentialId": 515612,
-                                    "Level": 6
-                                },
-                                {
-                                    "PotentialId": 515608,
-                                    "Level": 1
-                                },
-                                {
-                                    "PotentialId": 514923,
-                                    "Level": 1
-                                },
-                                {
-                                    "PotentialId": 514922,
-                                    "Level": 1
-                                },
-                                {
-                                    "PotentialId": 514931,
-                                    "Level": 6
-                                },
-                                {
-                                    "PotentialId": 514933,
-                                    "Level": 6
-                                },
-                                {
-                                    "PotentialId": 514932,
-                                    "Level": 6
-                                },
-                                {
-                                    "PotentialId": 514930,
-                                    "Level": 1
-                                },
-                                {
-                                    "PotentialId": 516121,
-                                    "Level": 1
-                                },
-                                {
-                                    "PotentialId": 516122,
-                                    "Level": 1
-                                },
-                                {
-                                    "PotentialId": 516125,
-                                    "Level": 6
-                                },
-                                {
-                                    "PotentialId": 516132,
-                                    "Level": 4
-                                },
-                                {
-                                    "PotentialId": 516133,
-                                    "Level": 6
-                                }
-                            ],
-                            "Notes": [
-                                {
-                                    "Tid": 90021,
-                                    "Qty": 60
-                                },
-                                {
-                                    "Tid": 90016,
-                                    "Qty": 55
-                                },
-                                {
-                                    "Tid": 90012,
-                                    "Qty": 32
-                                },
-                                {
-                                    "Tid": 90017,
-                                    "Qty": 25
-                                },
-                                {
-                                    "Tid": 90011,
-                                    "Qty": 35
-                                },
-                                {
-                                    "Tid": 90013,
-                                    "Qty": 13
-                                },
-                                {
-                                    "Tid": 90015,
-                                    "Qty": 9
-                                }
-                            ],
-                            "ActiveSecondaryIds": [
-                                4037104,
-                                4037202,
-                                4068104,
-                                4068202,
-                                4023102,
-                                4023202
-                            ],
-                            "RecordRank": "36",
-                            "BuildCode": "AAAAnAAAAJUAAAChYYEbbAZgADsMAMwAAgwA"
-                        }
-                    ],
-                    "Honors": [
-                        {
-                            "Id": 114005
-                        },
-                        {
-                            "Id": 118121
-                        },
                         {}
                     ]
                 },
@@ -404218,8 +404208,8 @@
                     ]
                 }
             ],
-            "Total": 29940,
-            "LastRefreshTime": "1796313016",
+            "Total": 29965,
+            "LastRefreshTime": "1796313151",
             "UsageByFloor": {
                 "30": [
                     {
@@ -405608,38 +405598,38 @@
                                 "rank": 339
                             },
                             {
+                                "id": "707086625",
+                                "name": "Watharo (EN)",
+                                "rank": 340
+                            },
+                            {
                                 "id": "100513022",
                                 "name": "日到我宫脱的屑 (CN)",
-                                "rank": 340
+                                "rank": 341
                             },
                             {
                                 "id": "501612249",
                                 "name": "odangyu (KR)",
-                                "rank": 341
+                                "rank": 342
                             },
                             {
                                 "id": "900617915",
                                 "name": "星流 (TW)",
-                                "rank": 343
+                                "rank": 344
                             },
                             {
                                 "id": "700860283",
                                 "name": "Kuma (EN)",
-                                "rank": 344
+                                "rank": 345
                             },
                             {
                                 "id": "701835524",
                                 "name": "Aona (EN)",
-                                "rank": 345
+                                "rank": 346
                             },
                             {
                                 "id": "700721407",
                                 "name": "LaViR (EN)",
-                                "rank": 346
-                            },
-                            {
-                                "id": "707086625",
-                                "name": "Watharo (EN)",
                                 "rank": 347
                             },
                             {
@@ -407751,38 +407741,38 @@
                                 "rank": 339
                             },
                             {
+                                "id": "707086625",
+                                "name": "Watharo (EN)",
+                                "rank": 340
+                            },
+                            {
                                 "id": "100513022",
                                 "name": "日到我宫脱的屑 (CN)",
-                                "rank": 340
+                                "rank": 341
                             },
                             {
                                 "id": "501612249",
                                 "name": "odangyu (KR)",
-                                "rank": 341
+                                "rank": 342
                             },
                             {
                                 "id": "900617915",
                                 "name": "星流 (TW)",
-                                "rank": 343
+                                "rank": 344
                             },
                             {
                                 "id": "700860283",
                                 "name": "Kuma (EN)",
-                                "rank": 344
+                                "rank": 345
                             },
                             {
                                 "id": "701835524",
                                 "name": "Aona (EN)",
-                                "rank": 345
+                                "rank": 346
                             },
                             {
                                 "id": "700721407",
                                 "name": "LaViR (EN)",
-                                "rank": 346
-                            },
-                            {
-                                "id": "707086625",
-                                "name": "Watharo (EN)",
                                 "rank": 347
                             },
                             {
@@ -409869,38 +409859,38 @@
                                 "rank": 339
                             },
                             {
+                                "id": "707086625",
+                                "name": "Watharo (EN)",
+                                "rank": 340
+                            },
+                            {
                                 "id": "100513022",
                                 "name": "日到我宫脱的屑 (CN)",
-                                "rank": 340
+                                "rank": 341
                             },
                             {
                                 "id": "501612249",
                                 "name": "odangyu (KR)",
-                                "rank": 341
+                                "rank": 342
                             },
                             {
                                 "id": "900617915",
                                 "name": "星流 (TW)",
-                                "rank": 343
+                                "rank": 344
                             },
                             {
                                 "id": "700860283",
                                 "name": "Kuma (EN)",
-                                "rank": 344
+                                "rank": 345
                             },
                             {
                                 "id": "701835524",
                                 "name": "Aona (EN)",
-                                "rank": 345
+                                "rank": 346
                             },
                             {
                                 "id": "700721407",
                                 "name": "LaViR (EN)",
-                                "rank": 346
-                            },
-                            {
-                                "id": "707086625",
-                                "name": "Watharo (EN)",
                                 "rank": 347
                             },
                             {
@@ -411367,7 +411357,7 @@
                             },
                             {
                                 "id": "301509448",
-                                "name": "すむーてぃ (JP)",
+                                "name": "卍るブシャー (JP)",
                                 "rank": 216
                             },
                             {
@@ -411393,7 +411383,7 @@
                             {
                                 "id": "701485352",
                                 "name": "nekosama (EN)",
-                                "rank": 342
+                                "rank": 343
                             },
                             {
                                 "id": "701678193",
@@ -411470,7 +411460,7 @@
                             },
                             {
                                 "id": "301509448",
-                                "name": "すむーてぃ (JP)",
+                                "name": "卍るブシャー (JP)",
                                 "rank": 216
                             },
                             {
@@ -411496,7 +411486,7 @@
                             {
                                 "id": "701485352",
                                 "name": "nekosama (EN)",
-                                "rank": 342
+                                "rank": 343
                             },
                             {
                                 "id": "701678193",
@@ -411659,13 +411649,13 @@
                             },
                             {
                                 "id": "301509448",
-                                "name": "すむーてぃ (JP)",
+                                "name": "卍るブシャー (JP)",
                                 "rank": 216
                             },
                             {
                                 "id": "701485352",
                                 "name": "nekosama (EN)",
-                                "rank": 342
+                                "rank": 343
                             }
                         ],
                         "rank": 11
@@ -412650,7 +412640,7 @@
                             },
                             {
                                 "id": "301509448",
-                                "name": "すむーてぃ (JP)",
+                                "name": "卍るブシャー (JP)",
                                 "rank": 216
                             },
                             {
@@ -413179,43 +413169,43 @@
                                 "rank": 339
                             },
                             {
+                                "id": "707086625",
+                                "name": "Watharo (EN)",
+                                "rank": 340
+                            },
+                            {
                                 "id": "100513022",
                                 "name": "日到我宫脱的屑 (CN)",
-                                "rank": 340
+                                "rank": 341
                             },
                             {
                                 "id": "501612249",
                                 "name": "odangyu (KR)",
-                                "rank": 341
+                                "rank": 342
                             },
                             {
                                 "id": "701485352",
                                 "name": "nekosama (EN)",
-                                "rank": 342
+                                "rank": 343
                             },
                             {
                                 "id": "900617915",
                                 "name": "星流 (TW)",
-                                "rank": 343
+                                "rank": 344
                             },
                             {
                                 "id": "700860283",
                                 "name": "Kuma (EN)",
-                                "rank": 344
+                                "rank": 345
                             },
                             {
                                 "id": "701835524",
                                 "name": "Aona (EN)",
-                                "rank": 345
+                                "rank": 346
                             },
                             {
                                 "id": "700721407",
                                 "name": "LaViR (EN)",
-                                "rank": 346
-                            },
-                            {
-                                "id": "707086625",
-                                "name": "Watharo (EN)",
                                 "rank": 347
                             },
                             {
@@ -414583,7 +414573,7 @@
                             },
                             {
                                 "id": "301509448",
-                                "name": "すむーてぃ (JP)",
+                                "name": "卍るブシャー (JP)",
                                 "rank": 216
                             },
                             {
@@ -415097,38 +415087,38 @@
                                 "rank": 339
                             },
                             {
+                                "id": "707086625",
+                                "name": "Watharo (EN)",
+                                "rank": 340
+                            },
+                            {
                                 "id": "100513022",
                                 "name": "日到我宫脱的屑 (CN)",
-                                "rank": 340
+                                "rank": 341
                             },
                             {
                                 "id": "501612249",
                                 "name": "odangyu (KR)",
-                                "rank": 341
+                                "rank": 342
                             },
                             {
                                 "id": "701485352",
                                 "name": "nekosama (EN)",
-                                "rank": 342
+                                "rank": 343
                             },
                             {
                                 "id": "900617915",
                                 "name": "星流 (TW)",
-                                "rank": 343
+                                "rank": 344
                             },
                             {
                                 "id": "700860283",
                                 "name": "Kuma (EN)",
-                                "rank": 344
+                                "rank": 345
                             },
                             {
                                 "id": "700721407",
                                 "name": "LaViR (EN)",
-                                "rank": 346
-                            },
-                            {
-                                "id": "707086625",
-                                "name": "Watharo (EN)",
                                 "rank": 347
                             },
                             {
@@ -416755,24 +416745,24 @@
                                 "rank": 339
                             },
                             {
+                                "id": "707086625",
+                                "name": "Watharo (EN)",
+                                "rank": 340
+                            },
+                            {
                                 "id": "100513022",
                                 "name": "日到我宫脱的屑 (CN)",
-                                "rank": 340
+                                "rank": 341
                             },
                             {
                                 "id": "900617915",
                                 "name": "星流 (TW)",
-                                "rank": 343
+                                "rank": 344
                             },
                             {
                                 "id": "701835524",
                                 "name": "Aona (EN)",
-                                "rank": 345
-                            },
-                            {
-                                "id": "707086625",
-                                "name": "Watharo (EN)",
-                                "rank": 347
+                                "rank": 346
                             },
                             {
                                 "id": "700759305",
@@ -417680,22 +417670,22 @@
                             {
                                 "id": "501612249",
                                 "name": "odangyu (KR)",
-                                "rank": 341
+                                "rank": 342
                             },
                             {
                                 "id": "700860283",
                                 "name": "Kuma (EN)",
-                                "rank": 344
+                                "rank": 345
                             },
                             {
                                 "id": "701835524",
                                 "name": "Aona (EN)",
-                                "rank": 345
+                                "rank": 346
                             },
                             {
                                 "id": "700721407",
                                 "name": "LaViR (EN)",
-                                "rank": 346
+                                "rank": 347
                             },
                             {
                                 "id": "500735064",
@@ -418022,7 +418012,7 @@
                             },
                             {
                                 "id": "301509448",
-                                "name": "すむーてぃ (JP)",
+                                "name": "卍るブシャー (JP)",
                                 "rank": 216
                             },
                             {
@@ -418068,7 +418058,7 @@
                             {
                                 "id": "701485352",
                                 "name": "nekosama (EN)",
-                                "rank": 342
+                                "rank": 343
                             },
                             {
                                 "id": "701678193",
@@ -420522,7 +420512,7 @@
                             },
                             {
                                 "id": "301509448",
-                                "name": "すむーてぃ (JP)",
+                                "name": "卍るブシャー (JP)",
                                 "rank": 216
                             },
                             {
@@ -421116,43 +421106,43 @@
                                 "rank": 339
                             },
                             {
+                                "id": "707086625",
+                                "name": "Watharo (EN)",
+                                "rank": 340
+                            },
+                            {
                                 "id": "100513022",
                                 "name": "日到我宫脱的屑 (CN)",
-                                "rank": 340
+                                "rank": 341
                             },
                             {
                                 "id": "501612249",
                                 "name": "odangyu (KR)",
-                                "rank": 341
+                                "rank": 342
                             },
                             {
                                 "id": "701485352",
                                 "name": "nekosama (EN)",
-                                "rank": 342
+                                "rank": 343
                             },
                             {
                                 "id": "900617915",
                                 "name": "星流 (TW)",
-                                "rank": 343
+                                "rank": 344
                             },
                             {
                                 "id": "700860283",
                                 "name": "Kuma (EN)",
-                                "rank": 344
+                                "rank": 345
                             },
                             {
                                 "id": "701835524",
                                 "name": "Aona (EN)",
-                                "rank": 345
+                                "rank": 346
                             },
                             {
                                 "id": "700721407",
                                 "name": "LaViR (EN)",
-                                "rank": 346
-                            },
-                            {
-                                "id": "707086625",
-                                "name": "Watharo (EN)",
                                 "rank": 347
                             },
                             {
@@ -423469,38 +423459,38 @@
                                 "rank": 339
                             },
                             {
+                                "id": "707086625",
+                                "name": "Watharo (EN)",
+                                "rank": 340
+                            },
+                            {
                                 "id": "100513022",
                                 "name": "日到我宫脱的屑 (CN)",
-                                "rank": 340
+                                "rank": 341
                             },
                             {
                                 "id": "501612249",
                                 "name": "odangyu (KR)",
-                                "rank": 341
+                                "rank": 342
                             },
                             {
                                 "id": "900617915",
                                 "name": "星流 (TW)",
-                                "rank": 343
+                                "rank": 344
                             },
                             {
                                 "id": "700860283",
                                 "name": "Kuma (EN)",
-                                "rank": 344
+                                "rank": 345
                             },
                             {
                                 "id": "701835524",
                                 "name": "Aona (EN)",
-                                "rank": 345
+                                "rank": 346
                             },
                             {
                                 "id": "700721407",
                                 "name": "LaViR (EN)",
-                                "rank": 346
-                            },
-                            {
-                                "id": "707086625",
-                                "name": "Watharo (EN)",
                                 "rank": 347
                             },
                             {
@@ -425782,38 +425772,38 @@
                                 "rank": 339
                             },
                             {
+                                "id": "707086625",
+                                "name": "Watharo (EN)",
+                                "rank": 340
+                            },
+                            {
                                 "id": "100513022",
                                 "name": "日到我宫脱的屑 (CN)",
-                                "rank": 340
+                                "rank": 341
                             },
                             {
                                 "id": "501612249",
                                 "name": "odangyu (KR)",
-                                "rank": 341
+                                "rank": 342
                             },
                             {
                                 "id": "900617915",
                                 "name": "星流 (TW)",
-                                "rank": 343
+                                "rank": 344
                             },
                             {
                                 "id": "700860283",
                                 "name": "Kuma (EN)",
-                                "rank": 344
+                                "rank": 345
                             },
                             {
                                 "id": "701835524",
                                 "name": "Aona (EN)",
-                                "rank": 345
+                                "rank": 346
                             },
                             {
                                 "id": "700721407",
                                 "name": "LaViR (EN)",
-                                "rank": 346
-                            },
-                            {
-                                "id": "707086625",
-                                "name": "Watharo (EN)",
                                 "rank": 347
                             },
                             {
@@ -427351,7 +427341,7 @@
                             },
                             {
                                 "id": "301509448",
-                                "name": "すむーてぃ (JP)",
+                                "name": "卍るブシャー (JP)",
                                 "rank": 216
                             },
                             {
@@ -427880,43 +427870,43 @@
                                 "rank": 339
                             },
                             {
+                                "id": "707086625",
+                                "name": "Watharo (EN)",
+                                "rank": 340
+                            },
+                            {
                                 "id": "100513022",
                                 "name": "日到我宫脱的屑 (CN)",
-                                "rank": 340
+                                "rank": 341
                             },
                             {
                                 "id": "501612249",
                                 "name": "odangyu (KR)",
-                                "rank": 341
+                                "rank": 342
                             },
                             {
                                 "id": "701485352",
                                 "name": "nekosama (EN)",
-                                "rank": 342
+                                "rank": 343
                             },
                             {
                                 "id": "900617915",
                                 "name": "星流 (TW)",
-                                "rank": 343
+                                "rank": 344
                             },
                             {
                                 "id": "700860283",
                                 "name": "Kuma (EN)",
-                                "rank": 344
+                                "rank": 345
                             },
                             {
                                 "id": "701835524",
                                 "name": "Aona (EN)",
-                                "rank": 345
+                                "rank": 346
                             },
                             {
                                 "id": "700721407",
                                 "name": "LaViR (EN)",
-                                "rank": 346
-                            },
-                            {
-                                "id": "707086625",
-                                "name": "Watharo (EN)",
                                 "rank": 347
                             },
                             {
@@ -429284,7 +429274,7 @@
                             },
                             {
                                 "id": "301509448",
-                                "name": "すむーてぃ (JP)",
+                                "name": "卍るブシャー (JP)",
                                 "rank": 216
                             },
                             {
@@ -429798,38 +429788,38 @@
                                 "rank": 339
                             },
                             {
+                                "id": "707086625",
+                                "name": "Watharo (EN)",
+                                "rank": 340
+                            },
+                            {
                                 "id": "100513022",
                                 "name": "日到我宫脱的屑 (CN)",
-                                "rank": 340
+                                "rank": 341
                             },
                             {
                                 "id": "501612249",
                                 "name": "odangyu (KR)",
-                                "rank": 341
+                                "rank": 342
                             },
                             {
                                 "id": "701485352",
                                 "name": "nekosama (EN)",
-                                "rank": 342
+                                "rank": 343
                             },
                             {
                                 "id": "900617915",
                                 "name": "星流 (TW)",
-                                "rank": 343
+                                "rank": 344
                             },
                             {
                                 "id": "700860283",
                                 "name": "Kuma (EN)",
-                                "rank": 344
+                                "rank": 345
                             },
                             {
                                 "id": "700721407",
                                 "name": "LaViR (EN)",
-                                "rank": 346
-                            },
-                            {
-                                "id": "707086625",
-                                "name": "Watharo (EN)",
                                 "rank": 347
                             },
                             {
@@ -431456,24 +431446,24 @@
                                 "rank": 339
                             },
                             {
+                                "id": "707086625",
+                                "name": "Watharo (EN)",
+                                "rank": 340
+                            },
+                            {
                                 "id": "100513022",
                                 "name": "日到我宫脱的屑 (CN)",
-                                "rank": 340
+                                "rank": 341
                             },
                             {
                                 "id": "900617915",
                                 "name": "星流 (TW)",
-                                "rank": 343
+                                "rank": 344
                             },
                             {
                                 "id": "701835524",
                                 "name": "Aona (EN)",
-                                "rank": 345
-                            },
-                            {
-                                "id": "707086625",
-                                "name": "Watharo (EN)",
-                                "rank": 347
+                                "rank": 346
                             },
                             {
                                 "id": "700759305",
@@ -432381,22 +432371,22 @@
                             {
                                 "id": "501612249",
                                 "name": "odangyu (KR)",
-                                "rank": 341
+                                "rank": 342
                             },
                             {
                                 "id": "700860283",
                                 "name": "Kuma (EN)",
-                                "rank": 344
+                                "rank": 345
                             },
                             {
                                 "id": "701835524",
                                 "name": "Aona (EN)",
-                                "rank": 345
+                                "rank": 346
                             },
                             {
                                 "id": "700721407",
                                 "name": "LaViR (EN)",
-                                "rank": 346
+                                "rank": 347
                             },
                             {
                                 "id": "500735064",
@@ -433738,7 +433728,7 @@
                             },
                             {
                                 "id": "301509448",
-                                "name": "すむーてぃ (JP)",
+                                "name": "卍るブシャー (JP)",
                                 "rank": 216
                             },
                             {
@@ -433784,7 +433774,7 @@
                             {
                                 "id": "701485352",
                                 "name": "nekosama (EN)",
-                                "rank": 342
+                                "rank": 343
                             },
                             {
                                 "id": "701678193",
@@ -433861,7 +433851,7 @@
                             },
                             {
                                 "id": "301509448",
-                                "name": "すむーてぃ (JP)",
+                                "name": "卍るブシャー (JP)",
                                 "rank": 216
                             },
                             {
@@ -433907,7 +433897,7 @@
                             {
                                 "id": "701485352",
                                 "name": "nekosama (EN)",
-                                "rank": 342
+                                "rank": 343
                             },
                             {
                                 "id": "701678193",
@@ -434409,7 +434399,7 @@
                             },
                             {
                                 "id": "301509448",
-                                "name": "すむーてぃ (JP)",
+                                "name": "卍るブシャー (JP)",
                                 "rank": 216
                             },
                             {
@@ -434420,7 +434410,7 @@
                             {
                                 "id": "701485352",
                                 "name": "nekosama (EN)",
-                                "rank": 342
+                                "rank": 343
                             }
                         ],
                         "rank": 20
@@ -436068,7 +436058,7 @@
                             {
                                 "id": "701835524",
                                 "name": "Aona (EN)",
-                                "rank": 345,
+                                "rank": 346,
                                 "teamScore": 1025024,
                                 "score": 1025024
                             },
@@ -436117,7 +436107,7 @@
                             {
                                 "id": "501612249",
                                 "name": "odangyu (KR)",
-                                "rank": 341,
+                                "rank": 342,
                                 "teamScore": 1015881,
                                 "score": 1015881
                             },
@@ -436208,7 +436198,7 @@
                             {
                                 "id": "900617915",
                                 "name": "星流 (TW)",
-                                "rank": 343,
+                                "rank": 344,
                                 "teamScore": 987634,
                                 "score": 987634
                             },
@@ -436264,7 +436254,7 @@
                             {
                                 "id": "700860283",
                                 "name": "Kuma (EN)",
-                                "rank": 344,
+                                "rank": 345,
                                 "teamScore": 970529,
                                 "score": 970529
                             },
@@ -436474,7 +436464,7 @@
                             {
                                 "id": "707086625",
                                 "name": "Watharo (EN)",
-                                "rank": 347,
+                                "rank": 340,
                                 "teamScore": 929319,
                                 "score": 929319
                             },
@@ -436810,7 +436800,7 @@
                             {
                                 "id": "700721407",
                                 "name": "LaViR (EN)",
-                                "rank": 346,
+                                "rank": 347,
                                 "teamScore": 823444,
                                 "score": 823444
                             },
@@ -437111,7 +437101,7 @@
                             {
                                 "id": "100513022",
                                 "name": "日到我宫脱的屑 (CN)",
-                                "rank": 340,
+                                "rank": 341,
                                 "teamScore": 717150,
                                 "score": 717150
                             },
@@ -438048,7 +438038,7 @@
                             },
                             {
                                 "id": "301509448",
-                                "name": "すむーてぃ (JP)",
+                                "name": "卍るブシャー (JP)",
                                 "rank": 216,
                                 "teamScore": 833546,
                                 "score": 833546
@@ -438077,7 +438067,7 @@
                             {
                                 "id": "701485352",
                                 "name": "nekosama (EN)",
-                                "rank": 342,
+                                "rank": 343,
                                 "teamScore": 652376,
                                 "score": 652376
                             },
@@ -439073,7 +439063,7 @@
                             {
                                 "id": "100513022",
                                 "name": "日到我宫脱的屑 (CN)",
-                                "rank": 340,
+                                "rank": 341,
                                 "teamScore": 803425,
                                 "score": 803425
                             },
@@ -439799,6 +439789,13 @@
                                 "score": 595845
                             },
                             {
+                                "id": "707086625",
+                                "name": "Watharo (EN)",
+                                "rank": 340,
+                                "teamScore": 591656,
+                                "score": 591656
+                            },
+                            {
                                 "id": "701404124",
                                 "name": "Mysto (EN)",
                                 "rank": 365,
@@ -439832,13 +439829,6 @@
                                 "rank": 142,
                                 "teamScore": 575294,
                                 "score": 575294
-                            },
-                            {
-                                "id": "707086625",
-                                "name": "Watharo (EN)",
-                                "rank": 347,
-                                "teamScore": 575121,
-                                "score": 575121
                             },
                             {
                                 "id": "500556742",
@@ -439927,7 +439917,7 @@
                             {
                                 "id": "900617915",
                                 "name": "星流 (TW)",
-                                "rank": 343,
+                                "rank": 344,
                                 "teamScore": 527246,
                                 "score": 527246
                             },
@@ -440704,7 +440694,7 @@
                             {
                                 "id": "700721407",
                                 "name": "LaViR (EN)",
-                                "rank": 346,
+                                "rank": 347,
                                 "teamScore": 684068,
                                 "score": 684068
                             },
@@ -440830,7 +440820,7 @@
                             {
                                 "id": "700860283",
                                 "name": "Kuma (EN)",
-                                "rank": 344,
+                                "rank": 345,
                                 "teamScore": 540636,
                                 "score": 540636
                             },
@@ -440900,7 +440890,7 @@
                             {
                                 "id": "501612249",
                                 "name": "odangyu (KR)",
-                                "rank": 341,
+                                "rank": 342,
                                 "teamScore": 503065,
                                 "score": 503065
                             },
@@ -441872,7 +441862,7 @@
                             },
                             {
                                 "id": "301509448",
-                                "name": "すむーてぃ (JP)",
+                                "name": "卍るブシャー (JP)",
                                 "rank": 216,
                                 "teamScore": 933415,
                                 "score": 933415
@@ -441880,7 +441870,7 @@
                             {
                                 "id": "701485352",
                                 "name": "nekosama (EN)",
-                                "rank": 342,
+                                "rank": 343,
                                 "teamScore": 866016,
                                 "score": 866016
                             },
@@ -442447,7 +442437,7 @@
                             {
                                 "id": "701835524",
                                 "name": "Aona (EN)",
-                                "rank": 345,
+                                "rank": 346,
                                 "teamScore": 483533,
                                 "score": 483533
                             }
@@ -442455,7 +442445,7 @@
                         "topUser": {
                             "id": "701835524",
                             "name": "Aona (EN)",
-                            "rank": 345,
+                            "rank": 346,
                             "teamScore": 483533,
                             "score": 483533
                         },
@@ -443989,7 +443979,7 @@
                             {
                                 "id": "701835524",
                                 "name": "Aona (EN)",
-                                "rank": 345,
+                                "rank": 346,
                                 "teamScore": 1025024,
                                 "score": 1025024
                             },
@@ -444038,7 +444028,7 @@
                             {
                                 "id": "501612249",
                                 "name": "odangyu (KR)",
-                                "rank": 341,
+                                "rank": 342,
                                 "teamScore": 1015881,
                                 "score": 1015881
                             },
@@ -444136,7 +444126,7 @@
                             {
                                 "id": "900617915",
                                 "name": "星流 (TW)",
-                                "rank": 343,
+                                "rank": 344,
                                 "teamScore": 987634,
                                 "score": 987634
                             },
@@ -444206,7 +444196,7 @@
                             {
                                 "id": "700860283",
                                 "name": "Kuma (EN)",
-                                "rank": 344,
+                                "rank": 345,
                                 "teamScore": 970529,
                                 "score": 970529
                             },
@@ -444416,7 +444406,7 @@
                             {
                                 "id": "707086625",
                                 "name": "Watharo (EN)",
-                                "rank": 347,
+                                "rank": 340,
                                 "teamScore": 929319,
                                 "score": 929319
                             },
@@ -444787,7 +444777,7 @@
                             {
                                 "id": "700721407",
                                 "name": "LaViR (EN)",
-                                "rank": 346,
+                                "rank": 347,
                                 "teamScore": 823444,
                                 "score": 823444
                             },
@@ -445109,7 +445099,7 @@
                             {
                                 "id": "100513022",
                                 "name": "日到我宫脱的屑 (CN)",
-                                "rank": 340,
+                                "rank": 341,
                                 "teamScore": 717150,
                                 "score": 717150
                             },
@@ -446299,7 +446289,7 @@
                             {
                                 "id": "100513022",
                                 "name": "日到我宫脱的屑 (CN)",
-                                "rank": 340,
+                                "rank": 341,
                                 "teamScore": 803425,
                                 "score": 803425
                             },
@@ -447025,6 +447015,13 @@
                                 "score": 595845
                             },
                             {
+                                "id": "707086625",
+                                "name": "Watharo (EN)",
+                                "rank": 340,
+                                "teamScore": 591656,
+                                "score": 591656
+                            },
+                            {
                                 "id": "701404124",
                                 "name": "Mysto (EN)",
                                 "rank": 365,
@@ -447058,13 +447055,6 @@
                                 "rank": 142,
                                 "teamScore": 575294,
                                 "score": 575294
-                            },
-                            {
-                                "id": "707086625",
-                                "name": "Watharo (EN)",
-                                "rank": 347,
-                                "teamScore": 575121,
-                                "score": 575121
                             },
                             {
                                 "id": "500556742",
@@ -447153,7 +447143,7 @@
                             {
                                 "id": "900617915",
                                 "name": "星流 (TW)",
-                                "rank": 343,
+                                "rank": 344,
                                 "teamScore": 527246,
                                 "score": 527246
                             },
@@ -447930,7 +447920,7 @@
                             {
                                 "id": "700721407",
                                 "name": "LaViR (EN)",
-                                "rank": 346,
+                                "rank": 347,
                                 "teamScore": 684068,
                                 "score": 684068
                             },
@@ -448056,7 +448046,7 @@
                             {
                                 "id": "700860283",
                                 "name": "Kuma (EN)",
-                                "rank": 344,
+                                "rank": 345,
                                 "teamScore": 540636,
                                 "score": 540636
                             },
@@ -448126,7 +448116,7 @@
                             {
                                 "id": "501612249",
                                 "name": "odangyu (KR)",
-                                "rank": 341,
+                                "rank": 342,
                                 "teamScore": 503065,
                                 "score": 503065
                             },
@@ -449133,7 +449123,7 @@
                             },
                             {
                                 "id": "301509448",
-                                "name": "すむーてぃ (JP)",
+                                "name": "卍るブシャー (JP)",
                                 "rank": 216,
                                 "teamScore": 833546,
                                 "score": 833546
@@ -449162,7 +449152,7 @@
                             {
                                 "id": "701485352",
                                 "name": "nekosama (EN)",
-                                "rank": 342,
+                                "rank": 343,
                                 "teamScore": 652376,
                                 "score": 652376
                             },
@@ -449539,7 +449529,7 @@
                             },
                             {
                                 "id": "301509448",
-                                "name": "すむーてぃ (JP)",
+                                "name": "卍るブシャー (JP)",
                                 "rank": 216,
                                 "teamScore": 933415,
                                 "score": 933415
@@ -449547,7 +449537,7 @@
                             {
                                 "id": "701485352",
                                 "name": "nekosama (EN)",
-                                "rank": 342,
+                                "rank": 343,
                                 "teamScore": 866016,
                                 "score": 866016
                             },
@@ -450079,7 +450069,7 @@
                             {
                                 "id": "701835524",
                                 "name": "Aona (EN)",
-                                "rank": 345,
+                                "rank": 346,
                                 "teamScore": 483533,
                                 "score": 483533
                             }
@@ -450087,7 +450077,7 @@
                         "topUser": {
                             "id": "701835524",
                             "name": "Aona (EN)",
-                            "rank": 345,
+                            "rank": 346,
                             "teamScore": 483533,
                             "score": 483533
                         },
@@ -451441,7 +451431,7 @@
                             {
                                 "id": "701835524",
                                 "name": "Aona (EN)",
-                                "rank": 345,
+                                "rank": 346,
                                 "teamScore": 1025024,
                                 "score": 1025024
                             },
@@ -451490,7 +451480,7 @@
                             {
                                 "id": "501612249",
                                 "name": "odangyu (KR)",
-                                "rank": 341,
+                                "rank": 342,
                                 "teamScore": 1015881,
                                 "score": 1015881
                             },
@@ -451581,7 +451571,7 @@
                             {
                                 "id": "900617915",
                                 "name": "星流 (TW)",
-                                "rank": 343,
+                                "rank": 344,
                                 "teamScore": 987634,
                                 "score": 987634
                             },
@@ -451637,7 +451627,7 @@
                             {
                                 "id": "700860283",
                                 "name": "Kuma (EN)",
-                                "rank": 344,
+                                "rank": 345,
                                 "teamScore": 970529,
                                 "score": 970529
                             },
@@ -451847,7 +451837,7 @@
                             {
                                 "id": "707086625",
                                 "name": "Watharo (EN)",
-                                "rank": 347,
+                                "rank": 340,
                                 "teamScore": 929319,
                                 "score": 929319
                             },
@@ -452183,7 +452173,7 @@
                             {
                                 "id": "700721407",
                                 "name": "LaViR (EN)",
-                                "rank": 346,
+                                "rank": 347,
                                 "teamScore": 823444,
                                 "score": 823444
                             },
@@ -452484,7 +452474,7 @@
                             {
                                 "id": "100513022",
                                 "name": "日到我宫脱的屑 (CN)",
-                                "rank": 340,
+                                "rank": 341,
                                 "teamScore": 717150,
                                 "score": 717150
                             },
@@ -454702,7 +454692,7 @@
                             },
                             {
                                 "id": "301509448",
-                                "name": "すむーてぃ (JP)",
+                                "name": "卍るブシャー (JP)",
                                 "rank": 216,
                                 "teamScore": 833546,
                                 "score": 833546
@@ -454731,7 +454721,7 @@
                             {
                                 "id": "701485352",
                                 "name": "nekosama (EN)",
-                                "rank": 342,
+                                "rank": 343,
                                 "teamScore": 652376,
                                 "score": 652376
                             },
@@ -456551,7 +456541,7 @@
                             {
                                 "id": "100513022",
                                 "name": "日到我宫脱的屑 (CN)",
-                                "rank": 340,
+                                "rank": 341,
                                 "teamScore": 803425,
                                 "score": 803425
                             },
@@ -457277,6 +457267,13 @@
                                 "score": 595845
                             },
                             {
+                                "id": "707086625",
+                                "name": "Watharo (EN)",
+                                "rank": 340,
+                                "teamScore": 591656,
+                                "score": 591656
+                            },
+                            {
                                 "id": "701404124",
                                 "name": "Mysto (EN)",
                                 "rank": 365,
@@ -457310,13 +457307,6 @@
                                 "rank": 142,
                                 "teamScore": 575294,
                                 "score": 575294
-                            },
-                            {
-                                "id": "707086625",
-                                "name": "Watharo (EN)",
-                                "rank": 347,
-                                "teamScore": 575121,
-                                "score": 575121
                             },
                             {
                                 "id": "500556742",
@@ -457405,7 +457395,7 @@
                             {
                                 "id": "900617915",
                                 "name": "星流 (TW)",
-                                "rank": 343,
+                                "rank": 344,
                                 "teamScore": 527246,
                                 "score": 527246
                             },
@@ -457849,22 +457839,22 @@
                                 "p515643": 267,
                                 "p514922": 266,
                                 "p514930": 265,
-                                "p515601": 258,
+                                "p515601": 259,
                                 "p515611": 234,
-                                "p516127": 168,
+                                "p516127": 169,
                                 "p516126": 128,
                                 "p516132": 66,
                                 "p516131": 53,
                                 "p514929": 44,
                                 "p516129": 38,
-                                "p515608": 37,
+                                "p515608": 36,
                                 "p516142": 29,
                                 "p516143": 24,
                                 "p516141": 22,
                                 "p514943": 15,
-                                "p515603": 10,
                                 "p516130": 9,
                                 "p515642": 9,
+                                "p515603": 9,
                                 "p514927": 9,
                                 "p516128": 7,
                                 "p514941": 6,
@@ -457899,10 +457889,10 @@
                                 "p514930": 8,
                                 "p514943": 4,
                                 "p515609": 2,
-                                "p516132": 2,
                                 "p514929": 2,
                                 "p516141": 1,
                                 "p515641": 1,
+                                "p516132": 1,
                                 "p515608": 1
                             },
                             "low": {
@@ -457911,23 +457901,23 @@
                                 "p516122": 270,
                                 "p514923": 270,
                                 "p514922": 266,
-                                "p515601": 258,
+                                "p515601": 259,
                                 "p514930": 257,
                                 "p515611": 96,
-                                "p516127": 79,
+                                "p516127": 80,
                                 "p516126": 77,
-                                "p516132": 64,
+                                "p516132": 65,
                                 "p514929": 42,
                                 "p516131": 36,
-                                "p515608": 36,
+                                "p515608": 35,
                                 "p516142": 29,
                                 "p516129": 25,
                                 "p516143": 24,
                                 "p516141": 21,
                                 "p514943": 11,
-                                "p515603": 10,
                                 "p516130": 9,
                                 "p515642": 9,
+                                "p515603": 9,
                                 "p514927": 9,
                                 "p516128": 7,
                                 "p514941": 6,
@@ -458636,7 +458626,7 @@
                             {
                                 "id": "700721407",
                                 "name": "LaViR (EN)",
-                                "rank": 346,
+                                "rank": 347,
                                 "teamScore": 684068,
                                 "score": 684068
                             },
@@ -458762,7 +458752,7 @@
                             {
                                 "id": "700860283",
                                 "name": "Kuma (EN)",
-                                "rank": 344,
+                                "rank": 345,
                                 "teamScore": 540636,
                                 "score": 540636
                             },
@@ -458832,7 +458822,7 @@
                             {
                                 "id": "501612249",
                                 "name": "odangyu (KR)",
-                                "rank": 341,
+                                "rank": 342,
                                 "teamScore": 503065,
                                 "score": 503065
                             },
@@ -459533,7 +459523,7 @@
                             },
                             {
                                 "id": "301509448",
-                                "name": "すむーてぃ (JP)",
+                                "name": "卍るブシャー (JP)",
                                 "rank": 216,
                                 "teamScore": 933415,
                                 "score": 933415
@@ -459541,7 +459531,7 @@
                             {
                                 "id": "701485352",
                                 "name": "nekosama (EN)",
-                                "rank": 342,
+                                "rank": 343,
                                 "teamScore": 866016,
                                 "score": 866016
                             },
@@ -460592,7 +460582,7 @@
                             {
                                 "id": "701835524",
                                 "name": "Aona (EN)",
-                                "rank": 345,
+                                "rank": 346,
                                 "teamScore": 483533,
                                 "score": 483533
                             }
@@ -460600,7 +460590,7 @@
                         "topUser": {
                             "id": "701835524",
                             "name": "Aona (EN)",
-                            "rank": 345,
+                            "rank": 346,
                             "teamScore": 483533,
                             "score": 483533
                         },
@@ -462861,7 +462851,7 @@
                             {
                                 "id": "701835524",
                                 "name": "Aona (EN)",
-                                "rank": 345,
+                                "rank": 346,
                                 "teamScore": 1025024,
                                 "score": 1025024
                             },
@@ -462910,7 +462900,7 @@
                             {
                                 "id": "501612249",
                                 "name": "odangyu (KR)",
-                                "rank": 341,
+                                "rank": 342,
                                 "teamScore": 1015881,
                                 "score": 1015881
                             },
@@ -463008,7 +462998,7 @@
                             {
                                 "id": "900617915",
                                 "name": "星流 (TW)",
-                                "rank": 343,
+                                "rank": 344,
                                 "teamScore": 987634,
                                 "score": 987634
                             },
@@ -463078,7 +463068,7 @@
                             {
                                 "id": "700860283",
                                 "name": "Kuma (EN)",
-                                "rank": 344,
+                                "rank": 345,
                                 "teamScore": 970529,
                                 "score": 970529
                             },
@@ -463288,7 +463278,7 @@
                             {
                                 "id": "707086625",
                                 "name": "Watharo (EN)",
-                                "rank": 347,
+                                "rank": 340,
                                 "teamScore": 929319,
                                 "score": 929319
                             },
@@ -463659,7 +463649,7 @@
                             {
                                 "id": "700721407",
                                 "name": "LaViR (EN)",
-                                "rank": 346,
+                                "rank": 347,
                                 "teamScore": 823444,
                                 "score": 823444
                             },
@@ -463981,7 +463971,7 @@
                             {
                                 "id": "100513022",
                                 "name": "日到我宫脱的屑 (CN)",
-                                "rank": 340,
+                                "rank": 341,
                                 "teamScore": 717150,
                                 "score": 717150
                             },
@@ -466738,7 +466728,7 @@
                             {
                                 "id": "100513022",
                                 "name": "日到我宫脱的屑 (CN)",
-                                "rank": 340,
+                                "rank": 341,
                                 "teamScore": 803425,
                                 "score": 803425
                             },
@@ -467464,6 +467454,13 @@
                                 "score": 595845
                             },
                             {
+                                "id": "707086625",
+                                "name": "Watharo (EN)",
+                                "rank": 340,
+                                "teamScore": 591656,
+                                "score": 591656
+                            },
+                            {
                                 "id": "701404124",
                                 "name": "Mysto (EN)",
                                 "rank": 365,
@@ -467497,13 +467494,6 @@
                                 "rank": 142,
                                 "teamScore": 575294,
                                 "score": 575294
-                            },
-                            {
-                                "id": "707086625",
-                                "name": "Watharo (EN)",
-                                "rank": 347,
-                                "teamScore": 575121,
-                                "score": 575121
                             },
                             {
                                 "id": "500556742",
@@ -467592,7 +467582,7 @@
                             {
                                 "id": "900617915",
                                 "name": "星流 (TW)",
-                                "rank": 343,
+                                "rank": 344,
                                 "teamScore": 527246,
                                 "score": 527246
                             },
@@ -468036,22 +468026,22 @@
                                 "p515643": 267,
                                 "p514922": 266,
                                 "p514930": 265,
-                                "p515601": 258,
+                                "p515601": 259,
                                 "p515611": 234,
-                                "p516127": 168,
+                                "p516127": 169,
                                 "p516126": 128,
                                 "p516132": 66,
                                 "p516131": 53,
                                 "p514929": 44,
                                 "p516129": 38,
-                                "p515608": 37,
+                                "p515608": 36,
                                 "p516142": 29,
                                 "p516143": 24,
                                 "p516141": 22,
                                 "p514943": 15,
-                                "p515603": 10,
                                 "p516130": 9,
                                 "p515642": 9,
+                                "p515603": 9,
                                 "p514927": 9,
                                 "p516128": 7,
                                 "p514941": 6,
@@ -468086,10 +468076,10 @@
                                 "p514930": 8,
                                 "p514943": 4,
                                 "p515609": 2,
-                                "p516132": 2,
                                 "p514929": 2,
                                 "p516141": 1,
                                 "p515641": 1,
+                                "p516132": 1,
                                 "p515608": 1
                             },
                             "low": {
@@ -468098,23 +468088,23 @@
                                 "p516122": 270,
                                 "p514923": 270,
                                 "p514922": 266,
-                                "p515601": 258,
+                                "p515601": 259,
                                 "p514930": 257,
                                 "p515611": 96,
-                                "p516127": 79,
+                                "p516127": 80,
                                 "p516126": 77,
-                                "p516132": 64,
+                                "p516132": 65,
                                 "p514929": 42,
                                 "p516131": 36,
-                                "p515608": 36,
+                                "p515608": 35,
                                 "p516142": 29,
                                 "p516129": 25,
                                 "p516143": 24,
                                 "p516141": 21,
                                 "p514943": 11,
-                                "p515603": 10,
                                 "p516130": 9,
                                 "p515642": 9,
+                                "p515603": 9,
                                 "p514927": 9,
                                 "p516128": 7,
                                 "p514941": 6,
@@ -468823,7 +468813,7 @@
                             {
                                 "id": "700721407",
                                 "name": "LaViR (EN)",
-                                "rank": 346,
+                                "rank": 347,
                                 "teamScore": 684068,
                                 "score": 684068
                             },
@@ -468949,7 +468939,7 @@
                             {
                                 "id": "700860283",
                                 "name": "Kuma (EN)",
-                                "rank": 344,
+                                "rank": 345,
                                 "teamScore": 540636,
                                 "score": 540636
                             },
@@ -469019,7 +469009,7 @@
                             {
                                 "id": "501612249",
                                 "name": "odangyu (KR)",
-                                "rank": 341,
+                                "rank": 342,
                                 "teamScore": 503065,
                                 "score": 503065
                             },
@@ -470209,7 +470199,7 @@
                             },
                             {
                                 "id": "301509448",
-                                "name": "すむーてぃ (JP)",
+                                "name": "卍るブシャー (JP)",
                                 "rank": 216,
                                 "teamScore": 933415,
                                 "score": 933415
@@ -470217,7 +470207,7 @@
                             {
                                 "id": "701485352",
                                 "name": "nekosama (EN)",
-                                "rank": 342,
+                                "rank": 343,
                                 "teamScore": 866016,
                                 "score": 866016
                             },
@@ -470855,7 +470845,7 @@
                             },
                             {
                                 "id": "301509448",
-                                "name": "すむーてぃ (JP)",
+                                "name": "卍るブシャー (JP)",
                                 "rank": 216,
                                 "teamScore": 833546,
                                 "score": 833546
@@ -470884,7 +470874,7 @@
                             {
                                 "id": "701485352",
                                 "name": "nekosama (EN)",
-                                "rank": 342,
+                                "rank": 343,
                                 "teamScore": 652376,
                                 "score": 652376
                             },
@@ -471379,7 +471369,7 @@
                             {
                                 "id": "701835524",
                                 "name": "Aona (EN)",
-                                "rank": 345,
+                                "rank": 346,
                                 "teamScore": 483533,
                                 "score": 483533
                             }
@@ -471387,7 +471377,7 @@
                         "topUser": {
                             "id": "701835524",
                             "name": "Aona (EN)",
-                            "rank": 345,
+                            "rank": 346,
                             "teamScore": 483533,
                             "score": 483533
                         },
