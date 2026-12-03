@@ -1,7 +1,7 @@
 {
     "region": {
         "en": {
-            "LastRefreshTime": "1796296933",
+            "LastRefreshTime": "1796297534",
             "Self": {
                 "Id": "701427440",
                 "NickName": "AutumnVN",
@@ -17376,7 +17376,7 @@
                     ]
                 }
             ],
-            "Total": 31027,
+            "Total": 31030,
             "UsageByFloor": {
                 "all": [
                     {
@@ -41731,7 +41731,7 @@
             }
         },
         "kr": {
-            "LastRefreshTime": "1796296955",
+            "LastRefreshTime": "1796297556",
             "Self": {},
             "Rank": [
                 {
@@ -58761,7 +58761,7 @@
                     ]
                 }
             ],
-            "Total": 10206,
+            "Total": 10207,
             "UsageByFloor": {
                 "all": [
                     {
@@ -83038,7 +83038,7 @@
             }
         },
         "cn": {
-            "LastRefreshTime": "1796296399",
+            "LastRefreshTime": "1796296999",
             "Self": {},
             "Rank": [
                 {
@@ -83214,7 +83214,7 @@
                     "NickName": "久田泉奈",
                     "WorldClass": 1,
                     "HeadIcon": 1310012,
-                    "Score": 14085040,
+                    "Score": 14085591,
                     "Rank": 2,
                     "TitlePrefix": 3,
                     "TitleSuffix": 24,
@@ -83248,7 +83248,7 @@
                             ],
                             "BuildScore": 11295,
                             "Damage": 294346008,
-                            "Time": 32958,
+                            "Time": 32890,
                             "Discs": [
                                 214066,
                                 214039,
@@ -99826,7 +99826,7 @@
                     ]
                 }
             ],
-            "Total": 40299,
+            "Total": 40300,
             "UsageByFloor": {
                 "all": [
                     {
@@ -101427,8 +101427,8 @@
                                 "id": "100855962",
                                 "name": "久田泉奈",
                                 "rank": 2,
-                                "teamScore": -32958,
-                                "score": 14085040
+                                "teamScore": -32890,
+                                "score": 14085591
                             },
                             {
                                 "id": "100417128",
@@ -102236,8 +102236,8 @@
                                 "id": "100855962",
                                 "name": "久田泉奈",
                                 "rank": 2,
-                                "teamScore": -32958,
-                                "score": 14085040
+                                "teamScore": -32890,
+                                "score": 14085591
                             },
                             {
                                 "id": "100417128",
@@ -104231,12 +104231,181 @@
                     ]
                 },
                 {
+                    "Id": "100855962",
+                    "NickName": "久田泉奈 (CN)",
+                    "WorldClass": 1,
+                    "HeadIcon": 1310012,
+                    "Score": 14085591,
+                    "Rank": 6,
+                    "TitlePrefix": 3,
+                    "TitleSuffix": 24,
+                    "Honors": [
+                        {
+                            "Id": 112162,
+                            "AffinityLV": 47
+                        },
+                        {
+                            "Id": 118081
+                        },
+                        {
+                            "Id": 118001
+                        }
+                    ],
+                    "Teams": [
+                        {
+                            "Chars": [
+                                {
+                                    "Id": 162,
+                                    "Level": 90
+                                },
+                                {
+                                    "Id": 115,
+                                    "Level": 90
+                                },
+                                {
+                                    "Id": 107,
+                                    "Level": 90
+                                }
+                            ],
+                            "BuildScore": 11295,
+                            "Damage": 294346008,
+                            "Time": 32890,
+                            "Discs": [
+                                214066,
+                                214039,
+                                214038,
+                                214067,
+                                214030,
+                                214051
+                            ],
+                            "Potentials": [
+                                {
+                                    "PotentialId": 516201,
+                                    "Level": 1
+                                },
+                                {
+                                    "PotentialId": 516202,
+                                    "Level": 1
+                                },
+                                {
+                                    "PotentialId": 516206,
+                                    "Level": 6
+                                },
+                                {
+                                    "PotentialId": 516243,
+                                    "Level": 6
+                                },
+                                {
+                                    "PotentialId": 516207,
+                                    "Level": 6
+                                },
+                                {
+                                    "PotentialId": 516205,
+                                    "Level": 6
+                                },
+                                {
+                                    "PotentialId": 516241,
+                                    "Level": 6
+                                },
+                                {
+                                    "PotentialId": 516211,
+                                    "Level": 6
+                                },
+                                {
+                                    "PotentialId": 516213,
+                                    "Level": 6
+                                },
+                                {
+                                    "PotentialId": 516212,
+                                    "Level": 6
+                                },
+                                {
+                                    "PotentialId": 511521,
+                                    "Level": 1
+                                },
+                                {
+                                    "PotentialId": 511522,
+                                    "Level": 1
+                                },
+                                {
+                                    "PotentialId": 511533,
+                                    "Level": 6
+                                },
+                                {
+                                    "PotentialId": 511526,
+                                    "Level": 6
+                                },
+                                {
+                                    "PotentialId": 511542,
+                                    "Level": 1
+                                },
+                                {
+                                    "PotentialId": 511525,
+                                    "Level": 3
+                                },
+                                {
+                                    "PotentialId": 510722,
+                                    "Level": 1
+                                },
+                                {
+                                    "PotentialId": 510723,
+                                    "Level": 1
+                                },
+                                {
+                                    "PotentialId": 510733,
+                                    "Level": 2
+                                },
+                                {
+                                    "PotentialId": 510725,
+                                    "Level": 6
+                                }
+                            ],
+                            "Notes": [
+                                {
+                                    "Tid": 90022,
+                                    "Qty": 70
+                                },
+                                {
+                                    "Tid": 90016,
+                                    "Qty": 70
+                                },
+                                {
+                                    "Tid": 90012,
+                                    "Qty": 45
+                                },
+                                {
+                                    "Tid": 90017,
+                                    "Qty": 15
+                                },
+                                {
+                                    "Tid": 90015,
+                                    "Qty": 15
+                                },
+                                {
+                                    "Tid": 90014,
+                                    "Qty": 2
+                                }
+                            ],
+                            "ActiveSecondaryIds": [
+                                4066105,
+                                4066203,
+                                4039105,
+                                4039201,
+                                4038105,
+                                4038203
+                            ],
+                            "RecordRank": "37",
+                            "BuildCode": "AAAAogAAAHMAAABrzbADbYbHgAAMCGwAAAQA"
+                        }
+                    ]
+                },
+                {
                     "Id": "500334045",
                     "NickName": "전국징린협회 (KR)",
                     "WorldClass": 1,
                     "HeadIcon": 11703,
                     "Score": 14085048,
-                    "Rank": 6,
+                    "Rank": 7,
                     "TitlePrefix": 57,
                     "TitleSuffix": 44,
                     "Honors": [
@@ -104384,175 +104553,6 @@
                             ],
                             "RecordRank": "40",
                             "BuildCode": "AAAAogAAAHMAAABrzbAAYYbBiAAMAGwAABAo"
-                        }
-                    ]
-                },
-                {
-                    "Id": "100855962",
-                    "NickName": "久田泉奈 (CN)",
-                    "WorldClass": 1,
-                    "HeadIcon": 1310012,
-                    "Score": 14085040,
-                    "Rank": 7,
-                    "TitlePrefix": 3,
-                    "TitleSuffix": 24,
-                    "Honors": [
-                        {
-                            "Id": 112162,
-                            "AffinityLV": 47
-                        },
-                        {
-                            "Id": 118081
-                        },
-                        {
-                            "Id": 118001
-                        }
-                    ],
-                    "Teams": [
-                        {
-                            "Chars": [
-                                {
-                                    "Id": 162,
-                                    "Level": 90
-                                },
-                                {
-                                    "Id": 115,
-                                    "Level": 90
-                                },
-                                {
-                                    "Id": 107,
-                                    "Level": 90
-                                }
-                            ],
-                            "BuildScore": 11295,
-                            "Damage": 294346008,
-                            "Time": 32958,
-                            "Discs": [
-                                214066,
-                                214039,
-                                214038,
-                                214067,
-                                214030,
-                                214051
-                            ],
-                            "Potentials": [
-                                {
-                                    "PotentialId": 516201,
-                                    "Level": 1
-                                },
-                                {
-                                    "PotentialId": 516202,
-                                    "Level": 1
-                                },
-                                {
-                                    "PotentialId": 516206,
-                                    "Level": 6
-                                },
-                                {
-                                    "PotentialId": 516243,
-                                    "Level": 6
-                                },
-                                {
-                                    "PotentialId": 516207,
-                                    "Level": 6
-                                },
-                                {
-                                    "PotentialId": 516205,
-                                    "Level": 6
-                                },
-                                {
-                                    "PotentialId": 516241,
-                                    "Level": 6
-                                },
-                                {
-                                    "PotentialId": 516211,
-                                    "Level": 6
-                                },
-                                {
-                                    "PotentialId": 516213,
-                                    "Level": 6
-                                },
-                                {
-                                    "PotentialId": 516212,
-                                    "Level": 6
-                                },
-                                {
-                                    "PotentialId": 511521,
-                                    "Level": 1
-                                },
-                                {
-                                    "PotentialId": 511522,
-                                    "Level": 1
-                                },
-                                {
-                                    "PotentialId": 511533,
-                                    "Level": 6
-                                },
-                                {
-                                    "PotentialId": 511526,
-                                    "Level": 6
-                                },
-                                {
-                                    "PotentialId": 511542,
-                                    "Level": 1
-                                },
-                                {
-                                    "PotentialId": 511525,
-                                    "Level": 3
-                                },
-                                {
-                                    "PotentialId": 510722,
-                                    "Level": 1
-                                },
-                                {
-                                    "PotentialId": 510723,
-                                    "Level": 1
-                                },
-                                {
-                                    "PotentialId": 510733,
-                                    "Level": 2
-                                },
-                                {
-                                    "PotentialId": 510725,
-                                    "Level": 6
-                                }
-                            ],
-                            "Notes": [
-                                {
-                                    "Tid": 90022,
-                                    "Qty": 70
-                                },
-                                {
-                                    "Tid": 90016,
-                                    "Qty": 70
-                                },
-                                {
-                                    "Tid": 90012,
-                                    "Qty": 45
-                                },
-                                {
-                                    "Tid": 90017,
-                                    "Qty": 15
-                                },
-                                {
-                                    "Tid": 90015,
-                                    "Qty": 15
-                                },
-                                {
-                                    "Tid": 90014,
-                                    "Qty": 2
-                                }
-                            ],
-                            "ActiveSecondaryIds": [
-                                4066105,
-                                4066203,
-                                4039105,
-                                4039201,
-                                4038105,
-                                4038203
-                            ],
-                            "RecordRank": "37",
-                            "BuildCode": "AAAAogAAAHMAAABrzbADbYbHgAAMCGwAAAQA"
                         }
                     ]
                 },
@@ -188710,8 +188710,8 @@
                     ]
                 }
             ],
-            "Total": 136891,
-            "LastRefreshTime": "1796297442",
+            "Total": 136896,
+            "LastRefreshTime": "1796297556",
             "UsageByFloor": {
                 "all": [
                     {
@@ -188745,13 +188745,13 @@
                                 "rank": 5
                             },
                             {
-                                "id": "500334045",
-                                "name": "전국징린협회 (KR)",
+                                "id": "100855962",
+                                "name": "久田泉奈 (CN)",
                                 "rank": 6
                             },
                             {
-                                "id": "100855962",
-                                "name": "久田泉奈 (CN)",
+                                "id": "500334045",
+                                "name": "전국징린협회 (KR)",
                                 "rank": 7
                             },
                             {
@@ -191168,13 +191168,13 @@
                                 "rank": 5
                             },
                             {
-                                "id": "500334045",
-                                "name": "전국징린협회 (KR)",
+                                "id": "100855962",
+                                "name": "久田泉奈 (CN)",
                                 "rank": 6
                             },
                             {
-                                "id": "100855962",
-                                "name": "久田泉奈 (CN)",
+                                "id": "500334045",
+                                "name": "전국징린협회 (KR)",
                                 "rank": 7
                             },
                             {
@@ -193571,13 +193571,13 @@
                                 "rank": 5
                             },
                             {
-                                "id": "500334045",
-                                "name": "전국징린협회 (KR)",
+                                "id": "100855962",
+                                "name": "久田泉奈 (CN)",
                                 "rank": 6
                             },
                             {
-                                "id": "100855962",
-                                "name": "久田泉奈 (CN)",
+                                "id": "500334045",
+                                "name": "전국징린협회 (KR)",
                                 "rank": 7
                             },
                             {
@@ -196353,18 +196353,18 @@
                                 "score": 14089017
                             },
                             {
-                                "id": "500334045",
-                                "name": "전국징린협회 (KR)",
-                                "rank": 6,
-                                "teamScore": -32957,
-                                "score": 14085048
-                            },
-                            {
                                 "id": "100855962",
                                 "name": "久田泉奈 (CN)",
+                                "rank": 6,
+                                "teamScore": -32890,
+                                "score": 14085591
+                            },
+                            {
+                                "id": "500334045",
+                                "name": "전국징린협회 (KR)",
                                 "rank": 7,
-                                "teamScore": -32958,
-                                "score": 14085040
+                                "teamScore": -32957,
+                                "score": 14085048
                             },
                             {
                                 "id": "100417128",
@@ -200046,18 +200046,18 @@
                                 "score": 14089017
                             },
                             {
-                                "id": "500334045",
-                                "name": "전국징린협회 (KR)",
-                                "rank": 6,
-                                "teamScore": -32957,
-                                "score": 14085048
-                            },
-                            {
                                 "id": "100855962",
                                 "name": "久田泉奈 (CN)",
+                                "rank": 6,
+                                "teamScore": -32890,
+                                "score": 14085591
+                            },
+                            {
+                                "id": "500334045",
+                                "name": "전국징린협회 (KR)",
                                 "rank": 7,
-                                "teamScore": -32958,
-                                "score": 14085040
+                                "teamScore": -32957,
+                                "score": 14085048
                             },
                             {
                                 "id": "100417128",
