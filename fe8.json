@@ -21120,7 +21120,7 @@
             }
         },
         "jp": {
-            "LastRefreshTime": "1796299001",
+            "LastRefreshTime": "1796299601",
             "Self": {},
             "Rank": [
                 {
@@ -21615,7 +21615,7 @@
                     "NickName": "ぬがー",
                     "WorldClass": 1,
                     "HeadIcon": 1310012,
-                    "Score": 14081435,
+                    "Score": 14085129,
                     "Rank": 4,
                     "TitlePrefix": 11,
                     "TitleSuffix": 52,
@@ -21649,7 +21649,7 @@
                             ],
                             "BuildScore": 10755,
                             "Damage": 294346008,
-                            "Time": 33403,
+                            "Time": 32947,
                             "Discs": [
                                 214066,
                                 214038,
@@ -38205,7 +38205,7 @@
                     ]
                 }
             ],
-            "Total": 43527,
+            "Total": 43535,
             "UsageByFloor": {
                 "all": [
                     {
@@ -39812,8 +39812,8 @@
                                 "id": "301327144",
                                 "name": "ぬがー",
                                 "rank": 4,
-                                "teamScore": -33403,
-                                "score": 14081435
+                                "teamScore": -32947,
+                                "score": 14085129
                             },
                             {
                                 "id": "301456191",
@@ -40600,8 +40600,8 @@
                                 "id": "301327144",
                                 "name": "ぬがー",
                                 "rank": 4,
-                                "teamScore": -33403,
-                                "score": 14081435
+                                "teamScore": -32947,
+                                "score": 14085129
                             },
                             {
                                 "id": "301456191",
@@ -104387,12 +104387,177 @@
                     ]
                 },
                 {
+                    "Id": "301327144",
+                    "NickName": "ぬがー (JP)",
+                    "WorldClass": 1,
+                    "HeadIcon": 1310012,
+                    "Score": 14085129,
+                    "Rank": 7,
+                    "TitlePrefix": 11,
+                    "TitleSuffix": 52,
+                    "Honors": [
+                        {
+                            "Id": 112156,
+                            "AffinityLV": 95
+                        },
+                        {
+                            "Id": 114006
+                        },
+                        {
+                            "Id": 111012
+                        }
+                    ],
+                    "Teams": [
+                        {
+                            "Chars": [
+                                {
+                                    "Id": 162,
+                                    "Level": 90
+                                },
+                                {
+                                    "Id": 115,
+                                    "Level": 90
+                                },
+                                {
+                                    "Id": 107,
+                                    "Level": 90
+                                }
+                            ],
+                            "BuildScore": 10755,
+                            "Damage": 294346008,
+                            "Time": 32947,
+                            "Discs": [
+                                214066,
+                                214038,
+                                214067,
+                                214005,
+                                214030,
+                                214051
+                            ],
+                            "Potentials": [
+                                {
+                                    "PotentialId": 516202,
+                                    "Level": 1
+                                },
+                                {
+                                    "PotentialId": 516201,
+                                    "Level": 1
+                                },
+                                {
+                                    "PotentialId": 516241,
+                                    "Level": 6
+                                },
+                                {
+                                    "PotentialId": 516212,
+                                    "Level": 6
+                                },
+                                {
+                                    "PotentialId": 516207,
+                                    "Level": 6
+                                },
+                                {
+                                    "PotentialId": 516205,
+                                    "Level": 6
+                                },
+                                {
+                                    "PotentialId": 516206,
+                                    "Level": 6
+                                },
+                                {
+                                    "PotentialId": 516211,
+                                    "Level": 6
+                                },
+                                {
+                                    "PotentialId": 516243,
+                                    "Level": 6
+                                },
+                                {
+                                    "PotentialId": 511522,
+                                    "Level": 1
+                                },
+                                {
+                                    "PotentialId": 511521,
+                                    "Level": 1
+                                },
+                                {
+                                    "PotentialId": 511526,
+                                    "Level": 6
+                                },
+                                {
+                                    "PotentialId": 511533,
+                                    "Level": 6
+                                },
+                                {
+                                    "PotentialId": 511525,
+                                    "Level": 1
+                                },
+                                {
+                                    "PotentialId": 510723,
+                                    "Level": 1
+                                },
+                                {
+                                    "PotentialId": 510722,
+                                    "Level": 1
+                                },
+                                {
+                                    "PotentialId": 510725,
+                                    "Level": 6
+                                },
+                                {
+                                    "PotentialId": 510733,
+                                    "Level": 1
+                                }
+                            ],
+                            "Notes": [
+                                {
+                                    "Tid": 90012,
+                                    "Qty": 45
+                                },
+                                {
+                                    "Tid": 90022,
+                                    "Qty": 71
+                                },
+                                {
+                                    "Tid": 90016,
+                                    "Qty": 81
+                                },
+                                {
+                                    "Tid": 90011,
+                                    "Qty": 6
+                                },
+                                {
+                                    "Tid": 90014,
+                                    "Qty": 30
+                                },
+                                {
+                                    "Tid": 90015,
+                                    "Qty": 3
+                                },
+                                {
+                                    "Tid": 90013,
+                                    "Qty": 1
+                                }
+                            ],
+                            "ActiveSecondaryIds": [
+                                4066105,
+                                4066203,
+                                4038105,
+                                4038203,
+                                4067102,
+                                4067202
+                            ],
+                            "RecordRank": "36",
+                            "BuildCode": "AAAAogAAAHMAAABrzbADYYbDgAAMAGwAAAIA"
+                        }
+                    ]
+                },
+                {
                     "Id": "500334045",
                     "NickName": "전국징린협회 (KR)",
                     "WorldClass": 1,
                     "HeadIcon": 11703,
                     "Score": 14085048,
-                    "Rank": 7,
+                    "Rank": 8,
                     "TitlePrefix": 57,
                     "TitleSuffix": 44,
                     "Honors": [
@@ -104549,7 +104714,7 @@
                     "WorldClass": 1,
                     "HeadIcon": 10303,
                     "Score": 14083971,
-                    "Rank": 8,
+                    "Rank": 9,
                     "TitlePrefix": 1,
                     "TitleSuffix": 2,
                     "Honors": [
@@ -104713,7 +104878,7 @@
                     "WorldClass": 1,
                     "HeadIcon": 102,
                     "Score": 14082537,
-                    "Rank": 9,
+                    "Rank": 10,
                     "TitlePrefix": 1,
                     "TitleSuffix": 4,
                     "Honors": [
@@ -104864,171 +105029,6 @@
                             ],
                             "RecordRank": "39",
                             "BuildCode": "AAAAogAAAHMAAABrzbACbYbHgAAMAGwAAAIA"
-                        }
-                    ]
-                },
-                {
-                    "Id": "301327144",
-                    "NickName": "ぬがー (JP)",
-                    "WorldClass": 1,
-                    "HeadIcon": 1310012,
-                    "Score": 14081435,
-                    "Rank": 10,
-                    "TitlePrefix": 11,
-                    "TitleSuffix": 52,
-                    "Honors": [
-                        {
-                            "Id": 112156,
-                            "AffinityLV": 95
-                        },
-                        {
-                            "Id": 114006
-                        },
-                        {
-                            "Id": 111012
-                        }
-                    ],
-                    "Teams": [
-                        {
-                            "Chars": [
-                                {
-                                    "Id": 162,
-                                    "Level": 90
-                                },
-                                {
-                                    "Id": 115,
-                                    "Level": 90
-                                },
-                                {
-                                    "Id": 107,
-                                    "Level": 90
-                                }
-                            ],
-                            "BuildScore": 10755,
-                            "Damage": 294346008,
-                            "Time": 33403,
-                            "Discs": [
-                                214066,
-                                214038,
-                                214067,
-                                214005,
-                                214030,
-                                214051
-                            ],
-                            "Potentials": [
-                                {
-                                    "PotentialId": 516202,
-                                    "Level": 1
-                                },
-                                {
-                                    "PotentialId": 516201,
-                                    "Level": 1
-                                },
-                                {
-                                    "PotentialId": 516241,
-                                    "Level": 6
-                                },
-                                {
-                                    "PotentialId": 516212,
-                                    "Level": 6
-                                },
-                                {
-                                    "PotentialId": 516207,
-                                    "Level": 6
-                                },
-                                {
-                                    "PotentialId": 516205,
-                                    "Level": 6
-                                },
-                                {
-                                    "PotentialId": 516206,
-                                    "Level": 6
-                                },
-                                {
-                                    "PotentialId": 516211,
-                                    "Level": 6
-                                },
-                                {
-                                    "PotentialId": 516243,
-                                    "Level": 6
-                                },
-                                {
-                                    "PotentialId": 511522,
-                                    "Level": 1
-                                },
-                                {
-                                    "PotentialId": 511521,
-                                    "Level": 1
-                                },
-                                {
-                                    "PotentialId": 511526,
-                                    "Level": 6
-                                },
-                                {
-                                    "PotentialId": 511533,
-                                    "Level": 6
-                                },
-                                {
-                                    "PotentialId": 511525,
-                                    "Level": 1
-                                },
-                                {
-                                    "PotentialId": 510723,
-                                    "Level": 1
-                                },
-                                {
-                                    "PotentialId": 510722,
-                                    "Level": 1
-                                },
-                                {
-                                    "PotentialId": 510725,
-                                    "Level": 6
-                                },
-                                {
-                                    "PotentialId": 510733,
-                                    "Level": 1
-                                }
-                            ],
-                            "Notes": [
-                                {
-                                    "Tid": 90012,
-                                    "Qty": 45
-                                },
-                                {
-                                    "Tid": 90022,
-                                    "Qty": 71
-                                },
-                                {
-                                    "Tid": 90016,
-                                    "Qty": 81
-                                },
-                                {
-                                    "Tid": 90011,
-                                    "Qty": 6
-                                },
-                                {
-                                    "Tid": 90014,
-                                    "Qty": 30
-                                },
-                                {
-                                    "Tid": 90015,
-                                    "Qty": 3
-                                },
-                                {
-                                    "Tid": 90013,
-                                    "Qty": 1
-                                }
-                            ],
-                            "ActiveSecondaryIds": [
-                                4066105,
-                                4066203,
-                                4038105,
-                                4038203,
-                                4067102,
-                                4067202
-                            ],
-                            "RecordRank": "36",
-                            "BuildCode": "AAAAogAAAHMAAABrzbADYYbDgAAMAGwAAAIA"
                         }
                     ]
                 },
@@ -188684,8 +188684,8 @@
                     ]
                 }
             ],
-            "Total": 136956,
-            "LastRefreshTime": "1796299356",
+            "Total": 136964,
+            "LastRefreshTime": "1796299601",
             "UsageByFloor": {
                 "all": [
                     {
@@ -188724,23 +188724,23 @@
                                 "rank": 6
                             },
                             {
+                                "id": "301327144",
+                                "name": "ぬがー (JP)",
+                                "rank": 7
+                            },
+                            {
                                 "id": "500334045",
                                 "name": "전국징린협회 (KR)",
-                                "rank": 7
+                                "rank": 8
                             },
                             {
                                 "id": "100417128",
                                 "name": "深蓝碎片 (CN)",
-                                "rank": 8
+                                "rank": 9
                             },
                             {
                                 "id": "100463233",
                                 "name": "yuyu (CN)",
-                                "rank": 9
-                            },
-                            {
-                                "id": "301327144",
-                                "name": "ぬがー (JP)",
                                 "rank": 10
                             },
                             {
@@ -191147,23 +191147,23 @@
                                 "rank": 6
                             },
                             {
+                                "id": "301327144",
+                                "name": "ぬがー (JP)",
+                                "rank": 7
+                            },
+                            {
                                 "id": "500334045",
                                 "name": "전국징린협회 (KR)",
-                                "rank": 7
+                                "rank": 8
                             },
                             {
                                 "id": "100417128",
                                 "name": "深蓝碎片 (CN)",
-                                "rank": 8
+                                "rank": 9
                             },
                             {
                                 "id": "100463233",
                                 "name": "yuyu (CN)",
-                                "rank": 9
-                            },
-                            {
-                                "id": "301327144",
-                                "name": "ぬがー (JP)",
                                 "rank": 10
                             },
                             {
@@ -193550,23 +193550,23 @@
                                 "rank": 6
                             },
                             {
+                                "id": "301327144",
+                                "name": "ぬがー (JP)",
+                                "rank": 7
+                            },
+                            {
                                 "id": "500334045",
                                 "name": "전국징린협회 (KR)",
-                                "rank": 7
+                                "rank": 8
                             },
                             {
                                 "id": "100417128",
                                 "name": "深蓝碎片 (CN)",
-                                "rank": 8
+                                "rank": 9
                             },
                             {
                                 "id": "100463233",
                                 "name": "yuyu (CN)",
-                                "rank": 9
-                            },
-                            {
-                                "id": "301327144",
-                                "name": "ぬがー (JP)",
                                 "rank": 10
                             },
                             {
@@ -196334,32 +196334,32 @@
                                 "score": 14085591
                             },
                             {
+                                "id": "301327144",
+                                "name": "ぬがー (JP)",
+                                "rank": 7,
+                                "teamScore": -32947,
+                                "score": 14085129
+                            },
+                            {
                                 "id": "500334045",
                                 "name": "전국징린협회 (KR)",
-                                "rank": 7,
+                                "rank": 8,
                                 "teamScore": -32957,
                                 "score": 14085048
                             },
                             {
                                 "id": "100417128",
                                 "name": "深蓝碎片 (CN)",
-                                "rank": 8,
+                                "rank": 9,
                                 "teamScore": -33090,
                                 "score": 14083971
                             },
                             {
                                 "id": "100463233",
                                 "name": "yuyu (CN)",
-                                "rank": 9,
+                                "rank": 10,
                                 "teamScore": -33267,
                                 "score": 14082537
-                            },
-                            {
-                                "id": "301327144",
-                                "name": "ぬがー (JP)",
-                                "rank": 10,
-                                "teamScore": -33403,
-                                "score": 14081435
                             },
                             {
                                 "id": "500461584",
@@ -200027,32 +200027,32 @@
                                 "score": 14085591
                             },
                             {
+                                "id": "301327144",
+                                "name": "ぬがー (JP)",
+                                "rank": 7,
+                                "teamScore": -32947,
+                                "score": 14085129
+                            },
+                            {
                                 "id": "500334045",
                                 "name": "전국징린협회 (KR)",
-                                "rank": 7,
+                                "rank": 8,
                                 "teamScore": -32957,
                                 "score": 14085048
                             },
                             {
                                 "id": "100417128",
                                 "name": "深蓝碎片 (CN)",
-                                "rank": 8,
+                                "rank": 9,
                                 "teamScore": -33090,
                                 "score": 14083971
                             },
                             {
                                 "id": "100463233",
                                 "name": "yuyu (CN)",
-                                "rank": 9,
+                                "rank": 10,
                                 "teamScore": -33267,
                                 "score": 14082537
-                            },
-                            {
-                                "id": "301327144",
-                                "name": "ぬがー (JP)",
-                                "rank": 10,
-                                "teamScore": -33403,
-                                "score": 14081435
                             },
                             {
                                 "id": "500461584",
