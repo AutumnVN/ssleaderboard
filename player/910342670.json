@@ -326,7 +326,7 @@
         "Honors": [
             {
                 "Id": 112161,
-                "AffinityLV": 18
+                "AffinityLV": 19
             },
             {
                 "Id": 112162,
@@ -343,14 +343,14 @@
         "NickName": "神戶鹽",
         "WorldClass": 1,
         "HeadIcon": 16102,
-        "Score": 13674516,
-        "Rank": 64,
+        "Score": 13775863,
+        "Rank": 30,
         "TitlePrefix": 43,
         "TitleSuffix": 44,
         "Honors": [
             {
                 "Id": 112161,
-                "AffinityLV": 18
+                "AffinityLV": 19
             },
             {
                 "Id": 112162,
@@ -377,9 +377,9 @@
                         "Level": 90
                     }
                 ],
-                "BuildScore": 10110,
+                "BuildScore": 11460,
                 "Damage": 294346008,
-                "Time": 83640,
+                "Time": 71128,
                 "Discs": [
                     214066,
                     214038,
@@ -390,12 +390,16 @@
                 ],
                 "Potentials": [
                     {
+                        "PotentialId": 516202,
+                        "Level": 1
+                    },
+                    {
                         "PotentialId": 516201,
                         "Level": 1
                     },
                     {
-                        "PotentialId": 516202,
-                        "Level": 1
+                        "PotentialId": 516211,
+                        "Level": 6
                     },
                     {
                         "PotentialId": 516205,
@@ -410,24 +414,20 @@
                         "Level": 6
                     },
                     {
-                        "PotentialId": 516241,
-                        "Level": 6
-                    },
-                    {
                         "PotentialId": 516243,
                         "Level": 6
                     },
                     {
+                        "PotentialId": 516241,
+                        "Level": 6
+                    },
+                    {
                         "PotentialId": 516207,
-                        "Level": 4
+                        "Level": 5
                     },
                     {
                         "PotentialId": 516213,
-                        "Level": 6
-                    },
-                    {
-                        "PotentialId": 516211,
-                        "Level": 6
+                        "Level": 3
                     },
                     {
                         "PotentialId": 510723,
@@ -438,19 +438,27 @@
                         "Level": 1
                     },
                     {
-                        "PotentialId": 510733,
-                        "Level": 2
-                    },
-                    {
                         "PotentialId": 510725,
                         "Level": 6
                     },
                     {
-                        "PotentialId": 511521,
+                        "PotentialId": 510742,
+                        "Level": 2
+                    },
+                    {
+                        "PotentialId": 510727,
                         "Level": 1
                     },
                     {
+                        "PotentialId": 510733,
+                        "Level": 2
+                    },
+                    {
                         "PotentialId": 511522,
+                        "Level": 1
+                    },
+                    {
+                        "PotentialId": 511521,
                         "Level": 1
                     },
                     {
@@ -462,14 +470,22 @@
                         "Level": 6
                     },
                     {
+                        "PotentialId": 511531,
+                        "Level": 1
+                    },
+                    {
                         "PotentialId": 511527,
+                        "Level": 1
+                    },
+                    {
+                        "PotentialId": 511530,
                         "Level": 1
                     }
                 ],
                 "Notes": [
                     {
                         "Tid": 90012,
-                        "Qty": 18
+                        "Qty": 30
                     },
                     {
                         "Tid": 90016,
@@ -477,11 +493,19 @@
                     },
                     {
                         "Tid": 90022,
-                        "Qty": 72
+                        "Qty": 75
                     },
                     {
                         "Tid": 90015,
-                        "Qty": 15
+                        "Qty": 24
+                    },
+                    {
+                        "Tid": 90013,
+                        "Qty": 16
+                    },
+                    {
+                        "Tid": 90014,
+                        "Qty": 22
                     },
                     {
                         "Tid": 90017,
@@ -490,14 +514,14 @@
                 ],
                 "ActiveSecondaryIds": [
                     4066105,
-                    4066201,
+                    4066202,
                     4038105,
-                    4038201,
+                    4038202,
                     4039105,
                     4039201
                 ],
-                "RecordRank": "34",
-                "BuildCode": "AAAAogAAAGsAAABzzaADbYZsAAAEAMGIAAwA"
+                "RecordRank": "38",
+                "BuildCode": "AAAAogAAAGsAAABzzagDZ4ZsCAAEEMGIJAwA"
             }
         ]
     },
