@@ -48971,7 +48971,7 @@
             }
         },
         "jp": {
-            "LastRefreshTime": "1796269923",
+            "LastRefreshTime": "1796270524",
             "Rank": [
                 {
                     "Id": "307278210",
@@ -53431,7 +53431,7 @@
                 {
                     "Id": "300335640",
                     "NickName": "ムチムチの無知",
-                    "HeadIcon": 10803,
+                    "HeadIcon": 13002,
                     "Score": 2579955,
                     "Rank": 15,
                     "TitlePrefix": 3,
@@ -53730,15 +53730,15 @@
                     ],
                     "Honors": [
                         {
-                            "Id": 112125,
-                            "AffinityLV": 79
-                        },
-                        {
                             "Id": 112130,
                             "AffinityLV": 79
                         },
                         {
                             "Id": 112127,
+                            "AffinityLV": 79
+                        },
+                        {
+                            "Id": 112125,
                             "AffinityLV": 79
                         }
                     ]
@@ -81009,7 +81009,7 @@
                     ]
                 }
             ],
-            "Total": 7041,
+            "Total": 7049,
             "UsageByFloor": {
                 "30": [
                     {
@@ -98963,7 +98963,7 @@
             }
         },
         "kr": {
-            "LastRefreshTime": "1796269851",
+            "LastRefreshTime": "1796270452",
             "Rank": [
                 {
                     "Id": "507501904",
@@ -108826,11 +108826,311 @@
                     ]
                 },
                 {
+                    "Id": "500359056",
+                    "NickName": "푸른상자",
+                    "HeadIcon": 16202,
+                    "Score": 1794089,
+                    "Rank": 32,
+                    "TitlePrefix": 45,
+                    "TitleSuffix": 52,
+                    "Teams": [
+                        {
+                            "BuildScore": 11130,
+                            "Chars": [
+                                {
+                                    "Id": 162,
+                                    "Level": 90
+                                },
+                                {
+                                    "Id": 115,
+                                    "Level": 90
+                                },
+                                {
+                                    "Id": 107,
+                                    "Level": 90
+                                }
+                            ],
+                            "LevelScore": 1062826,
+                            "LevelId": 30,
+                            "Discs": [
+                                214066,
+                                214039,
+                                214038,
+                                214030,
+                                214067,
+                                214005
+                            ],
+                            "Potentials": [
+                                {
+                                    "PotentialId": 516201,
+                                    "Level": 1
+                                },
+                                {
+                                    "PotentialId": 516202,
+                                    "Level": 1
+                                },
+                                {
+                                    "PotentialId": 516241,
+                                    "Level": 6
+                                },
+                                {
+                                    "PotentialId": 516212,
+                                    "Level": 6
+                                },
+                                {
+                                    "PotentialId": 516205,
+                                    "Level": 6
+                                },
+                                {
+                                    "PotentialId": 516207,
+                                    "Level": 6
+                                },
+                                {
+                                    "PotentialId": 516206,
+                                    "Level": 6
+                                },
+                                {
+                                    "PotentialId": 516243,
+                                    "Level": 6
+                                },
+                                {
+                                    "PotentialId": 511521,
+                                    "Level": 1
+                                },
+                                {
+                                    "PotentialId": 511522,
+                                    "Level": 1
+                                },
+                                {
+                                    "PotentialId": 511526,
+                                    "Level": 6
+                                },
+                                {
+                                    "PotentialId": 511533,
+                                    "Level": 6
+                                },
+                                {
+                                    "PotentialId": 510723,
+                                    "Level": 1
+                                },
+                                {
+                                    "PotentialId": 510722,
+                                    "Level": 1
+                                },
+                                {
+                                    "PotentialId": 510725,
+                                    "Level": 6
+                                },
+                                {
+                                    "PotentialId": 510729,
+                                    "Level": 4
+                                }
+                            ],
+                            "Notes": [
+                                {
+                                    "Tid": 90012,
+                                    "Qty": 65
+                                },
+                                {
+                                    "Tid": 90022,
+                                    "Qty": 73
+                                },
+                                {
+                                    "Tid": 90016,
+                                    "Qty": 72
+                                },
+                                {
+                                    "Tid": 90017,
+                                    "Qty": 15
+                                },
+                                {
+                                    "Tid": 90015,
+                                    "Qty": 15
+                                },
+                                {
+                                    "Tid": 90014,
+                                    "Qty": 6
+                                }
+                            ],
+                            "ActiveSecondaryIds": [
+                                4066105,
+                                4066204,
+                                4039105,
+                                4039201,
+                                4038105,
+                                4038204
+                            ],
+                            "RecordRank": "37",
+                            "BuildCode": "AAAAogAAAHMAAABrzbAAYYbBgAAMAGwAAEAA"
+                        },
+                        {
+                            "BuildScore": 10500,
+                            "Chars": [
+                                {
+                                    "Id": 156,
+                                    "Level": 90
+                                },
+                                {
+                                    "Id": 149,
+                                    "Level": 90
+                                },
+                                {
+                                    "Id": 161,
+                                    "Level": 90
+                                }
+                            ],
+                            "LevelScore": 731263,
+                            "LevelId": 31,
+                            "Discs": [
+                                214037,
+                                214036,
+                                214023,
+                                214042,
+                                214069,
+                                214052
+                            ],
+                            "Potentials": [
+                                {
+                                    "PotentialId": 515601,
+                                    "Level": 1
+                                },
+                                {
+                                    "PotentialId": 515602,
+                                    "Level": 1
+                                },
+                                {
+                                    "PotentialId": 515643,
+                                    "Level": 6
+                                },
+                                {
+                                    "PotentialId": 515606,
+                                    "Level": 6
+                                },
+                                {
+                                    "PotentialId": 515612,
+                                    "Level": 6
+                                },
+                                {
+                                    "PotentialId": 515613,
+                                    "Level": 6
+                                },
+                                {
+                                    "PotentialId": 515610,
+                                    "Level": 6
+                                },
+                                {
+                                    "PotentialId": 515611,
+                                    "Level": 3
+                                },
+                                {
+                                    "PotentialId": 514922,
+                                    "Level": 1
+                                },
+                                {
+                                    "PotentialId": 514923,
+                                    "Level": 1
+                                },
+                                {
+                                    "PotentialId": 514931,
+                                    "Level": 6
+                                },
+                                {
+                                    "PotentialId": 514932,
+                                    "Level": 6
+                                },
+                                {
+                                    "PotentialId": 514930,
+                                    "Level": 1
+                                },
+                                {
+                                    "PotentialId": 514933,
+                                    "Level": 6
+                                },
+                                {
+                                    "PotentialId": 516121,
+                                    "Level": 1
+                                },
+                                {
+                                    "PotentialId": 516122,
+                                    "Level": 1
+                                },
+                                {
+                                    "PotentialId": 516125,
+                                    "Level": 6
+                                },
+                                {
+                                    "PotentialId": 516127,
+                                    "Level": 5
+                                },
+                                {
+                                    "PotentialId": 516126,
+                                    "Level": 6
+                                },
+                                {
+                                    "PotentialId": 516133,
+                                    "Level": 6
+                                }
+                            ],
+                            "Notes": [
+                                {
+                                    "Tid": 90013,
+                                    "Qty": 4
+                                },
+                                {
+                                    "Tid": 90021,
+                                    "Qty": 49
+                                },
+                                {
+                                    "Tid": 90016,
+                                    "Qty": 40
+                                },
+                                {
+                                    "Tid": 90017,
+                                    "Qty": 40
+                                },
+                                {
+                                    "Tid": 90015,
+                                    "Qty": 3
+                                },
+                                {
+                                    "Tid": 90012,
+                                    "Qty": 32
+                                },
+                                {
+                                    "Tid": 90011,
+                                    "Qty": 40
+                                }
+                            ],
+                            "ActiveSecondaryIds": [
+                                4037103,
+                                4037202,
+                                4036103,
+                                4036202,
+                                4023103,
+                                4023202
+                            ],
+                            "RecordRank": "35",
+                            "BuildCode": "AAAAnAAAAJUAAAChwYAPbAZgADsMAM2oAAwA"
+                        }
+                    ],
+                    "Honors": [
+                        {
+                            "Id": 118111
+                        },
+                        {
+                            "Id": 117001
+                        },
+                        {
+                            "Id": 117061
+                        }
+                    ]
+                },
+                {
                     "Id": "510339656",
                     "NickName": "마왕",
                     "HeadIcon": 101,
                     "Score": 1792443,
-                    "Rank": 32,
+                    "Rank": 33,
                     "TitlePrefix": 1,
                     "TitleSuffix": 2,
                     "Teams": [
@@ -109147,7 +109447,7 @@
                     "NickName": "함성",
                     "HeadIcon": 1300141,
                     "Score": 1774489,
-                    "Rank": 33,
+                    "Rank": 34,
                     "TitlePrefix": 55,
                     "TitleSuffix": 10,
                     "Teams": [
@@ -109446,306 +109746,6 @@
                         {
                             "Id": 112161,
                             "AffinityLV": 21
-                        }
-                    ]
-                },
-                {
-                    "Id": "500359056",
-                    "NickName": "푸른상자",
-                    "HeadIcon": 16202,
-                    "Score": 1755151,
-                    "Rank": 34,
-                    "TitlePrefix": 45,
-                    "TitleSuffix": 52,
-                    "Teams": [
-                        {
-                            "BuildScore": 11130,
-                            "Chars": [
-                                {
-                                    "Id": 162,
-                                    "Level": 90
-                                },
-                                {
-                                    "Id": 115,
-                                    "Level": 90
-                                },
-                                {
-                                    "Id": 107,
-                                    "Level": 90
-                                }
-                            ],
-                            "LevelScore": 1062826,
-                            "LevelId": 30,
-                            "Discs": [
-                                214066,
-                                214039,
-                                214038,
-                                214030,
-                                214067,
-                                214005
-                            ],
-                            "Potentials": [
-                                {
-                                    "PotentialId": 516201,
-                                    "Level": 1
-                                },
-                                {
-                                    "PotentialId": 516202,
-                                    "Level": 1
-                                },
-                                {
-                                    "PotentialId": 516241,
-                                    "Level": 6
-                                },
-                                {
-                                    "PotentialId": 516212,
-                                    "Level": 6
-                                },
-                                {
-                                    "PotentialId": 516205,
-                                    "Level": 6
-                                },
-                                {
-                                    "PotentialId": 516207,
-                                    "Level": 6
-                                },
-                                {
-                                    "PotentialId": 516206,
-                                    "Level": 6
-                                },
-                                {
-                                    "PotentialId": 516243,
-                                    "Level": 6
-                                },
-                                {
-                                    "PotentialId": 511521,
-                                    "Level": 1
-                                },
-                                {
-                                    "PotentialId": 511522,
-                                    "Level": 1
-                                },
-                                {
-                                    "PotentialId": 511526,
-                                    "Level": 6
-                                },
-                                {
-                                    "PotentialId": 511533,
-                                    "Level": 6
-                                },
-                                {
-                                    "PotentialId": 510723,
-                                    "Level": 1
-                                },
-                                {
-                                    "PotentialId": 510722,
-                                    "Level": 1
-                                },
-                                {
-                                    "PotentialId": 510725,
-                                    "Level": 6
-                                },
-                                {
-                                    "PotentialId": 510729,
-                                    "Level": 4
-                                }
-                            ],
-                            "Notes": [
-                                {
-                                    "Tid": 90012,
-                                    "Qty": 65
-                                },
-                                {
-                                    "Tid": 90022,
-                                    "Qty": 73
-                                },
-                                {
-                                    "Tid": 90016,
-                                    "Qty": 72
-                                },
-                                {
-                                    "Tid": 90017,
-                                    "Qty": 15
-                                },
-                                {
-                                    "Tid": 90015,
-                                    "Qty": 15
-                                },
-                                {
-                                    "Tid": 90014,
-                                    "Qty": 6
-                                }
-                            ],
-                            "ActiveSecondaryIds": [
-                                4066105,
-                                4066204,
-                                4039105,
-                                4039201,
-                                4038105,
-                                4038204
-                            ],
-                            "RecordRank": "37",
-                            "BuildCode": "AAAAogAAAHMAAABrzbAAYYbBgAAMAGwAAEAA"
-                        },
-                        {
-                            "BuildScore": 10500,
-                            "Chars": [
-                                {
-                                    "Id": 156,
-                                    "Level": 90
-                                },
-                                {
-                                    "Id": 149,
-                                    "Level": 90
-                                },
-                                {
-                                    "Id": 161,
-                                    "Level": 90
-                                }
-                            ],
-                            "LevelScore": 692325,
-                            "LevelId": 31,
-                            "Discs": [
-                                214037,
-                                214036,
-                                214023,
-                                214042,
-                                214069,
-                                214052
-                            ],
-                            "Potentials": [
-                                {
-                                    "PotentialId": 515601,
-                                    "Level": 1
-                                },
-                                {
-                                    "PotentialId": 515602,
-                                    "Level": 1
-                                },
-                                {
-                                    "PotentialId": 515643,
-                                    "Level": 6
-                                },
-                                {
-                                    "PotentialId": 515606,
-                                    "Level": 6
-                                },
-                                {
-                                    "PotentialId": 515612,
-                                    "Level": 6
-                                },
-                                {
-                                    "PotentialId": 515613,
-                                    "Level": 6
-                                },
-                                {
-                                    "PotentialId": 515610,
-                                    "Level": 6
-                                },
-                                {
-                                    "PotentialId": 515611,
-                                    "Level": 3
-                                },
-                                {
-                                    "PotentialId": 514922,
-                                    "Level": 1
-                                },
-                                {
-                                    "PotentialId": 514923,
-                                    "Level": 1
-                                },
-                                {
-                                    "PotentialId": 514931,
-                                    "Level": 6
-                                },
-                                {
-                                    "PotentialId": 514932,
-                                    "Level": 6
-                                },
-                                {
-                                    "PotentialId": 514930,
-                                    "Level": 1
-                                },
-                                {
-                                    "PotentialId": 514933,
-                                    "Level": 6
-                                },
-                                {
-                                    "PotentialId": 516121,
-                                    "Level": 1
-                                },
-                                {
-                                    "PotentialId": 516122,
-                                    "Level": 1
-                                },
-                                {
-                                    "PotentialId": 516125,
-                                    "Level": 6
-                                },
-                                {
-                                    "PotentialId": 516127,
-                                    "Level": 5
-                                },
-                                {
-                                    "PotentialId": 516126,
-                                    "Level": 6
-                                },
-                                {
-                                    "PotentialId": 516133,
-                                    "Level": 6
-                                }
-                            ],
-                            "Notes": [
-                                {
-                                    "Tid": 90013,
-                                    "Qty": 4
-                                },
-                                {
-                                    "Tid": 90021,
-                                    "Qty": 49
-                                },
-                                {
-                                    "Tid": 90016,
-                                    "Qty": 40
-                                },
-                                {
-                                    "Tid": 90017,
-                                    "Qty": 40
-                                },
-                                {
-                                    "Tid": 90015,
-                                    "Qty": 3
-                                },
-                                {
-                                    "Tid": 90012,
-                                    "Qty": 32
-                                },
-                                {
-                                    "Tid": 90011,
-                                    "Qty": 40
-                                }
-                            ],
-                            "ActiveSecondaryIds": [
-                                4037103,
-                                4037202,
-                                4036103,
-                                4036202,
-                                4023103,
-                                4023202
-                            ],
-                            "RecordRank": "35",
-                            "BuildCode": "AAAAnAAAAJUAAAChwYAPbAZgADsMAM2oAAwA"
-                        }
-                    ],
-                    "Honors": [
-                        {
-                            "Id": 118111
-                        },
-                        {
-                            "Id": 117001
-                        },
-                        {
-                            "Id": 117061
                         }
                     ]
                 },
@@ -130845,7 +130845,7 @@
                     ]
                 }
             ],
-            "Total": 1764,
+            "Total": 1766,
             "UsageByFloor": {
                 "30": [
                     {
@@ -130994,18 +130994,18 @@
                                 "rank": 31
                             },
                             {
+                                "id": "500359056",
+                                "name": "푸른상자",
+                                "rank": 32
+                            },
+                            {
                                 "id": "510339656",
                                 "name": "마왕",
-                                "rank": 32
+                                "rank": 33
                             },
                             {
                                 "id": "500687309",
                                 "name": "함성",
-                                "rank": 33
-                            },
-                            {
-                                "id": "500359056",
-                                "name": "푸른상자",
                                 "rank": 34
                             },
                             {
@@ -131457,18 +131457,18 @@
                                 "rank": 31
                             },
                             {
+                                "id": "500359056",
+                                "name": "푸른상자",
+                                "rank": 32
+                            },
+                            {
                                 "id": "510339656",
                                 "name": "마왕",
-                                "rank": 32
+                                "rank": 33
                             },
                             {
                                 "id": "500687309",
                                 "name": "함성",
-                                "rank": 33
-                            },
-                            {
-                                "id": "500359056",
-                                "name": "푸른상자",
                                 "rank": 34
                             },
                             {
@@ -131920,18 +131920,18 @@
                                 "rank": 31
                             },
                             {
+                                "id": "500359056",
+                                "name": "푸른상자",
+                                "rank": 32
+                            },
+                            {
                                 "id": "510339656",
                                 "name": "마왕",
-                                "rank": 32
+                                "rank": 33
                             },
                             {
                                 "id": "500687309",
                                 "name": "함성",
-                                "rank": 33
-                            },
-                            {
-                                "id": "500359056",
-                                "name": "푸른상자",
                                 "rank": 34
                             },
                             {
@@ -132559,18 +132559,18 @@
                                 "rank": 31
                             },
                             {
+                                "id": "500359056",
+                                "name": "푸른상자",
+                                "rank": 32
+                            },
+                            {
                                 "id": "510339656",
                                 "name": "마왕",
-                                "rank": 32
+                                "rank": 33
                             },
                             {
                                 "id": "500687309",
                                 "name": "함성",
-                                "rank": 33
-                            },
-                            {
-                                "id": "500359056",
-                                "name": "푸른상자",
                                 "rank": 34
                             },
                             {
@@ -132972,18 +132972,18 @@
                                 "rank": 30
                             },
                             {
+                                "id": "500359056",
+                                "name": "푸른상자",
+                                "rank": 32
+                            },
+                            {
                                 "id": "510339656",
                                 "name": "마왕",
-                                "rank": 32
+                                "rank": 33
                             },
                             {
                                 "id": "500687309",
                                 "name": "함성",
-                                "rank": 33
-                            },
-                            {
-                                "id": "500359056",
-                                "name": "푸른상자",
                                 "rank": 34
                             },
                             {
@@ -133350,18 +133350,18 @@
                                 "rank": 31
                             },
                             {
+                                "id": "500359056",
+                                "name": "푸른상자",
+                                "rank": 32
+                            },
+                            {
                                 "id": "510339656",
                                 "name": "마왕",
-                                "rank": 32
+                                "rank": 33
                             },
                             {
                                 "id": "500687309",
                                 "name": "함성",
-                                "rank": 33
-                            },
-                            {
-                                "id": "500359056",
-                                "name": "푸른상자",
                                 "rank": 34
                             },
                             {
@@ -134177,18 +134177,18 @@
                                 "rank": 31
                             },
                             {
+                                "id": "500359056",
+                                "name": "푸른상자",
+                                "rank": 32
+                            },
+                            {
                                 "id": "510339656",
                                 "name": "마왕",
-                                "rank": 32
+                                "rank": 33
                             },
                             {
                                 "id": "500687309",
                                 "name": "함성",
-                                "rank": 33
-                            },
-                            {
-                                "id": "500359056",
-                                "name": "푸른상자",
                                 "rank": 34
                             },
                             {
@@ -134655,18 +134655,18 @@
                                 "rank": 31
                             },
                             {
+                                "id": "500359056",
+                                "name": "푸른상자",
+                                "rank": 32
+                            },
+                            {
                                 "id": "510339656",
                                 "name": "마왕",
-                                "rank": 32
+                                "rank": 33
                             },
                             {
                                 "id": "500687309",
                                 "name": "함성",
-                                "rank": 33
-                            },
-                            {
-                                "id": "500359056",
-                                "name": "푸른상자",
                                 "rank": 34
                             },
                             {
@@ -135133,18 +135133,18 @@
                                 "rank": 31
                             },
                             {
+                                "id": "500359056",
+                                "name": "푸른상자",
+                                "rank": 32
+                            },
+                            {
                                 "id": "510339656",
                                 "name": "마왕",
-                                "rank": 32
+                                "rank": 33
                             },
                             {
                                 "id": "500687309",
                                 "name": "함성",
-                                "rank": 33
-                            },
-                            {
-                                "id": "500359056",
-                                "name": "푸른상자",
                                 "rank": 34
                             },
                             {
@@ -135596,18 +135596,18 @@
                                 "rank": 31
                             },
                             {
+                                "id": "500359056",
+                                "name": "푸른상자",
+                                "rank": 32
+                            },
+                            {
                                 "id": "510339656",
                                 "name": "마왕",
-                                "rank": 32
+                                "rank": 33
                             },
                             {
                                 "id": "500687309",
                                 "name": "함성",
-                                "rank": 33
-                            },
-                            {
-                                "id": "500359056",
-                                "name": "푸른상자",
                                 "rank": 34
                             },
                             {
@@ -136009,18 +136009,18 @@
                                 "rank": 30
                             },
                             {
+                                "id": "500359056",
+                                "name": "푸른상자",
+                                "rank": 32
+                            },
+                            {
                                 "id": "510339656",
                                 "name": "마왕",
-                                "rank": 32
+                                "rank": 33
                             },
                             {
                                 "id": "500687309",
                                 "name": "함성",
-                                "rank": 33
-                            },
-                            {
-                                "id": "500359056",
-                                "name": "푸른상자",
                                 "rank": 34
                             },
                             {
@@ -136387,18 +136387,18 @@
                                 "rank": 31
                             },
                             {
+                                "id": "500359056",
+                                "name": "푸른상자",
+                                "rank": 32
+                            },
+                            {
                                 "id": "510339656",
                                 "name": "마왕",
-                                "rank": 32
+                                "rank": 33
                             },
                             {
                                 "id": "500687309",
                                 "name": "함성",
-                                "rank": 33
-                            },
-                            {
-                                "id": "500359056",
-                                "name": "푸른상자",
                                 "rank": 34
                             },
                             {
@@ -137268,7 +137268,7 @@
                             {
                                 "id": "510339656",
                                 "name": "마왕",
-                                "rank": 32,
+                                "rank": 33,
                                 "teamScore": 1430624,
                                 "score": 1430624
                             },
@@ -137485,7 +137485,7 @@
                             {
                                 "id": "500359056",
                                 "name": "푸른상자",
-                                "rank": 34,
+                                "rank": 32,
                                 "teamScore": 1062826,
                                 "score": 1062826
                             },
@@ -137758,7 +137758,7 @@
                             {
                                 "id": "500687309",
                                 "name": "함성",
-                                "rank": 33,
+                                "rank": 34,
                                 "teamScore": 659348,
                                 "score": 659348
                             },
@@ -138012,7 +138012,7 @@
                             {
                                 "id": "500687309",
                                 "name": "함성",
-                                "rank": 33,
+                                "rank": 34,
                                 "teamScore": 1115141,
                                 "score": 1115141
                             },
@@ -138136,6 +138136,13 @@
                                 "score": 734365
                             },
                             {
+                                "id": "500359056",
+                                "name": "푸른상자",
+                                "rank": 32,
+                                "teamScore": 731263,
+                                "score": 731263
+                            },
+                            {
                                 "id": "508314405",
                                 "name": "마나",
                                 "rank": 6,
@@ -138169,13 +138176,6 @@
                                 "rank": 82,
                                 "teamScore": 693365,
                                 "score": 693365
-                            },
-                            {
-                                "id": "500359056",
-                                "name": "푸른상자",
-                                "rank": 34,
-                                "teamScore": 692325,
-                                "score": 692325
                             },
                             {
                                 "id": "504967736",
@@ -138334,7 +138334,7 @@
                             {
                                 "id": "510339656",
                                 "name": "마왕",
-                                "rank": 32,
+                                "rank": 33,
                                 "teamScore": 361819,
                                 "score": 361819
                             },
@@ -138938,7 +138938,7 @@
                             {
                                 "id": "510339656",
                                 "name": "마왕",
-                                "rank": 32,
+                                "rank": 33,
                                 "teamScore": 1430624,
                                 "score": 1430624
                             },
@@ -139176,7 +139176,7 @@
                             {
                                 "id": "500359056",
                                 "name": "푸른상자",
-                                "rank": 34,
+                                "rank": 32,
                                 "teamScore": 1062826,
                                 "score": 1062826
                             },
@@ -139449,7 +139449,7 @@
                             {
                                 "id": "500687309",
                                 "name": "함성",
-                                "rank": 33,
+                                "rank": 34,
                                 "teamScore": 659348,
                                 "score": 659348
                             },
@@ -139561,7 +139561,7 @@
                             {
                                 "id": "500687309",
                                 "name": "함성",
-                                "rank": 33,
+                                "rank": 34,
                                 "teamScore": 1115141,
                                 "score": 1115141
                             },
@@ -139685,6 +139685,13 @@
                                 "score": 734365
                             },
                             {
+                                "id": "500359056",
+                                "name": "푸른상자",
+                                "rank": 32,
+                                "teamScore": 731263,
+                                "score": 731263
+                            },
+                            {
                                 "id": "508314405",
                                 "name": "마나",
                                 "rank": 6,
@@ -139718,13 +139725,6 @@
                                 "rank": 82,
                                 "teamScore": 693365,
                                 "score": 693365
-                            },
-                            {
-                                "id": "500359056",
-                                "name": "푸른상자",
-                                "rank": 34,
-                                "teamScore": 692325,
-                                "score": 692325
                             },
                             {
                                 "id": "504967736",
@@ -139883,7 +139883,7 @@
                             {
                                 "id": "510339656",
                                 "name": "마왕",
-                                "rank": 32,
+                                "rank": 33,
                                 "teamScore": 361819,
                                 "score": 361819
                             },
@@ -140587,7 +140587,7 @@
                             {
                                 "id": "510339656",
                                 "name": "마왕",
-                                "rank": 32,
+                                "rank": 33,
                                 "teamScore": 1430624,
                                 "score": 1430624
                             },
@@ -140804,7 +140804,7 @@
                             {
                                 "id": "500359056",
                                 "name": "푸른상자",
-                                "rank": 34,
+                                "rank": 32,
                                 "teamScore": 1062826,
                                 "score": 1062826
                             },
@@ -141077,7 +141077,7 @@
                             {
                                 "id": "500687309",
                                 "name": "함성",
-                                "rank": 33,
+                                "rank": 34,
                                 "teamScore": 659348,
                                 "score": 659348
                             },
@@ -142118,7 +142118,7 @@
                             {
                                 "id": "500687309",
                                 "name": "함성",
-                                "rank": 33,
+                                "rank": 34,
                                 "teamScore": 1115141,
                                 "score": 1115141
                             },
@@ -142242,6 +142242,13 @@
                                 "score": 734365
                             },
                             {
+                                "id": "500359056",
+                                "name": "푸른상자",
+                                "rank": 32,
+                                "teamScore": 731263,
+                                "score": 731263
+                            },
+                            {
                                 "id": "508314405",
                                 "name": "마나",
                                 "rank": 6,
@@ -142275,13 +142282,6 @@
                                 "rank": 82,
                                 "teamScore": 693365,
                                 "score": 693365
-                            },
-                            {
-                                "id": "500359056",
-                                "name": "푸른상자",
-                                "rank": 34,
-                                "teamScore": 692325,
-                                "score": 692325
                             },
                             {
                                 "id": "504967736",
@@ -142440,7 +142440,7 @@
                             {
                                 "id": "510339656",
                                 "name": "마왕",
-                                "rank": 32,
+                                "rank": 33,
                                 "teamScore": 361819,
                                 "score": 361819
                             },
@@ -143488,7 +143488,7 @@
                             {
                                 "id": "510339656",
                                 "name": "마왕",
-                                "rank": 32,
+                                "rank": 33,
                                 "teamScore": 1430624,
                                 "score": 1430624
                             },
@@ -143726,7 +143726,7 @@
                             {
                                 "id": "500359056",
                                 "name": "푸른상자",
-                                "rank": 34,
+                                "rank": 32,
                                 "teamScore": 1062826,
                                 "score": 1062826
                             },
@@ -143999,7 +143999,7 @@
                             {
                                 "id": "500687309",
                                 "name": "함성",
-                                "rank": 33,
+                                "rank": 34,
                                 "teamScore": 659348,
                                 "score": 659348
                             },
@@ -144577,7 +144577,7 @@
                             {
                                 "id": "500687309",
                                 "name": "함성",
-                                "rank": 33,
+                                "rank": 34,
                                 "teamScore": 1115141,
                                 "score": 1115141
                             },
@@ -144701,6 +144701,13 @@
                                 "score": 734365
                             },
                             {
+                                "id": "500359056",
+                                "name": "푸른상자",
+                                "rank": 32,
+                                "teamScore": 731263,
+                                "score": 731263
+                            },
+                            {
                                 "id": "508314405",
                                 "name": "마나",
                                 "rank": 6,
@@ -144734,13 +144741,6 @@
                                 "rank": 82,
                                 "teamScore": 693365,
                                 "score": 693365
-                            },
-                            {
-                                "id": "500359056",
-                                "name": "푸른상자",
-                                "rank": 34,
-                                "teamScore": 692325,
-                                "score": 692325
                             },
                             {
                                 "id": "504967736",
@@ -144899,7 +144899,7 @@
                             {
                                 "id": "510339656",
                                 "name": "마왕",
-                                "rank": 32,
+                                "rank": 33,
                                 "teamScore": 361819,
                                 "score": 361819
                             },
@@ -196178,7 +196178,7 @@
             }
         },
         "cn": {
-            "LastRefreshTime": "1796269835",
+            "LastRefreshTime": "1796270435",
             "Rank": [
                 {
                     "Id": "100391766",
@@ -227961,7 +227961,7 @@
                     ]
                 }
             ],
-            "Total": 8718,
+            "Total": 8731,
             "UsageByFloor": {
                 "30": [
                     {
@@ -252312,7 +252312,7 @@
                 {
                     "Id": "300335640",
                     "NickName": "ムチムチの無知 (JP)",
-                    "HeadIcon": 10803,
+                    "HeadIcon": 13002,
                     "Score": 2579955,
                     "Rank": 29,
                     "TitlePrefix": 3,
@@ -252611,15 +252611,15 @@
                     ],
                     "Honors": [
                         {
-                            "Id": 112125,
-                            "AffinityLV": 79
-                        },
-                        {
                             "Id": 112130,
                             "AffinityLV": 79
                         },
                         {
                             "Id": 112127,
+                            "AffinityLV": 79
+                        },
+                        {
+                            "Id": 112125,
                             "AffinityLV": 79
                         }
                     ]
@@ -305968,11 +305968,311 @@
                     ]
                 },
                 {
+                    "Id": "500359056",
+                    "NickName": "푸른상자 (KR)",
+                    "HeadIcon": 16202,
+                    "Score": 1794089,
+                    "Rank": 197,
+                    "TitlePrefix": 45,
+                    "TitleSuffix": 52,
+                    "Teams": [
+                        {
+                            "BuildScore": 11130,
+                            "Chars": [
+                                {
+                                    "Id": 162,
+                                    "Level": 90
+                                },
+                                {
+                                    "Id": 115,
+                                    "Level": 90
+                                },
+                                {
+                                    "Id": 107,
+                                    "Level": 90
+                                }
+                            ],
+                            "LevelScore": 1062826,
+                            "LevelId": 30,
+                            "Discs": [
+                                214066,
+                                214039,
+                                214038,
+                                214030,
+                                214067,
+                                214005
+                            ],
+                            "Potentials": [
+                                {
+                                    "PotentialId": 516201,
+                                    "Level": 1
+                                },
+                                {
+                                    "PotentialId": 516202,
+                                    "Level": 1
+                                },
+                                {
+                                    "PotentialId": 516241,
+                                    "Level": 6
+                                },
+                                {
+                                    "PotentialId": 516212,
+                                    "Level": 6
+                                },
+                                {
+                                    "PotentialId": 516205,
+                                    "Level": 6
+                                },
+                                {
+                                    "PotentialId": 516207,
+                                    "Level": 6
+                                },
+                                {
+                                    "PotentialId": 516206,
+                                    "Level": 6
+                                },
+                                {
+                                    "PotentialId": 516243,
+                                    "Level": 6
+                                },
+                                {
+                                    "PotentialId": 511521,
+                                    "Level": 1
+                                },
+                                {
+                                    "PotentialId": 511522,
+                                    "Level": 1
+                                },
+                                {
+                                    "PotentialId": 511526,
+                                    "Level": 6
+                                },
+                                {
+                                    "PotentialId": 511533,
+                                    "Level": 6
+                                },
+                                {
+                                    "PotentialId": 510723,
+                                    "Level": 1
+                                },
+                                {
+                                    "PotentialId": 510722,
+                                    "Level": 1
+                                },
+                                {
+                                    "PotentialId": 510725,
+                                    "Level": 6
+                                },
+                                {
+                                    "PotentialId": 510729,
+                                    "Level": 4
+                                }
+                            ],
+                            "Notes": [
+                                {
+                                    "Tid": 90012,
+                                    "Qty": 65
+                                },
+                                {
+                                    "Tid": 90022,
+                                    "Qty": 73
+                                },
+                                {
+                                    "Tid": 90016,
+                                    "Qty": 72
+                                },
+                                {
+                                    "Tid": 90017,
+                                    "Qty": 15
+                                },
+                                {
+                                    "Tid": 90015,
+                                    "Qty": 15
+                                },
+                                {
+                                    "Tid": 90014,
+                                    "Qty": 6
+                                }
+                            ],
+                            "ActiveSecondaryIds": [
+                                4066105,
+                                4066204,
+                                4039105,
+                                4039201,
+                                4038105,
+                                4038204
+                            ],
+                            "RecordRank": "37",
+                            "BuildCode": "AAAAogAAAHMAAABrzbAAYYbBgAAMAGwAAEAA"
+                        },
+                        {
+                            "BuildScore": 10500,
+                            "Chars": [
+                                {
+                                    "Id": 156,
+                                    "Level": 90
+                                },
+                                {
+                                    "Id": 149,
+                                    "Level": 90
+                                },
+                                {
+                                    "Id": 161,
+                                    "Level": 90
+                                }
+                            ],
+                            "LevelScore": 731263,
+                            "LevelId": 31,
+                            "Discs": [
+                                214037,
+                                214036,
+                                214023,
+                                214042,
+                                214069,
+                                214052
+                            ],
+                            "Potentials": [
+                                {
+                                    "PotentialId": 515601,
+                                    "Level": 1
+                                },
+                                {
+                                    "PotentialId": 515602,
+                                    "Level": 1
+                                },
+                                {
+                                    "PotentialId": 515643,
+                                    "Level": 6
+                                },
+                                {
+                                    "PotentialId": 515606,
+                                    "Level": 6
+                                },
+                                {
+                                    "PotentialId": 515612,
+                                    "Level": 6
+                                },
+                                {
+                                    "PotentialId": 515613,
+                                    "Level": 6
+                                },
+                                {
+                                    "PotentialId": 515610,
+                                    "Level": 6
+                                },
+                                {
+                                    "PotentialId": 515611,
+                                    "Level": 3
+                                },
+                                {
+                                    "PotentialId": 514922,
+                                    "Level": 1
+                                },
+                                {
+                                    "PotentialId": 514923,
+                                    "Level": 1
+                                },
+                                {
+                                    "PotentialId": 514931,
+                                    "Level": 6
+                                },
+                                {
+                                    "PotentialId": 514932,
+                                    "Level": 6
+                                },
+                                {
+                                    "PotentialId": 514930,
+                                    "Level": 1
+                                },
+                                {
+                                    "PotentialId": 514933,
+                                    "Level": 6
+                                },
+                                {
+                                    "PotentialId": 516121,
+                                    "Level": 1
+                                },
+                                {
+                                    "PotentialId": 516122,
+                                    "Level": 1
+                                },
+                                {
+                                    "PotentialId": 516125,
+                                    "Level": 6
+                                },
+                                {
+                                    "PotentialId": 516127,
+                                    "Level": 5
+                                },
+                                {
+                                    "PotentialId": 516126,
+                                    "Level": 6
+                                },
+                                {
+                                    "PotentialId": 516133,
+                                    "Level": 6
+                                }
+                            ],
+                            "Notes": [
+                                {
+                                    "Tid": 90013,
+                                    "Qty": 4
+                                },
+                                {
+                                    "Tid": 90021,
+                                    "Qty": 49
+                                },
+                                {
+                                    "Tid": 90016,
+                                    "Qty": 40
+                                },
+                                {
+                                    "Tid": 90017,
+                                    "Qty": 40
+                                },
+                                {
+                                    "Tid": 90015,
+                                    "Qty": 3
+                                },
+                                {
+                                    "Tid": 90012,
+                                    "Qty": 32
+                                },
+                                {
+                                    "Tid": 90011,
+                                    "Qty": 40
+                                }
+                            ],
+                            "ActiveSecondaryIds": [
+                                4037103,
+                                4037202,
+                                4036103,
+                                4036202,
+                                4023103,
+                                4023202
+                            ],
+                            "RecordRank": "35",
+                            "BuildCode": "AAAAnAAAAJUAAAChwYAPbAZgADsMAM2oAAwA"
+                        }
+                    ],
+                    "Honors": [
+                        {
+                            "Id": 118111
+                        },
+                        {
+                            "Id": 117001
+                        },
+                        {
+                            "Id": 117061
+                        }
+                    ]
+                },
+                {
                     "Id": "100482233",
                     "NickName": "极饿就是主 (CN)",
                     "HeadIcon": 13403,
                     "Score": 1793536,
-                    "Rank": 197,
+                    "Rank": 198,
                     "TitlePrefix": 5,
                     "TitleSuffix": 44,
                     "Teams": [
@@ -306299,7 +306599,7 @@
                     "NickName": "마왕 (KR)",
                     "HeadIcon": 101,
                     "Score": 1792443,
-                    "Rank": 198,
+                    "Rank": 199,
                     "TitlePrefix": 1,
                     "TitleSuffix": 2,
                     "Teams": [
@@ -306616,7 +306916,7 @@
                     "NickName": "すみすとーん (JP)",
                     "HeadIcon": 11501,
                     "Score": 1781873,
-                    "Rank": 199,
+                    "Rank": 200,
                     "TitlePrefix": 39,
                     "TitleSuffix": 60,
                     "Teams": [
@@ -306949,7 +307249,7 @@
                     "NickName": "pia2stのねこ (JP)",
                     "HeadIcon": 10301,
                     "Score": 1779926,
-                    "Rank": 200,
+                    "Rank": 201,
                     "TitlePrefix": 3,
                     "TitleSuffix": 4,
                     "Teams": [
@@ -307281,7 +307581,7 @@
                     "NickName": "함성 (KR)",
                     "HeadIcon": 1300141,
                     "Score": 1774489,
-                    "Rank": 201,
+                    "Rank": 202,
                     "TitlePrefix": 55,
                     "TitleSuffix": 10,
                     "Teams": [
@@ -307588,7 +307888,7 @@
                     "NickName": "アーシャ (JP)",
                     "HeadIcon": 12503,
                     "Score": 1770497,
-                    "Rank": 202,
+                    "Rank": 203,
                     "TitlePrefix": 23,
                     "TitleSuffix": 2,
                     "Teams": [
@@ -307909,7 +308209,7 @@
                     "NickName": "我建议滑着走 (CN)",
                     "HeadIcon": 130013,
                     "Score": 1769801,
-                    "Rank": 203,
+                    "Rank": 204,
                     "TitlePrefix": 43,
                     "TitleSuffix": 44,
                     "Teams": [
@@ -308221,7 +308521,7 @@
                     "NickName": "hQshigu88988 (JP)",
                     "HeadIcon": 11002,
                     "Score": 1768675,
-                    "Rank": 204,
+                    "Rank": 205,
                     "TitlePrefix": 3,
                     "TitleSuffix": 60,
                     "Teams": [
@@ -308543,7 +308843,7 @@
                     "NickName": "なな (JP)",
                     "HeadIcon": 101,
                     "Score": 1768177,
-                    "Rank": 205,
+                    "Rank": 206,
                     "TitlePrefix": 21,
                     "TitleSuffix": 2,
                     "Teams": [
@@ -308878,7 +309178,7 @@
                     "NickName": "すむーてぃ (JP)",
                     "HeadIcon": 130003,
                     "Score": 1766961,
-                    "Rank": 206,
+                    "Rank": 207,
                     "TitlePrefix": 25,
                     "TitleSuffix": 20,
                     "Teams": [
@@ -309205,7 +309505,7 @@
                     "NickName": "りひ (JP)",
                     "HeadIcon": 13302,
                     "Score": 1765460,
-                    "Rank": 207,
+                    "Rank": 208,
                     "TitlePrefix": 39,
                     "TitleSuffix": 28,
                     "Teams": [
@@ -309514,7 +309814,7 @@
                     "NickName": "ねむねむ (JP)",
                     "HeadIcon": 15702,
                     "Score": 1757117,
-                    "Rank": 208,
+                    "Rank": 209,
                     "TitlePrefix": 59,
                     "TitleSuffix": 44,
                     "Teams": [
@@ -309829,306 +310129,6 @@
                         {
                             "Id": 112142,
                             "AffinityLV": 39
-                        }
-                    ]
-                },
-                {
-                    "Id": "500359056",
-                    "NickName": "푸른상자 (KR)",
-                    "HeadIcon": 16202,
-                    "Score": 1755151,
-                    "Rank": 209,
-                    "TitlePrefix": 45,
-                    "TitleSuffix": 52,
-                    "Teams": [
-                        {
-                            "BuildScore": 11130,
-                            "Chars": [
-                                {
-                                    "Id": 162,
-                                    "Level": 90
-                                },
-                                {
-                                    "Id": 115,
-                                    "Level": 90
-                                },
-                                {
-                                    "Id": 107,
-                                    "Level": 90
-                                }
-                            ],
-                            "LevelScore": 1062826,
-                            "LevelId": 30,
-                            "Discs": [
-                                214066,
-                                214039,
-                                214038,
-                                214030,
-                                214067,
-                                214005
-                            ],
-                            "Potentials": [
-                                {
-                                    "PotentialId": 516201,
-                                    "Level": 1
-                                },
-                                {
-                                    "PotentialId": 516202,
-                                    "Level": 1
-                                },
-                                {
-                                    "PotentialId": 516241,
-                                    "Level": 6
-                                },
-                                {
-                                    "PotentialId": 516212,
-                                    "Level": 6
-                                },
-                                {
-                                    "PotentialId": 516205,
-                                    "Level": 6
-                                },
-                                {
-                                    "PotentialId": 516207,
-                                    "Level": 6
-                                },
-                                {
-                                    "PotentialId": 516206,
-                                    "Level": 6
-                                },
-                                {
-                                    "PotentialId": 516243,
-                                    "Level": 6
-                                },
-                                {
-                                    "PotentialId": 511521,
-                                    "Level": 1
-                                },
-                                {
-                                    "PotentialId": 511522,
-                                    "Level": 1
-                                },
-                                {
-                                    "PotentialId": 511526,
-                                    "Level": 6
-                                },
-                                {
-                                    "PotentialId": 511533,
-                                    "Level": 6
-                                },
-                                {
-                                    "PotentialId": 510723,
-                                    "Level": 1
-                                },
-                                {
-                                    "PotentialId": 510722,
-                                    "Level": 1
-                                },
-                                {
-                                    "PotentialId": 510725,
-                                    "Level": 6
-                                },
-                                {
-                                    "PotentialId": 510729,
-                                    "Level": 4
-                                }
-                            ],
-                            "Notes": [
-                                {
-                                    "Tid": 90012,
-                                    "Qty": 65
-                                },
-                                {
-                                    "Tid": 90022,
-                                    "Qty": 73
-                                },
-                                {
-                                    "Tid": 90016,
-                                    "Qty": 72
-                                },
-                                {
-                                    "Tid": 90017,
-                                    "Qty": 15
-                                },
-                                {
-                                    "Tid": 90015,
-                                    "Qty": 15
-                                },
-                                {
-                                    "Tid": 90014,
-                                    "Qty": 6
-                                }
-                            ],
-                            "ActiveSecondaryIds": [
-                                4066105,
-                                4066204,
-                                4039105,
-                                4039201,
-                                4038105,
-                                4038204
-                            ],
-                            "RecordRank": "37",
-                            "BuildCode": "AAAAogAAAHMAAABrzbAAYYbBgAAMAGwAAEAA"
-                        },
-                        {
-                            "BuildScore": 10500,
-                            "Chars": [
-                                {
-                                    "Id": 156,
-                                    "Level": 90
-                                },
-                                {
-                                    "Id": 149,
-                                    "Level": 90
-                                },
-                                {
-                                    "Id": 161,
-                                    "Level": 90
-                                }
-                            ],
-                            "LevelScore": 692325,
-                            "LevelId": 31,
-                            "Discs": [
-                                214037,
-                                214036,
-                                214023,
-                                214042,
-                                214069,
-                                214052
-                            ],
-                            "Potentials": [
-                                {
-                                    "PotentialId": 515601,
-                                    "Level": 1
-                                },
-                                {
-                                    "PotentialId": 515602,
-                                    "Level": 1
-                                },
-                                {
-                                    "PotentialId": 515643,
-                                    "Level": 6
-                                },
-                                {
-                                    "PotentialId": 515606,
-                                    "Level": 6
-                                },
-                                {
-                                    "PotentialId": 515612,
-                                    "Level": 6
-                                },
-                                {
-                                    "PotentialId": 515613,
-                                    "Level": 6
-                                },
-                                {
-                                    "PotentialId": 515610,
-                                    "Level": 6
-                                },
-                                {
-                                    "PotentialId": 515611,
-                                    "Level": 3
-                                },
-                                {
-                                    "PotentialId": 514922,
-                                    "Level": 1
-                                },
-                                {
-                                    "PotentialId": 514923,
-                                    "Level": 1
-                                },
-                                {
-                                    "PotentialId": 514931,
-                                    "Level": 6
-                                },
-                                {
-                                    "PotentialId": 514932,
-                                    "Level": 6
-                                },
-                                {
-                                    "PotentialId": 514930,
-                                    "Level": 1
-                                },
-                                {
-                                    "PotentialId": 514933,
-                                    "Level": 6
-                                },
-                                {
-                                    "PotentialId": 516121,
-                                    "Level": 1
-                                },
-                                {
-                                    "PotentialId": 516122,
-                                    "Level": 1
-                                },
-                                {
-                                    "PotentialId": 516125,
-                                    "Level": 6
-                                },
-                                {
-                                    "PotentialId": 516127,
-                                    "Level": 5
-                                },
-                                {
-                                    "PotentialId": 516126,
-                                    "Level": 6
-                                },
-                                {
-                                    "PotentialId": 516133,
-                                    "Level": 6
-                                }
-                            ],
-                            "Notes": [
-                                {
-                                    "Tid": 90013,
-                                    "Qty": 4
-                                },
-                                {
-                                    "Tid": 90021,
-                                    "Qty": 49
-                                },
-                                {
-                                    "Tid": 90016,
-                                    "Qty": 40
-                                },
-                                {
-                                    "Tid": 90017,
-                                    "Qty": 40
-                                },
-                                {
-                                    "Tid": 90015,
-                                    "Qty": 3
-                                },
-                                {
-                                    "Tid": 90012,
-                                    "Qty": 32
-                                },
-                                {
-                                    "Tid": 90011,
-                                    "Qty": 40
-                                }
-                            ],
-                            "ActiveSecondaryIds": [
-                                4037103,
-                                4037202,
-                                4036103,
-                                4036202,
-                                4023103,
-                                4023202
-                            ],
-                            "RecordRank": "35",
-                            "BuildCode": "AAAAnAAAAJUAAAChwYAPbAZgADsMAM2oAAwA"
-                        }
-                    ],
-                    "Honors": [
-                        {
-                            "Id": 118111
-                        },
-                        {
-                            "Id": 117001
-                        },
-                        {
-                            "Id": 117061
                         }
                     ]
                 },
@@ -404154,8 +404154,8 @@
                     ]
                 }
             ],
-            "Total": 26787,
-            "LastRefreshTime": "1796270431",
+            "Total": 26810,
+            "LastRefreshTime": "1796270524",
             "UsageByFloor": {
                 "30": [
                     {
@@ -404914,49 +404914,49 @@
                                 "rank": 196
                             },
                             {
+                                "id": "500359056",
+                                "name": "푸른상자 (KR)",
+                                "rank": 197
+                            },
+                            {
                                 "id": "100482233",
                                 "name": "极饿就是主 (CN)",
-                                "rank": 197
+                                "rank": 198
                             },
                             {
                                 "id": "510339656",
                                 "name": "마왕 (KR)",
-                                "rank": 198
+                                "rank": 199
                             },
                             {
                                 "id": "306200241",
                                 "name": "すみすとーん (JP)",
-                                "rank": 199
+                                "rank": 200
                             },
                             {
                                 "id": "500687309",
                                 "name": "함성 (KR)",
-                                "rank": 201
+                                "rank": 202
                             },
                             {
                                 "id": "303795707",
                                 "name": "アーシャ (JP)",
-                                "rank": 202
+                                "rank": 203
                             },
                             {
                                 "id": "100392151",
                                 "name": "我建议滑着走 (CN)",
-                                "rank": 203
+                                "rank": 204
                             },
                             {
                                 "id": "300641200",
                                 "name": "hQshigu88988 (JP)",
-                                "rank": 204
+                                "rank": 205
                             },
                             {
                                 "id": "302353250",
                                 "name": "なな (JP)",
-                                "rank": 205
-                            },
-                            {
-                                "id": "500359056",
-                                "name": "푸른상자 (KR)",
-                                "rank": 209
+                                "rank": 206
                             },
                             {
                                 "id": "100585753",
@@ -407062,49 +407062,49 @@
                                 "rank": 196
                             },
                             {
+                                "id": "500359056",
+                                "name": "푸른상자 (KR)",
+                                "rank": 197
+                            },
+                            {
                                 "id": "100482233",
                                 "name": "极饿就是主 (CN)",
-                                "rank": 197
+                                "rank": 198
                             },
                             {
                                 "id": "510339656",
                                 "name": "마왕 (KR)",
-                                "rank": 198
+                                "rank": 199
                             },
                             {
                                 "id": "306200241",
                                 "name": "すみすとーん (JP)",
-                                "rank": 199
+                                "rank": 200
                             },
                             {
                                 "id": "500687309",
                                 "name": "함성 (KR)",
-                                "rank": 201
+                                "rank": 202
                             },
                             {
                                 "id": "303795707",
                                 "name": "アーシャ (JP)",
-                                "rank": 202
+                                "rank": 203
                             },
                             {
                                 "id": "100392151",
                                 "name": "我建议滑着走 (CN)",
-                                "rank": 203
+                                "rank": 204
                             },
                             {
                                 "id": "300641200",
                                 "name": "hQshigu88988 (JP)",
-                                "rank": 204
+                                "rank": 205
                             },
                             {
                                 "id": "302353250",
                                 "name": "なな (JP)",
-                                "rank": 205
-                            },
-                            {
-                                "id": "500359056",
-                                "name": "푸른상자 (KR)",
-                                "rank": 209
+                                "rank": 206
                             },
                             {
                                 "id": "100585753",
@@ -409180,49 +409180,49 @@
                                 "rank": 196
                             },
                             {
+                                "id": "500359056",
+                                "name": "푸른상자 (KR)",
+                                "rank": 197
+                            },
+                            {
                                 "id": "100482233",
                                 "name": "极饿就是主 (CN)",
-                                "rank": 197
+                                "rank": 198
                             },
                             {
                                 "id": "510339656",
                                 "name": "마왕 (KR)",
-                                "rank": 198
+                                "rank": 199
                             },
                             {
                                 "id": "306200241",
                                 "name": "すみすとーん (JP)",
-                                "rank": 199
+                                "rank": 200
                             },
                             {
                                 "id": "500687309",
                                 "name": "함성 (KR)",
-                                "rank": 201
+                                "rank": 202
                             },
                             {
                                 "id": "303795707",
                                 "name": "アーシャ (JP)",
-                                "rank": 202
+                                "rank": 203
                             },
                             {
                                 "id": "100392151",
                                 "name": "我建议滑着走 (CN)",
-                                "rank": 203
+                                "rank": 204
                             },
                             {
                                 "id": "300641200",
                                 "name": "hQshigu88988 (JP)",
-                                "rank": 204
+                                "rank": 205
                             },
                             {
                                 "id": "302353250",
                                 "name": "なな (JP)",
-                                "rank": 205
-                            },
-                            {
-                                "id": "500359056",
-                                "name": "푸른상자 (KR)",
-                                "rank": 209
+                                "rank": 206
                             },
                             {
                                 "id": "100585753",
@@ -410730,7 +410730,7 @@
                             {
                                 "id": "300345535",
                                 "name": "ねむねむ (JP)",
-                                "rank": 208
+                                "rank": 209
                             },
                             {
                                 "id": "301505607",
@@ -410973,7 +410973,7 @@
                             {
                                 "id": "300345535",
                                 "name": "ねむねむ (JP)",
-                                "rank": 208
+                                "rank": 209
                             },
                             {
                                 "id": "301505607",
@@ -411176,7 +411176,7 @@
                             {
                                 "id": "300345535",
                                 "name": "ねむねむ (JP)",
-                                "rank": 208
+                                "rank": 209
                             },
                             {
                                 "id": "301505607",
@@ -411284,17 +411284,17 @@
                             {
                                 "id": "302765467",
                                 "name": "pia2stのねこ (JP)",
-                                "rank": 200
+                                "rank": 201
                             },
                             {
                                 "id": "301509448",
                                 "name": "すむーてぃ (JP)",
-                                "rank": 206
+                                "rank": 207
                             },
                             {
                                 "id": "300912423",
                                 "name": "りひ (JP)",
-                                "rank": 207
+                                "rank": 208
                             },
                             {
                                 "id": "300513145",
@@ -411387,17 +411387,17 @@
                             {
                                 "id": "302765467",
                                 "name": "pia2stのねこ (JP)",
-                                "rank": 200
+                                "rank": 201
                             },
                             {
                                 "id": "301509448",
                                 "name": "すむーてぃ (JP)",
-                                "rank": 206
+                                "rank": 207
                             },
                             {
                                 "id": "300912423",
                                 "name": "りひ (JP)",
-                                "rank": 207
+                                "rank": 208
                             },
                             {
                                 "id": "300513145",
@@ -411475,7 +411475,7 @@
                             {
                                 "id": "300912423",
                                 "name": "りひ (JP)",
-                                "rank": 207
+                                "rank": 208
                             },
                             {
                                 "id": "300513145",
@@ -411705,12 +411705,12 @@
                             {
                                 "id": "302765467",
                                 "name": "pia2stのねこ (JP)",
-                                "rank": 200
+                                "rank": 201
                             },
                             {
                                 "id": "301509448",
                                 "name": "すむーてぃ (JP)",
-                                "rank": 206
+                                "rank": 207
                             },
                             {
                                 "id": "701485352",
@@ -412510,54 +412510,54 @@
                                 "rank": 196
                             },
                             {
+                                "id": "500359056",
+                                "name": "푸른상자 (KR)",
+                                "rank": 197
+                            },
+                            {
                                 "id": "100482233",
                                 "name": "极饿就是主 (CN)",
-                                "rank": 197
+                                "rank": 198
                             },
                             {
                                 "id": "510339656",
                                 "name": "마왕 (KR)",
-                                "rank": 198
+                                "rank": 199
                             },
                             {
                                 "id": "500687309",
                                 "name": "함성 (KR)",
-                                "rank": 201
+                                "rank": 202
                             },
                             {
                                 "id": "303795707",
                                 "name": "アーシャ (JP)",
-                                "rank": 202
+                                "rank": 203
                             },
                             {
                                 "id": "100392151",
                                 "name": "我建议滑着走 (CN)",
-                                "rank": 203
+                                "rank": 204
                             },
                             {
                                 "id": "300641200",
                                 "name": "hQshigu88988 (JP)",
-                                "rank": 204
+                                "rank": 205
                             },
                             {
                                 "id": "302353250",
                                 "name": "なな (JP)",
-                                "rank": 205
+                                "rank": 206
                             },
                             {
                                 "id": "301509448",
                                 "name": "すむーてぃ (JP)",
-                                "rank": 206
+                                "rank": 207
                             },
                             {
                                 "id": "300912423",
                                 "name": "りひ (JP)",
-                                "rank": 207
-                            },
-                            {
-                                "id": "500359056",
-                                "name": "푸른상자 (KR)",
-                                "rank": 209
+                                "rank": 208
                             },
                             {
                                 "id": "100585753",
@@ -414448,54 +414448,54 @@
                                 "rank": 196
                             },
                             {
+                                "id": "500359056",
+                                "name": "푸른상자 (KR)",
+                                "rank": 197
+                            },
+                            {
                                 "id": "100482233",
                                 "name": "极饿就是主 (CN)",
-                                "rank": 197
+                                "rank": 198
                             },
                             {
                                 "id": "510339656",
                                 "name": "마왕 (KR)",
-                                "rank": 198
+                                "rank": 199
                             },
                             {
                                 "id": "500687309",
                                 "name": "함성 (KR)",
-                                "rank": 201
+                                "rank": 202
                             },
                             {
                                 "id": "303795707",
                                 "name": "アーシャ (JP)",
-                                "rank": 202
+                                "rank": 203
                             },
                             {
                                 "id": "100392151",
                                 "name": "我建议滑着走 (CN)",
-                                "rank": 203
+                                "rank": 204
                             },
                             {
                                 "id": "300641200",
                                 "name": "hQshigu88988 (JP)",
-                                "rank": 204
+                                "rank": 205
                             },
                             {
                                 "id": "302353250",
                                 "name": "なな (JP)",
-                                "rank": 205
+                                "rank": 206
                             },
                             {
                                 "id": "301509448",
                                 "name": "すむーてぃ (JP)",
-                                "rank": 206
+                                "rank": 207
                             },
                             {
                                 "id": "300912423",
                                 "name": "りひ (JP)",
-                                "rank": 207
-                            },
-                            {
-                                "id": "500359056",
-                                "name": "푸른상자 (KR)",
-                                "rank": 209
+                                "rank": 208
                             },
                             {
                                 "id": "100585753",
@@ -416276,29 +416276,29 @@
                                 "rank": 195
                             },
                             {
+                                "id": "500359056",
+                                "name": "푸른상자 (KR)",
+                                "rank": 197
+                            },
+                            {
                                 "id": "510339656",
                                 "name": "마왕 (KR)",
-                                "rank": 198
+                                "rank": 199
                             },
                             {
                                 "id": "500687309",
                                 "name": "함성 (KR)",
-                                "rank": 201
+                                "rank": 202
                             },
                             {
                                 "id": "303795707",
                                 "name": "アーシャ (JP)",
-                                "rank": 202
+                                "rank": 203
                             },
                             {
                                 "id": "300912423",
                                 "name": "りひ (JP)",
-                                "rank": 207
-                            },
-                            {
-                                "id": "500359056",
-                                "name": "푸른상자 (KR)",
-                                "rank": 209
+                                "rank": 208
                             },
                             {
                                 "id": "100585753",
@@ -417456,22 +417456,22 @@
                             {
                                 "id": "100482233",
                                 "name": "极饿就是主 (CN)",
-                                "rank": 197
+                                "rank": 198
                             },
                             {
                                 "id": "100392151",
                                 "name": "我建议滑着走 (CN)",
-                                "rank": 203
+                                "rank": 204
                             },
                             {
                                 "id": "300641200",
                                 "name": "hQshigu88988 (JP)",
-                                "rank": 204
+                                "rank": 205
                             },
                             {
                                 "id": "302353250",
                                 "name": "なな (JP)",
-                                "rank": 205
+                                "rank": 206
                             },
                             {
                                 "id": "700347043",
@@ -417959,17 +417959,17 @@
                             {
                                 "id": "302765467",
                                 "name": "pia2stのねこ (JP)",
-                                "rank": 200
+                                "rank": 201
                             },
                             {
                                 "id": "301509448",
                                 "name": "すむーてぃ (JP)",
-                                "rank": 206
+                                "rank": 207
                             },
                             {
                                 "id": "300345535",
                                 "name": "ねむねむ (JP)",
-                                "rank": 208
+                                "rank": 209
                             },
                             {
                                 "id": "301505607",
@@ -418182,12 +418182,12 @@
                             {
                                 "id": "302765467",
                                 "name": "pia2stのねこ (JP)",
-                                "rank": 200
+                                "rank": 201
                             },
                             {
                                 "id": "300345535",
                                 "name": "ねむねむ (JP)",
-                                "rank": 208
+                                "rank": 209
                             },
                             {
                                 "id": "301505607",
@@ -418385,12 +418385,12 @@
                             {
                                 "id": "302765467",
                                 "name": "pia2stのねこ (JP)",
-                                "rank": 200
+                                "rank": 201
                             },
                             {
                                 "id": "300345535",
                                 "name": "ねむねむ (JP)",
-                                "rank": 208
+                                "rank": 209
                             },
                             {
                                 "id": "100964127",
@@ -419206,7 +419206,7 @@
                             {
                                 "id": "306200241",
                                 "name": "すみすとーん (JP)",
-                                "rank": 199
+                                "rank": 200
                             },
                             {
                                 "id": "900549180",
@@ -419239,7 +419239,7 @@
                             {
                                 "id": "306200241",
                                 "name": "すみすとーん (JP)",
-                                "rank": 199
+                                "rank": 200
                             },
                             {
                                 "id": "900549180",
@@ -419415,7 +419415,7 @@
                             {
                                 "id": "306200241",
                                 "name": "すみすとーん (JP)",
-                                "rank": 199
+                                "rank": 200
                             }
                         ],
                         "rank": 22
@@ -420362,63 +420362,63 @@
                                 "rank": 196
                             },
                             {
+                                "id": "500359056",
+                                "name": "푸른상자 (KR)",
+                                "rank": 197
+                            },
+                            {
                                 "id": "100482233",
                                 "name": "极饿就是主 (CN)",
-                                "rank": 197
+                                "rank": 198
                             },
                             {
                                 "id": "510339656",
                                 "name": "마왕 (KR)",
-                                "rank": 198
+                                "rank": 199
                             },
                             {
                                 "id": "306200241",
                                 "name": "すみすとーん (JP)",
-                                "rank": 199
+                                "rank": 200
                             },
                             {
                                 "id": "302765467",
                                 "name": "pia2stのねこ (JP)",
-                                "rank": 200
+                                "rank": 201
                             },
                             {
                                 "id": "500687309",
                                 "name": "함성 (KR)",
-                                "rank": 201
+                                "rank": 202
                             },
                             {
                                 "id": "303795707",
                                 "name": "アーシャ (JP)",
-                                "rank": 202
+                                "rank": 203
                             },
                             {
                                 "id": "100392151",
                                 "name": "我建议滑着走 (CN)",
-                                "rank": 203
+                                "rank": 204
                             },
                             {
                                 "id": "300641200",
                                 "name": "hQshigu88988 (JP)",
-                                "rank": 204
+                                "rank": 205
                             },
                             {
                                 "id": "302353250",
                                 "name": "なな (JP)",
-                                "rank": 205
+                                "rank": 206
                             },
                             {
                                 "id": "301509448",
                                 "name": "すむーてぃ (JP)",
-                                "rank": 206
+                                "rank": 207
                             },
                             {
                                 "id": "300345535",
                                 "name": "ねむねむ (JP)",
-                                "rank": 208
-                            },
-                            {
-                                "id": "500359056",
-                                "name": "푸른상자 (KR)",
                                 "rank": 209
                             },
                             {
@@ -422725,58 +422725,58 @@
                                 "rank": 196
                             },
                             {
+                                "id": "500359056",
+                                "name": "푸른상자 (KR)",
+                                "rank": 197
+                            },
+                            {
                                 "id": "100482233",
                                 "name": "极饿就是主 (CN)",
-                                "rank": 197
+                                "rank": 198
                             },
                             {
                                 "id": "510339656",
                                 "name": "마왕 (KR)",
-                                "rank": 198
+                                "rank": 199
                             },
                             {
                                 "id": "306200241",
                                 "name": "すみすとーん (JP)",
-                                "rank": 199
+                                "rank": 200
                             },
                             {
                                 "id": "302765467",
                                 "name": "pia2stのねこ (JP)",
-                                "rank": 200
+                                "rank": 201
                             },
                             {
                                 "id": "500687309",
                                 "name": "함성 (KR)",
-                                "rank": 201
+                                "rank": 202
                             },
                             {
                                 "id": "303795707",
                                 "name": "アーシャ (JP)",
-                                "rank": 202
+                                "rank": 203
                             },
                             {
                                 "id": "100392151",
                                 "name": "我建议滑着走 (CN)",
-                                "rank": 203
+                                "rank": 204
                             },
                             {
                                 "id": "300641200",
                                 "name": "hQshigu88988 (JP)",
-                                "rank": 204
+                                "rank": 205
                             },
                             {
                                 "id": "302353250",
                                 "name": "なな (JP)",
-                                "rank": 205
+                                "rank": 206
                             },
                             {
                                 "id": "300345535",
                                 "name": "ねむねむ (JP)",
-                                "rank": 208
-                            },
-                            {
-                                "id": "500359056",
-                                "name": "푸른상자 (KR)",
                                 "rank": 209
                             },
                             {
@@ -425038,58 +425038,58 @@
                                 "rank": 196
                             },
                             {
+                                "id": "500359056",
+                                "name": "푸른상자 (KR)",
+                                "rank": 197
+                            },
+                            {
                                 "id": "100482233",
                                 "name": "极饿就是主 (CN)",
-                                "rank": 197
+                                "rank": 198
                             },
                             {
                                 "id": "510339656",
                                 "name": "마왕 (KR)",
-                                "rank": 198
+                                "rank": 199
                             },
                             {
                                 "id": "306200241",
                                 "name": "すみすとーん (JP)",
-                                "rank": 199
+                                "rank": 200
                             },
                             {
                                 "id": "302765467",
                                 "name": "pia2stのねこ (JP)",
-                                "rank": 200
+                                "rank": 201
                             },
                             {
                                 "id": "500687309",
                                 "name": "함성 (KR)",
-                                "rank": 201
+                                "rank": 202
                             },
                             {
                                 "id": "303795707",
                                 "name": "アーシャ (JP)",
-                                "rank": 202
+                                "rank": 203
                             },
                             {
                                 "id": "100392151",
                                 "name": "我建议滑着走 (CN)",
-                                "rank": 203
+                                "rank": 204
                             },
                             {
                                 "id": "300641200",
                                 "name": "hQshigu88988 (JP)",
-                                "rank": 204
+                                "rank": 205
                             },
                             {
                                 "id": "302353250",
                                 "name": "なな (JP)",
-                                "rank": 205
+                                "rank": 206
                             },
                             {
                                 "id": "300345535",
                                 "name": "ねむねむ (JP)",
-                                "rank": 208
-                            },
-                            {
-                                "id": "500359056",
-                                "name": "푸른상자 (KR)",
                                 "rank": 209
                             },
                             {
@@ -427181,54 +427181,54 @@
                                 "rank": 196
                             },
                             {
+                                "id": "500359056",
+                                "name": "푸른상자 (KR)",
+                                "rank": 197
+                            },
+                            {
                                 "id": "100482233",
                                 "name": "极饿就是主 (CN)",
-                                "rank": 197
+                                "rank": 198
                             },
                             {
                                 "id": "510339656",
                                 "name": "마왕 (KR)",
-                                "rank": 198
+                                "rank": 199
                             },
                             {
                                 "id": "500687309",
                                 "name": "함성 (KR)",
-                                "rank": 201
+                                "rank": 202
                             },
                             {
                                 "id": "303795707",
                                 "name": "アーシャ (JP)",
-                                "rank": 202
+                                "rank": 203
                             },
                             {
                                 "id": "100392151",
                                 "name": "我建议滑着走 (CN)",
-                                "rank": 203
+                                "rank": 204
                             },
                             {
                                 "id": "300641200",
                                 "name": "hQshigu88988 (JP)",
-                                "rank": 204
+                                "rank": 205
                             },
                             {
                                 "id": "302353250",
                                 "name": "なな (JP)",
-                                "rank": 205
+                                "rank": 206
                             },
                             {
                                 "id": "301509448",
                                 "name": "すむーてぃ (JP)",
-                                "rank": 206
+                                "rank": 207
                             },
                             {
                                 "id": "300912423",
                                 "name": "りひ (JP)",
-                                "rank": 207
-                            },
-                            {
-                                "id": "500359056",
-                                "name": "푸른상자 (KR)",
-                                "rank": 209
+                                "rank": 208
                             },
                             {
                                 "id": "100585753",
@@ -429119,54 +429119,54 @@
                                 "rank": 196
                             },
                             {
+                                "id": "500359056",
+                                "name": "푸른상자 (KR)",
+                                "rank": 197
+                            },
+                            {
                                 "id": "100482233",
                                 "name": "极饿就是主 (CN)",
-                                "rank": 197
+                                "rank": 198
                             },
                             {
                                 "id": "510339656",
                                 "name": "마왕 (KR)",
-                                "rank": 198
+                                "rank": 199
                             },
                             {
                                 "id": "500687309",
                                 "name": "함성 (KR)",
-                                "rank": 201
+                                "rank": 202
                             },
                             {
                                 "id": "303795707",
                                 "name": "アーシャ (JP)",
-                                "rank": 202
+                                "rank": 203
                             },
                             {
                                 "id": "100392151",
                                 "name": "我建议滑着走 (CN)",
-                                "rank": 203
+                                "rank": 204
                             },
                             {
                                 "id": "300641200",
                                 "name": "hQshigu88988 (JP)",
-                                "rank": 204
+                                "rank": 205
                             },
                             {
                                 "id": "302353250",
                                 "name": "なな (JP)",
-                                "rank": 205
+                                "rank": 206
                             },
                             {
                                 "id": "301509448",
                                 "name": "すむーてぃ (JP)",
-                                "rank": 206
+                                "rank": 207
                             },
                             {
                                 "id": "300912423",
                                 "name": "りひ (JP)",
-                                "rank": 207
-                            },
-                            {
-                                "id": "500359056",
-                                "name": "푸른상자 (KR)",
-                                "rank": 209
+                                "rank": 208
                             },
                             {
                                 "id": "100585753",
@@ -430947,29 +430947,29 @@
                                 "rank": 195
                             },
                             {
+                                "id": "500359056",
+                                "name": "푸른상자 (KR)",
+                                "rank": 197
+                            },
+                            {
                                 "id": "510339656",
                                 "name": "마왕 (KR)",
-                                "rank": 198
+                                "rank": 199
                             },
                             {
                                 "id": "500687309",
                                 "name": "함성 (KR)",
-                                "rank": 201
+                                "rank": 202
                             },
                             {
                                 "id": "303795707",
                                 "name": "アーシャ (JP)",
-                                "rank": 202
+                                "rank": 203
                             },
                             {
                                 "id": "300912423",
                                 "name": "りひ (JP)",
-                                "rank": 207
-                            },
-                            {
-                                "id": "500359056",
-                                "name": "푸른상자 (KR)",
-                                "rank": 209
+                                "rank": 208
                             },
                             {
                                 "id": "100585753",
@@ -432127,22 +432127,22 @@
                             {
                                 "id": "100482233",
                                 "name": "极饿就是主 (CN)",
-                                "rank": 197
+                                "rank": 198
                             },
                             {
                                 "id": "100392151",
                                 "name": "我建议滑着走 (CN)",
-                                "rank": 203
+                                "rank": 204
                             },
                             {
                                 "id": "300641200",
                                 "name": "hQshigu88988 (JP)",
-                                "rank": 204
+                                "rank": 205
                             },
                             {
                                 "id": "302353250",
                                 "name": "なな (JP)",
-                                "rank": 205
+                                "rank": 206
                             },
                             {
                                 "id": "700347043",
@@ -432740,7 +432740,7 @@
                             {
                                 "id": "300345535",
                                 "name": "ねむねむ (JP)",
-                                "rank": 208
+                                "rank": 209
                             },
                             {
                                 "id": "301505607",
@@ -433003,7 +433003,7 @@
                             {
                                 "id": "300345535",
                                 "name": "ねむねむ (JP)",
-                                "rank": 208
+                                "rank": 209
                             },
                             {
                                 "id": "301505607",
@@ -433206,7 +433206,7 @@
                             {
                                 "id": "300345535",
                                 "name": "ねむねむ (JP)",
-                                "rank": 208
+                                "rank": 209
                             },
                             {
                                 "id": "301505607",
@@ -433660,17 +433660,17 @@
                             {
                                 "id": "302765467",
                                 "name": "pia2stのねこ (JP)",
-                                "rank": 200
+                                "rank": 201
                             },
                             {
                                 "id": "301509448",
                                 "name": "すむーてぃ (JP)",
-                                "rank": 206
+                                "rank": 207
                             },
                             {
                                 "id": "300912423",
                                 "name": "りひ (JP)",
-                                "rank": 207
+                                "rank": 208
                             },
                             {
                                 "id": "300513145",
@@ -433783,17 +433783,17 @@
                             {
                                 "id": "302765467",
                                 "name": "pia2stのねこ (JP)",
-                                "rank": 200
+                                "rank": 201
                             },
                             {
                                 "id": "301509448",
                                 "name": "すむーてぃ (JP)",
-                                "rank": 206
+                                "rank": 207
                             },
                             {
                                 "id": "300912423",
                                 "name": "りひ (JP)",
-                                "rank": 207
+                                "rank": 208
                             },
                             {
                                 "id": "300513145",
@@ -434195,7 +434195,7 @@
                             {
                                 "id": "300912423",
                                 "name": "りひ (JP)",
-                                "rank": 207
+                                "rank": 208
                             },
                             {
                                 "id": "300513145",
@@ -434374,12 +434374,12 @@
                             {
                                 "id": "302765467",
                                 "name": "pia2stのねこ (JP)",
-                                "rank": 200
+                                "rank": 201
                             },
                             {
                                 "id": "301509448",
                                 "name": "すむーてぃ (JP)",
-                                "rank": 206
+                                "rank": 207
                             },
                             {
                                 "id": "100482204",
@@ -434503,7 +434503,7 @@
                             {
                                 "id": "306200241",
                                 "name": "すみすとーん (JP)",
-                                "rank": 199
+                                "rank": 200
                             },
                             {
                                 "id": "900549180",
@@ -434541,7 +434541,7 @@
                             {
                                 "id": "306200241",
                                 "name": "すみすとーん (JP)",
-                                "rank": 199
+                                "rank": 200
                             },
                             {
                                 "id": "900549180",
@@ -434620,7 +434620,7 @@
                             {
                                 "id": "306200241",
                                 "name": "すみすとーん (JP)",
-                                "rank": 199
+                                "rank": 200
                             }
                         ],
                         "rank": 28
@@ -434989,7 +434989,7 @@
                             {
                                 "id": "306200241",
                                 "name": "すみすとーん (JP)",
-                                "rank": 199,
+                                "rank": 200,
                                 "teamScore": 1457662,
                                 "score": 1457662
                             },
@@ -435024,7 +435024,7 @@
                             {
                                 "id": "510339656",
                                 "name": "마왕 (KR)",
-                                "rank": 198,
+                                "rank": 199,
                                 "teamScore": 1430624,
                                 "score": 1430624
                             },
@@ -435185,7 +435185,7 @@
                             {
                                 "id": "100392151",
                                 "name": "我建议滑着走 (CN)",
-                                "rank": 203,
+                                "rank": 204,
                                 "teamScore": 1323487,
                                 "score": 1323487
                             },
@@ -435745,7 +435745,7 @@
                             {
                                 "id": "100482233",
                                 "name": "极饿就是主 (CN)",
-                                "rank": 197,
+                                "rank": 198,
                                 "teamScore": 1073394,
                                 "score": 1073394
                             },
@@ -435773,7 +435773,7 @@
                             {
                                 "id": "300641200",
                                 "name": "hQshigu88988 (JP)",
-                                "rank": 204,
+                                "rank": 205,
                                 "teamScore": 1066567,
                                 "score": 1066567
                             },
@@ -435794,7 +435794,7 @@
                             {
                                 "id": "500359056",
                                 "name": "푸른상자 (KR)",
-                                "rank": 209,
+                                "rank": 197,
                                 "teamScore": 1062826,
                                 "score": 1062826
                             },
@@ -435906,7 +435906,7 @@
                             {
                                 "id": "303795707",
                                 "name": "アーシャ (JP)",
-                                "rank": 202,
+                                "rank": 203,
                                 "teamScore": 1033973,
                                 "score": 1033973
                             },
@@ -436557,7 +436557,7 @@
                             {
                                 "id": "302353250",
                                 "name": "なな (JP)",
-                                "rank": 205,
+                                "rank": 206,
                                 "teamScore": 853354,
                                 "score": 853354
                             },
@@ -437215,7 +437215,7 @@
                             {
                                 "id": "500687309",
                                 "name": "함성 (KR)",
-                                "rank": 201,
+                                "rank": 202,
                                 "teamScore": 659348,
                                 "score": 659348
                             },
@@ -437712,7 +437712,7 @@
                             {
                                 "id": "300345535",
                                 "name": "ねむねむ (JP)",
-                                "rank": 208,
+                                "rank": 209,
                                 "teamScore": 1009659,
                                 "score": 1009659
                             },
@@ -437936,7 +437936,7 @@
                             {
                                 "id": "300912423",
                                 "name": "りひ (JP)",
-                                "rank": 207,
+                                "rank": 208,
                                 "teamScore": 530127,
                                 "score": 530127
                             },
@@ -438111,7 +438111,7 @@
                             {
                                 "id": "301509448",
                                 "name": "すむーてぃ (JP)",
-                                "rank": 206,
+                                "rank": 207,
                                 "teamScore": 833546,
                                 "score": 833546
                             },
@@ -438132,7 +438132,7 @@
                             {
                                 "id": "302765467",
                                 "name": "pia2stのねこ (JP)",
-                                "rank": 200,
+                                "rank": 201,
                                 "teamScore": 649256,
                                 "score": 649256
                             },
@@ -438456,7 +438456,7 @@
                             {
                                 "id": "300912423",
                                 "name": "りひ (JP)",
-                                "rank": 207,
+                                "rank": 208,
                                 "teamScore": 1235333,
                                 "score": 1235333
                             },
@@ -438554,7 +438554,7 @@
                             {
                                 "id": "500687309",
                                 "name": "함성 (KR)",
-                                "rank": 201,
+                                "rank": 202,
                                 "teamScore": 1115141,
                                 "score": 1115141
                             },
@@ -439261,7 +439261,7 @@
                             {
                                 "id": "303795707",
                                 "name": "アーシャ (JP)",
-                                "rank": 202,
+                                "rank": 203,
                                 "teamScore": 736524,
                                 "score": 736524
                             },
@@ -439278,6 +439278,13 @@
                                 "rank": 140,
                                 "teamScore": 734105,
                                 "score": 734105
+                            },
+                            {
+                                "id": "500359056",
+                                "name": "푸른상자 (KR)",
+                                "rank": 197,
+                                "teamScore": 731263,
+                                "score": 731263
                             },
                             {
                                 "id": "101133263",
@@ -439397,13 +439404,6 @@
                                 "rank": 396,
                                 "teamScore": 693365,
                                 "score": 693365
-                            },
-                            {
-                                "id": "500359056",
-                                "name": "푸른상자 (KR)",
-                                "rank": 209,
-                                "teamScore": 692325,
-                                "score": 692325
                             },
                             {
                                 "id": "904694647",
@@ -440122,7 +440122,7 @@
                             {
                                 "id": "510339656",
                                 "name": "마왕 (KR)",
-                                "rank": 198,
+                                "rank": 199,
                                 "teamScore": 361819,
                                 "score": 361819
                             },
@@ -440395,7 +440395,7 @@
                             {
                                 "id": "302353250",
                                 "name": "なな (JP)",
-                                "rank": 205,
+                                "rank": 206,
                                 "teamScore": 914823,
                                 "score": 914823
                             },
@@ -440633,7 +440633,7 @@
                             {
                                 "id": "100482233",
                                 "name": "极饿就是主 (CN)",
-                                "rank": 197,
+                                "rank": 198,
                                 "teamScore": 720142,
                                 "score": 720142
                             },
@@ -440654,7 +440654,7 @@
                             {
                                 "id": "300641200",
                                 "name": "hQshigu88988 (JP)",
-                                "rank": 204,
+                                "rank": 205,
                                 "teamScore": 702108,
                                 "score": 702108
                             },
@@ -440927,7 +440927,7 @@
                             {
                                 "id": "100392151",
                                 "name": "我建议滑着走 (CN)",
-                                "rank": 203,
+                                "rank": 204,
                                 "teamScore": 446314,
                                 "score": 446314
                             },
@@ -441172,7 +441172,7 @@
                             {
                                 "id": "302765467",
                                 "name": "pia2stのねこ (JP)",
-                                "rank": 200,
+                                "rank": 201,
                                 "teamScore": 1130670,
                                 "score": 1130670
                             },
@@ -441277,7 +441277,7 @@
                             {
                                 "id": "300345535",
                                 "name": "ねむねむ (JP)",
-                                "rank": 208,
+                                "rank": 209,
                                 "teamScore": 747458,
                                 "score": 747458
                             },
@@ -441844,7 +441844,7 @@
                             {
                                 "id": "301509448",
                                 "name": "すむーてぃ (JP)",
-                                "rank": 206,
+                                "rank": 207,
                                 "teamScore": 933415,
                                 "score": 933415
                             },
@@ -442047,7 +442047,7 @@
                             {
                                 "id": "306200241",
                                 "name": "すみすとーん (JP)",
-                                "rank": 199,
+                                "rank": 200,
                                 "teamScore": 324211,
                                 "score": 324211
                             },
@@ -442062,7 +442062,7 @@
                         "topUser": {
                             "id": "306200241",
                             "name": "すみすとーん (JP)",
-                            "rank": 199,
+                            "rank": 200,
                             "teamScore": 324211,
                             "score": 324211
                         },
@@ -442777,7 +442777,7 @@
                             {
                                 "id": "306200241",
                                 "name": "すみすとーん (JP)",
-                                "rank": 199,
+                                "rank": 200,
                                 "teamScore": 1457662,
                                 "score": 1457662
                             },
@@ -442819,7 +442819,7 @@
                             {
                                 "id": "510339656",
                                 "name": "마왕 (KR)",
-                                "rank": 198,
+                                "rank": 199,
                                 "teamScore": 1430624,
                                 "score": 1430624
                             },
@@ -443022,7 +443022,7 @@
                             {
                                 "id": "100392151",
                                 "name": "我建议滑着走 (CN)",
-                                "rank": 203,
+                                "rank": 204,
                                 "teamScore": 1323487,
                                 "score": 1323487
                             },
@@ -443463,7 +443463,7 @@
                             {
                                 "id": "302765467",
                                 "name": "pia2stのねこ (JP)",
-                                "rank": 200,
+                                "rank": 201,
                                 "teamScore": 1130670,
                                 "score": 1130670
                             },
@@ -443666,7 +443666,7 @@
                             {
                                 "id": "100482233",
                                 "name": "极饿就是主 (CN)",
-                                "rank": 197,
+                                "rank": 198,
                                 "teamScore": 1073394,
                                 "score": 1073394
                             },
@@ -443701,7 +443701,7 @@
                             {
                                 "id": "300641200",
                                 "name": "hQshigu88988 (JP)",
-                                "rank": 204,
+                                "rank": 205,
                                 "teamScore": 1066567,
                                 "score": 1066567
                             },
@@ -443722,7 +443722,7 @@
                             {
                                 "id": "500359056",
                                 "name": "푸른상자 (KR)",
-                                "rank": 209,
+                                "rank": 197,
                                 "teamScore": 1062826,
                                 "score": 1062826
                             },
@@ -443834,7 +443834,7 @@
                             {
                                 "id": "303795707",
                                 "name": "アーシャ (JP)",
-                                "rank": 202,
+                                "rank": 203,
                                 "teamScore": 1033973,
                                 "score": 1033973
                             },
@@ -444541,7 +444541,7 @@
                             {
                                 "id": "302353250",
                                 "name": "なな (JP)",
-                                "rank": 205,
+                                "rank": 206,
                                 "teamScore": 853354,
                                 "score": 853354
                             },
@@ -444898,7 +444898,7 @@
                             {
                                 "id": "300345535",
                                 "name": "ねむねむ (JP)",
-                                "rank": 208,
+                                "rank": 209,
                                 "teamScore": 747458,
                                 "score": 747458
                             },
@@ -445227,7 +445227,7 @@
                             {
                                 "id": "500687309",
                                 "name": "함성 (KR)",
-                                "rank": 201,
+                                "rank": 202,
                                 "teamScore": 659348,
                                 "score": 659348
                             },
@@ -445668,7 +445668,7 @@
                             {
                                 "id": "300912423",
                                 "name": "りひ (JP)",
-                                "rank": 207,
+                                "rank": 208,
                                 "teamScore": 1235333,
                                 "score": 1235333
                             },
@@ -445766,7 +445766,7 @@
                             {
                                 "id": "500687309",
                                 "name": "함성 (KR)",
-                                "rank": 201,
+                                "rank": 202,
                                 "teamScore": 1115141,
                                 "score": 1115141
                             },
@@ -446473,7 +446473,7 @@
                             {
                                 "id": "303795707",
                                 "name": "アーシャ (JP)",
-                                "rank": 202,
+                                "rank": 203,
                                 "teamScore": 736524,
                                 "score": 736524
                             },
@@ -446490,6 +446490,13 @@
                                 "rank": 140,
                                 "teamScore": 734105,
                                 "score": 734105
+                            },
+                            {
+                                "id": "500359056",
+                                "name": "푸른상자 (KR)",
+                                "rank": 197,
+                                "teamScore": 731263,
+                                "score": 731263
                             },
                             {
                                 "id": "101133263",
@@ -446609,13 +446616,6 @@
                                 "rank": 396,
                                 "teamScore": 693365,
                                 "score": 693365
-                            },
-                            {
-                                "id": "500359056",
-                                "name": "푸른상자 (KR)",
-                                "rank": 209,
-                                "teamScore": 692325,
-                                "score": 692325
                             },
                             {
                                 "id": "904694647",
@@ -447334,7 +447334,7 @@
                             {
                                 "id": "510339656",
                                 "name": "마왕 (KR)",
-                                "rank": 198,
+                                "rank": 199,
                                 "teamScore": 361819,
                                 "score": 361819
                             },
@@ -447607,7 +447607,7 @@
                             {
                                 "id": "302353250",
                                 "name": "なな (JP)",
-                                "rank": 205,
+                                "rank": 206,
                                 "teamScore": 914823,
                                 "score": 914823
                             },
@@ -447845,7 +447845,7 @@
                             {
                                 "id": "100482233",
                                 "name": "极饿就是主 (CN)",
-                                "rank": 197,
+                                "rank": 198,
                                 "teamScore": 720142,
                                 "score": 720142
                             },
@@ -447866,7 +447866,7 @@
                             {
                                 "id": "300641200",
                                 "name": "hQshigu88988 (JP)",
-                                "rank": 204,
+                                "rank": 205,
                                 "teamScore": 702108,
                                 "score": 702108
                             },
@@ -448139,7 +448139,7 @@
                             {
                                 "id": "100392151",
                                 "name": "我建议滑着走 (CN)",
-                                "rank": 203,
+                                "rank": 204,
                                 "teamScore": 446314,
                                 "score": 446314
                             },
@@ -448349,7 +448349,7 @@
                             {
                                 "id": "300345535",
                                 "name": "ねむねむ (JP)",
-                                "rank": 208,
+                                "rank": 209,
                                 "teamScore": 1009659,
                                 "score": 1009659
                             },
@@ -448909,7 +448909,7 @@
                             {
                                 "id": "300912423",
                                 "name": "りひ (JP)",
-                                "rank": 207,
+                                "rank": 208,
                                 "teamScore": 530127,
                                 "score": 530127
                             },
@@ -449182,7 +449182,7 @@
                             {
                                 "id": "301509448",
                                 "name": "すむーてぃ (JP)",
-                                "rank": 206,
+                                "rank": 207,
                                 "teamScore": 833546,
                                 "score": 833546
                             },
@@ -449203,7 +449203,7 @@
                             {
                                 "id": "302765467",
                                 "name": "pia2stのねこ (JP)",
-                                "rank": 200,
+                                "rank": 201,
                                 "teamScore": 649256,
                                 "score": 649256
                             },
@@ -449504,7 +449504,7 @@
                             {
                                 "id": "301509448",
                                 "name": "すむーてぃ (JP)",
-                                "rank": 206,
+                                "rank": 207,
                                 "teamScore": 933415,
                                 "score": 933415
                             },
@@ -449707,7 +449707,7 @@
                             {
                                 "id": "306200241",
                                 "name": "すみすとーん (JP)",
-                                "rank": 199,
+                                "rank": 200,
                                 "teamScore": 324211,
                                 "score": 324211
                             },
@@ -449722,7 +449722,7 @@
                         "topUser": {
                             "id": "306200241",
                             "name": "すみすとーん (JP)",
-                            "rank": 199,
+                            "rank": 200,
                             "teamScore": 324211,
                             "score": 324211
                         },
@@ -450404,7 +450404,7 @@
                             {
                                 "id": "306200241",
                                 "name": "すみすとーん (JP)",
-                                "rank": 199,
+                                "rank": 200,
                                 "teamScore": 1457662,
                                 "score": 1457662
                             },
@@ -450439,7 +450439,7 @@
                             {
                                 "id": "510339656",
                                 "name": "마왕 (KR)",
-                                "rank": 198,
+                                "rank": 199,
                                 "teamScore": 1430624,
                                 "score": 1430624
                             },
@@ -450600,7 +450600,7 @@
                             {
                                 "id": "100392151",
                                 "name": "我建议滑着走 (CN)",
-                                "rank": 203,
+                                "rank": 204,
                                 "teamScore": 1323487,
                                 "score": 1323487
                             },
@@ -451160,7 +451160,7 @@
                             {
                                 "id": "100482233",
                                 "name": "极饿就是主 (CN)",
-                                "rank": 197,
+                                "rank": 198,
                                 "teamScore": 1073394,
                                 "score": 1073394
                             },
@@ -451188,7 +451188,7 @@
                             {
                                 "id": "300641200",
                                 "name": "hQshigu88988 (JP)",
-                                "rank": 204,
+                                "rank": 205,
                                 "teamScore": 1066567,
                                 "score": 1066567
                             },
@@ -451209,7 +451209,7 @@
                             {
                                 "id": "500359056",
                                 "name": "푸른상자 (KR)",
-                                "rank": 209,
+                                "rank": 197,
                                 "teamScore": 1062826,
                                 "score": 1062826
                             },
@@ -451321,7 +451321,7 @@
                             {
                                 "id": "303795707",
                                 "name": "アーシャ (JP)",
-                                "rank": 202,
+                                "rank": 203,
                                 "teamScore": 1033973,
                                 "score": 1033973
                             },
@@ -451972,7 +451972,7 @@
                             {
                                 "id": "302353250",
                                 "name": "なな (JP)",
-                                "rank": 205,
+                                "rank": 206,
                                 "teamScore": 853354,
                                 "score": 853354
                             },
@@ -452630,7 +452630,7 @@
                             {
                                 "id": "500687309",
                                 "name": "함성 (KR)",
-                                "rank": 201,
+                                "rank": 202,
                                 "teamScore": 659348,
                                 "score": 659348
                             },
@@ -453465,7 +453465,7 @@
                             {
                                 "id": "300345535",
                                 "name": "ねむねむ (JP)",
-                                "rank": 208,
+                                "rank": 209,
                                 "teamScore": 1009659,
                                 "score": 1009659
                             },
@@ -454109,7 +454109,7 @@
                             {
                                 "id": "300912423",
                                 "name": "りひ (JP)",
-                                "rank": 207,
+                                "rank": 208,
                                 "teamScore": 530127,
                                 "score": 530127
                             },
@@ -454688,7 +454688,7 @@
                             {
                                 "id": "301509448",
                                 "name": "すむーてぃ (JP)",
-                                "rank": 206,
+                                "rank": 207,
                                 "teamScore": 833546,
                                 "score": 833546
                             },
@@ -454709,7 +454709,7 @@
                             {
                                 "id": "302765467",
                                 "name": "pia2stのねこ (JP)",
-                                "rank": 200,
+                                "rank": 201,
                                 "teamScore": 649256,
                                 "score": 649256
                             },
@@ -455497,7 +455497,7 @@
                             {
                                 "id": "302765467",
                                 "name": "pia2stのねこ (JP)",
-                                "rank": 200,
+                                "rank": 201,
                                 "teamScore": 1130670,
                                 "score": 1130670
                             },
@@ -455602,7 +455602,7 @@
                             {
                                 "id": "300345535",
                                 "name": "ねむねむ (JP)",
-                                "rank": 208,
+                                "rank": 209,
                                 "teamScore": 747458,
                                 "score": 747458
                             },
@@ -455803,7 +455803,7 @@
                             {
                                 "id": "300912423",
                                 "name": "りひ (JP)",
-                                "rank": 207,
+                                "rank": 208,
                                 "teamScore": 1235333,
                                 "score": 1235333
                             },
@@ -455901,7 +455901,7 @@
                             {
                                 "id": "500687309",
                                 "name": "함성 (KR)",
-                                "rank": 201,
+                                "rank": 202,
                                 "teamScore": 1115141,
                                 "score": 1115141
                             },
@@ -456608,7 +456608,7 @@
                             {
                                 "id": "303795707",
                                 "name": "アーシャ (JP)",
-                                "rank": 202,
+                                "rank": 203,
                                 "teamScore": 736524,
                                 "score": 736524
                             },
@@ -456625,6 +456625,13 @@
                                 "rank": 140,
                                 "teamScore": 734105,
                                 "score": 734105
+                            },
+                            {
+                                "id": "500359056",
+                                "name": "푸른상자 (KR)",
+                                "rank": 197,
+                                "teamScore": 731263,
+                                "score": 731263
                             },
                             {
                                 "id": "101133263",
@@ -456744,13 +456751,6 @@
                                 "rank": 396,
                                 "teamScore": 693365,
                                 "score": 693365
-                            },
-                            {
-                                "id": "500359056",
-                                "name": "푸른상자 (KR)",
-                                "rank": 209,
-                                "teamScore": 692325,
-                                "score": 692325
                             },
                             {
                                 "id": "904694647",
@@ -457469,7 +457469,7 @@
                             {
                                 "id": "510339656",
                                 "name": "마왕 (KR)",
-                                "rank": 198,
+                                "rank": 199,
                                 "teamScore": 361819,
                                 "score": 361819
                             },
@@ -458434,7 +458434,7 @@
                             {
                                 "id": "302353250",
                                 "name": "なな (JP)",
-                                "rank": 205,
+                                "rank": 206,
                                 "teamScore": 914823,
                                 "score": 914823
                             },
@@ -458672,7 +458672,7 @@
                             {
                                 "id": "100482233",
                                 "name": "极饿就是主 (CN)",
-                                "rank": 197,
+                                "rank": 198,
                                 "teamScore": 720142,
                                 "score": 720142
                             },
@@ -458693,7 +458693,7 @@
                             {
                                 "id": "300641200",
                                 "name": "hQshigu88988 (JP)",
-                                "rank": 204,
+                                "rank": 205,
                                 "teamScore": 702108,
                                 "score": 702108
                             },
@@ -458966,7 +458966,7 @@
                             {
                                 "id": "100392151",
                                 "name": "我建议滑着走 (CN)",
-                                "rank": 203,
+                                "rank": 204,
                                 "teamScore": 446314,
                                 "score": 446314
                             },
@@ -459620,7 +459620,7 @@
                             {
                                 "id": "301509448",
                                 "name": "すむーてぃ (JP)",
-                                "rank": 206,
+                                "rank": 207,
                                 "teamScore": 933415,
                                 "score": 933415
                             },
@@ -461060,7 +461060,7 @@
                             {
                                 "id": "306200241",
                                 "name": "すみすとーん (JP)",
-                                "rank": 199,
+                                "rank": 200,
                                 "teamScore": 324211,
                                 "score": 324211
                             },
@@ -461075,7 +461075,7 @@
                         "topUser": {
                             "id": "306200241",
                             "name": "すみすとーん (JP)",
-                            "rank": 199,
+                            "rank": 200,
                             "teamScore": 324211,
                             "score": 324211
                         },
@@ -461747,7 +461747,7 @@
                             {
                                 "id": "306200241",
                                 "name": "すみすとーん (JP)",
-                                "rank": 199,
+                                "rank": 200,
                                 "teamScore": 1457662,
                                 "score": 1457662
                             },
@@ -461789,7 +461789,7 @@
                             {
                                 "id": "510339656",
                                 "name": "마왕 (KR)",
-                                "rank": 198,
+                                "rank": 199,
                                 "teamScore": 1430624,
                                 "score": 1430624
                             },
@@ -461992,7 +461992,7 @@
                             {
                                 "id": "100392151",
                                 "name": "我建议滑着走 (CN)",
-                                "rank": 203,
+                                "rank": 204,
                                 "teamScore": 1323487,
                                 "score": 1323487
                             },
@@ -462433,7 +462433,7 @@
                             {
                                 "id": "302765467",
                                 "name": "pia2stのねこ (JP)",
-                                "rank": 200,
+                                "rank": 201,
                                 "teamScore": 1130670,
                                 "score": 1130670
                             },
@@ -462636,7 +462636,7 @@
                             {
                                 "id": "100482233",
                                 "name": "极饿就是主 (CN)",
-                                "rank": 197,
+                                "rank": 198,
                                 "teamScore": 1073394,
                                 "score": 1073394
                             },
@@ -462671,7 +462671,7 @@
                             {
                                 "id": "300641200",
                                 "name": "hQshigu88988 (JP)",
-                                "rank": 204,
+                                "rank": 205,
                                 "teamScore": 1066567,
                                 "score": 1066567
                             },
@@ -462692,7 +462692,7 @@
                             {
                                 "id": "500359056",
                                 "name": "푸른상자 (KR)",
-                                "rank": 209,
+                                "rank": 197,
                                 "teamScore": 1062826,
                                 "score": 1062826
                             },
@@ -462804,7 +462804,7 @@
                             {
                                 "id": "303795707",
                                 "name": "アーシャ (JP)",
-                                "rank": 202,
+                                "rank": 203,
                                 "teamScore": 1033973,
                                 "score": 1033973
                             },
@@ -463511,7 +463511,7 @@
                             {
                                 "id": "302353250",
                                 "name": "なな (JP)",
-                                "rank": 205,
+                                "rank": 206,
                                 "teamScore": 853354,
                                 "score": 853354
                             },
@@ -463868,7 +463868,7 @@
                             {
                                 "id": "300345535",
                                 "name": "ねむねむ (JP)",
-                                "rank": 208,
+                                "rank": 209,
                                 "teamScore": 747458,
                                 "score": 747458
                             },
@@ -464197,7 +464197,7 @@
                             {
                                 "id": "500687309",
                                 "name": "함성 (KR)",
-                                "rank": 201,
+                                "rank": 202,
                                 "teamScore": 659348,
                                 "score": 659348
                             },
@@ -465356,7 +465356,7 @@
                             {
                                 "id": "300345535",
                                 "name": "ねむねむ (JP)",
-                                "rank": 208,
+                                "rank": 209,
                                 "teamScore": 1009659,
                                 "score": 1009659
                             },
@@ -465972,7 +465972,7 @@
                             {
                                 "id": "300912423",
                                 "name": "りひ (JP)",
-                                "rank": 207,
+                                "rank": 208,
                                 "teamScore": 1235333,
                                 "score": 1235333
                             },
@@ -466070,7 +466070,7 @@
                             {
                                 "id": "500687309",
                                 "name": "함성 (KR)",
-                                "rank": 201,
+                                "rank": 202,
                                 "teamScore": 1115141,
                                 "score": 1115141
                             },
@@ -466777,7 +466777,7 @@
                             {
                                 "id": "303795707",
                                 "name": "アーシャ (JP)",
-                                "rank": 202,
+                                "rank": 203,
                                 "teamScore": 736524,
                                 "score": 736524
                             },
@@ -466794,6 +466794,13 @@
                                 "rank": 140,
                                 "teamScore": 734105,
                                 "score": 734105
+                            },
+                            {
+                                "id": "500359056",
+                                "name": "푸른상자 (KR)",
+                                "rank": 197,
+                                "teamScore": 731263,
+                                "score": 731263
                             },
                             {
                                 "id": "101133263",
@@ -466913,13 +466920,6 @@
                                 "rank": 396,
                                 "teamScore": 693365,
                                 "score": 693365
-                            },
-                            {
-                                "id": "500359056",
-                                "name": "푸른상자 (KR)",
-                                "rank": 209,
-                                "teamScore": 692325,
-                                "score": 692325
                             },
                             {
                                 "id": "904694647",
@@ -467638,7 +467638,7 @@
                             {
                                 "id": "510339656",
                                 "name": "마왕 (KR)",
-                                "rank": 198,
+                                "rank": 199,
                                 "teamScore": 361819,
                                 "score": 361819
                             },
@@ -468603,7 +468603,7 @@
                             {
                                 "id": "302353250",
                                 "name": "なな (JP)",
-                                "rank": 205,
+                                "rank": 206,
                                 "teamScore": 914823,
                                 "score": 914823
                             },
@@ -468841,7 +468841,7 @@
                             {
                                 "id": "100482233",
                                 "name": "极饿就是主 (CN)",
-                                "rank": 197,
+                                "rank": 198,
                                 "teamScore": 720142,
                                 "score": 720142
                             },
@@ -468862,7 +468862,7 @@
                             {
                                 "id": "300641200",
                                 "name": "hQshigu88988 (JP)",
-                                "rank": 204,
+                                "rank": 205,
                                 "teamScore": 702108,
                                 "score": 702108
                             },
@@ -469135,7 +469135,7 @@
                             {
                                 "id": "100392151",
                                 "name": "我建议滑着走 (CN)",
-                                "rank": 203,
+                                "rank": 204,
                                 "teamScore": 446314,
                                 "score": 446314
                             },
@@ -469482,7 +469482,7 @@
                             {
                                 "id": "300912423",
                                 "name": "りひ (JP)",
-                                "rank": 207,
+                                "rank": 208,
                                 "teamScore": 530127,
                                 "score": 530127
                             },
@@ -470287,7 +470287,7 @@
                             {
                                 "id": "301509448",
                                 "name": "すむーてぃ (JP)",
-                                "rank": 206,
+                                "rank": 207,
                                 "teamScore": 933415,
                                 "score": 933415
                             },
@@ -470933,7 +470933,7 @@
                             {
                                 "id": "301509448",
                                 "name": "すむーてぃ (JP)",
-                                "rank": 206,
+                                "rank": 207,
                                 "teamScore": 833546,
                                 "score": 833546
                             },
@@ -470954,7 +470954,7 @@
                             {
                                 "id": "302765467",
                                 "name": "pia2stのねこ (JP)",
-                                "rank": 200,
+                                "rank": 201,
                                 "teamScore": 649256,
                                 "score": 649256
                             },
@@ -471826,7 +471826,7 @@
                             {
                                 "id": "306200241",
                                 "name": "すみすとーん (JP)",
-                                "rank": 199,
+                                "rank": 200,
                                 "teamScore": 324211,
                                 "score": 324211
                             },
@@ -471841,7 +471841,7 @@
                         "topUser": {
                             "id": "306200241",
                             "name": "すみすとーん (JP)",
-                            "rank": 199,
+                            "rank": 200,
                             "teamScore": 324211,
                             "score": 324211
                         },

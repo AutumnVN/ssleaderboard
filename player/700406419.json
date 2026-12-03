@@ -316,8 +316,8 @@
         "NickName": "Paidjo",
         "WorldClass": 1,
         "HeadIcon": 1310011,
-        "Score": 14034609,
-        "Rank": 4,
+        "Score": 14046128,
+        "Rank": 3,
         "TitlePrefix": 1,
         "TitleSuffix": 2,
         "Honors": [
@@ -343,9 +343,9 @@
                         "Level": 90
                     }
                 ],
-                "BuildScore": 11940,
+                "BuildScore": 11955,
                 "Damage": 294346008,
-                "Time": 39184,
+                "Time": 37762,
                 "Discs": [
                     214066,
                     214038,
@@ -364,18 +364,6 @@
                         "Level": 1
                     },
                     {
-                        "PotentialId": 516205,
-                        "Level": 6
-                    },
-                    {
-                        "PotentialId": 516212,
-                        "Level": 6
-                    },
-                    {
-                        "PotentialId": 516211,
-                        "Level": 6
-                    },
-                    {
                         "PotentialId": 516243,
                         "Level": 6
                     },
@@ -388,31 +376,43 @@
                         "Level": 6
                     },
                     {
-                        "PotentialId": 516207,
+                        "PotentialId": 516205,
                         "Level": 6
                     },
                     {
-                        "PotentialId": 510722,
-                        "Level": 1
+                        "PotentialId": 516211,
+                        "Level": 6
+                    },
+                    {
+                        "PotentialId": 516212,
+                        "Level": 6
+                    },
+                    {
+                        "PotentialId": 516207,
+                        "Level": 5
                     },
                     {
                         "PotentialId": 510723,
                         "Level": 1
                     },
                     {
-                        "PotentialId": 510725,
-                        "Level": 6
+                        "PotentialId": 510722,
+                        "Level": 1
                     },
                     {
                         "PotentialId": 510729,
                         "Level": 3
                     },
                     {
-                        "PotentialId": 510731,
+                        "PotentialId": 510725,
+                        "Level": 6
+                    },
+                    {
+                        "PotentialId": 510733,
                         "Level": 1
                     },
                     {
-                        "PotentialId": 510728,
+                        "PotentialId": 510730,
                         "Level": 1
                     },
                     {
@@ -430,20 +430,16 @@
                     {
                         "PotentialId": 511533,
                         "Level": 6
-                    },
-                    {
-                        "PotentialId": 511527,
-                        "Level": 3
                     }
                 ],
                 "Notes": [
                     {
                         "Tid": 90016,
-                        "Qty": 80
+                        "Qty": 77
                     },
                     {
                         "Tid": 90014,
-                        "Qty": 30
+                        "Qty": 40
                     },
                     {
                         "Tid": 90012,
@@ -452,6 +448,10 @@
                     {
                         "Tid": 90022,
                         "Qty": 75
+                    },
+                    {
+                        "Tid": 90013,
+                        "Qty": 2
                     }
                 ],
                 "ActiveSecondaryIds": [
@@ -459,11 +459,11 @@
                     4066205,
                     4038105,
                     4038205,
-                    4067102,
+                    4067103,
                     4067202
                 ],
                 "RecordRank": "39",
-                "BuildCode": "AAAAogAAAGsAAABzzbADYYZsAQQwAMGYAAwA"
+                "BuildCode": "AAAAogAAAGsAAABzzagDYYZsACAyAMGAAAwA"
             }
         ]
     },
