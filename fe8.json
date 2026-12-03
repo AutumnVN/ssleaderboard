@@ -21120,7 +21120,7 @@
             }
         },
         "jp": {
-            "LastRefreshTime": "1796303204",
+            "LastRefreshTime": "1796303805",
             "Self": {},
             "Rank": [
                 {
@@ -22944,7 +22944,7 @@
                     "NickName": "Ls",
                     "WorldClass": 1,
                     "HeadIcon": 130008,
-                    "Score": 14059614,
+                    "Score": 14059962,
                     "Rank": 12,
                     "TitlePrefix": 39,
                     "TitleSuffix": 30,
@@ -22978,7 +22978,7 @@
                             ],
                             "BuildScore": 11115,
                             "Damage": 294346008,
-                            "Time": 36097,
+                            "Time": 36054,
                             "Discs": [
                                 214066,
                                 214038,
@@ -38205,7 +38205,7 @@
                     ]
                 }
             ],
-            "Total": 43573,
+            "Total": 43586,
             "UsageByFloor": {
                 "all": [
                     {
@@ -39868,8 +39868,8 @@
                                 "id": "300405475",
                                 "name": "Ls",
                                 "rank": 12,
-                                "teamScore": -36097,
-                                "score": 14059614
+                                "teamScore": -36054,
+                                "score": 14059962
                             },
                             {
                                 "id": "300522299",
@@ -40656,8 +40656,8 @@
                                 "id": "300405475",
                                 "name": "Ls",
                                 "rank": 12,
-                                "teamScore": -36097,
-                                "score": 14059614
+                                "teamScore": -36054,
+                                "score": 14059962
                             },
                             {
                                 "id": "300522299",
@@ -107493,12 +107493,185 @@
                     ]
                 },
                 {
+                    "Id": "300405475",
+                    "NickName": "Ls (JP)",
+                    "WorldClass": 1,
+                    "HeadIcon": 130008,
+                    "Score": 14059962,
+                    "Rank": 25,
+                    "TitlePrefix": 39,
+                    "TitleSuffix": 30,
+                    "Honors": [
+                        {
+                            "Id": 112125,
+                            "AffinityLV": 78
+                        },
+                        {
+                            "Id": 114005
+                        },
+                        {
+                            "Id": 118022
+                        }
+                    ],
+                    "Teams": [
+                        {
+                            "Chars": [
+                                {
+                                    "Id": 162,
+                                    "Level": 90
+                                },
+                                {
+                                    "Id": 115,
+                                    "Level": 90
+                                },
+                                {
+                                    "Id": 107,
+                                    "Level": 90
+                                }
+                            ],
+                            "BuildScore": 11115,
+                            "Damage": 294346008,
+                            "Time": 36054,
+                            "Discs": [
+                                214066,
+                                214038,
+                                214039,
+                                214030,
+                                214005,
+                                214051
+                            ],
+                            "Potentials": [
+                                {
+                                    "PotentialId": 516202,
+                                    "Level": 1
+                                },
+                                {
+                                    "PotentialId": 516201,
+                                    "Level": 1
+                                },
+                                {
+                                    "PotentialId": 516207,
+                                    "Level": 6
+                                },
+                                {
+                                    "PotentialId": 516213,
+                                    "Level": 4
+                                },
+                                {
+                                    "PotentialId": 516241,
+                                    "Level": 6
+                                },
+                                {
+                                    "PotentialId": 516212,
+                                    "Level": 6
+                                },
+                                {
+                                    "PotentialId": 516206,
+                                    "Level": 6
+                                },
+                                {
+                                    "PotentialId": 516211,
+                                    "Level": 5
+                                },
+                                {
+                                    "PotentialId": 516243,
+                                    "Level": 6
+                                },
+                                {
+                                    "PotentialId": 516205,
+                                    "Level": 6
+                                },
+                                {
+                                    "PotentialId": 511521,
+                                    "Level": 1
+                                },
+                                {
+                                    "PotentialId": 511522,
+                                    "Level": 1
+                                },
+                                {
+                                    "PotentialId": 511526,
+                                    "Level": 6
+                                },
+                                {
+                                    "PotentialId": 511533,
+                                    "Level": 6
+                                },
+                                {
+                                    "PotentialId": 511527,
+                                    "Level": 1
+                                },
+                                {
+                                    "PotentialId": 510723,
+                                    "Level": 1
+                                },
+                                {
+                                    "PotentialId": 510722,
+                                    "Level": 1
+                                },
+                                {
+                                    "PotentialId": 510730,
+                                    "Level": 3
+                                },
+                                {
+                                    "PotentialId": 510725,
+                                    "Level": 6
+                                },
+                                {
+                                    "PotentialId": 510727,
+                                    "Level": 1
+                                }
+                            ],
+                            "Notes": [
+                                {
+                                    "Tid": 90012,
+                                    "Qty": 61
+                                },
+                                {
+                                    "Tid": 90022,
+                                    "Qty": 60
+                                },
+                                {
+                                    "Tid": 90017,
+                                    "Qty": 21
+                                },
+                                {
+                                    "Tid": 90016,
+                                    "Qty": 62
+                                },
+                                {
+                                    "Tid": 90015,
+                                    "Qty": 15
+                                },
+                                {
+                                    "Tid": 90013,
+                                    "Qty": 6
+                                },
+                                {
+                                    "Tid": 90014,
+                                    "Qty": 4
+                                }
+                            ],
+                            "ActiveSecondaryIds": [
+                                4066104,
+                                4066204,
+                                4038104,
+                                4038204,
+                                4039104,
+                                4039201
+                            ],
+                            "RecordRank": "37",
+                            "BuildCode": "AAAAogAAAHMAAABrzbAC6YbBiAAMAGwIYAAA"
+                        }
+                    ]
+                },
+                {
                     "Id": "100621049",
                     "NickName": "学废了呀 (CN)",
                     "WorldClass": 1,
                     "HeadIcon": 130007,
                     "Score": 14059695,
-                    "Rank": 25,
+                    "Rank": 26,
                     "TitlePrefix": 29,
                     "TitleSuffix": 30,
                     "Honors": [
@@ -107652,179 +107825,6 @@
                             ],
                             "RecordRank": "39",
                             "BuildCode": "AAAAogAAAHMAAABrzbADa4bBiAAMAGxAAAIA"
-                        }
-                    ]
-                },
-                {
-                    "Id": "300405475",
-                    "NickName": "Ls (JP)",
-                    "WorldClass": 1,
-                    "HeadIcon": 130008,
-                    "Score": 14059614,
-                    "Rank": 26,
-                    "TitlePrefix": 39,
-                    "TitleSuffix": 30,
-                    "Honors": [
-                        {
-                            "Id": 112125,
-                            "AffinityLV": 78
-                        },
-                        {
-                            "Id": 114005
-                        },
-                        {
-                            "Id": 118022
-                        }
-                    ],
-                    "Teams": [
-                        {
-                            "Chars": [
-                                {
-                                    "Id": 162,
-                                    "Level": 90
-                                },
-                                {
-                                    "Id": 115,
-                                    "Level": 90
-                                },
-                                {
-                                    "Id": 107,
-                                    "Level": 90
-                                }
-                            ],
-                            "BuildScore": 11115,
-                            "Damage": 294346008,
-                            "Time": 36097,
-                            "Discs": [
-                                214066,
-                                214038,
-                                214039,
-                                214030,
-                                214005,
-                                214051
-                            ],
-                            "Potentials": [
-                                {
-                                    "PotentialId": 516202,
-                                    "Level": 1
-                                },
-                                {
-                                    "PotentialId": 516201,
-                                    "Level": 1
-                                },
-                                {
-                                    "PotentialId": 516207,
-                                    "Level": 6
-                                },
-                                {
-                                    "PotentialId": 516213,
-                                    "Level": 4
-                                },
-                                {
-                                    "PotentialId": 516241,
-                                    "Level": 6
-                                },
-                                {
-                                    "PotentialId": 516212,
-                                    "Level": 6
-                                },
-                                {
-                                    "PotentialId": 516206,
-                                    "Level": 6
-                                },
-                                {
-                                    "PotentialId": 516211,
-                                    "Level": 5
-                                },
-                                {
-                                    "PotentialId": 516243,
-                                    "Level": 6
-                                },
-                                {
-                                    "PotentialId": 516205,
-                                    "Level": 6
-                                },
-                                {
-                                    "PotentialId": 511521,
-                                    "Level": 1
-                                },
-                                {
-                                    "PotentialId": 511522,
-                                    "Level": 1
-                                },
-                                {
-                                    "PotentialId": 511526,
-                                    "Level": 6
-                                },
-                                {
-                                    "PotentialId": 511533,
-                                    "Level": 6
-                                },
-                                {
-                                    "PotentialId": 511527,
-                                    "Level": 1
-                                },
-                                {
-                                    "PotentialId": 510723,
-                                    "Level": 1
-                                },
-                                {
-                                    "PotentialId": 510722,
-                                    "Level": 1
-                                },
-                                {
-                                    "PotentialId": 510730,
-                                    "Level": 3
-                                },
-                                {
-                                    "PotentialId": 510725,
-                                    "Level": 6
-                                },
-                                {
-                                    "PotentialId": 510727,
-                                    "Level": 1
-                                }
-                            ],
-                            "Notes": [
-                                {
-                                    "Tid": 90012,
-                                    "Qty": 61
-                                },
-                                {
-                                    "Tid": 90022,
-                                    "Qty": 60
-                                },
-                                {
-                                    "Tid": 90017,
-                                    "Qty": 21
-                                },
-                                {
-                                    "Tid": 90016,
-                                    "Qty": 62
-                                },
-                                {
-                                    "Tid": 90015,
-                                    "Qty": 15
-                                },
-                                {
-                                    "Tid": 90013,
-                                    "Qty": 6
-                                },
-                                {
-                                    "Tid": 90014,
-                                    "Qty": 4
-                                }
-                            ],
-                            "ActiveSecondaryIds": [
-                                4066104,
-                                4066204,
-                                4038104,
-                                4038204,
-                                4039104,
-                                4039201
-                            ],
-                            "RecordRank": "37",
-                            "BuildCode": "AAAAogAAAHMAAABrzbAC6YbBiAAMAGwIYAAA"
                         }
                     ]
                 },
@@ -188815,8 +188815,8 @@
                     ]
                 }
             ],
-            "Total": 137079,
-            "LastRefreshTime": "1796303557",
+            "Total": 137092,
+            "LastRefreshTime": "1796303805",
             "UsageByFloor": {
                 "all": [
                     {
@@ -188945,13 +188945,13 @@
                                 "rank": 24
                             },
                             {
-                                "id": "100621049",
-                                "name": "学废了呀 (CN)",
+                                "id": "300405475",
+                                "name": "Ls (JP)",
                                 "rank": 25
                             },
                             {
-                                "id": "300405475",
-                                "name": "Ls (JP)",
+                                "id": "100621049",
+                                "name": "学废了呀 (CN)",
                                 "rank": 26
                             },
                             {
@@ -191358,13 +191358,13 @@
                                 "rank": 24
                             },
                             {
-                                "id": "100621049",
-                                "name": "学废了呀 (CN)",
+                                "id": "300405475",
+                                "name": "Ls (JP)",
                                 "rank": 25
                             },
                             {
-                                "id": "300405475",
-                                "name": "Ls (JP)",
+                                "id": "100621049",
+                                "name": "学废了呀 (CN)",
                                 "rank": 26
                             },
                             {
@@ -193751,13 +193751,13 @@
                                 "rank": 24
                             },
                             {
-                                "id": "100621049",
-                                "name": "学废了呀 (CN)",
+                                "id": "300405475",
+                                "name": "Ls (JP)",
                                 "rank": 25
                             },
                             {
-                                "id": "300405475",
-                                "name": "Ls (JP)",
+                                "id": "100621049",
+                                "name": "学废了呀 (CN)",
                                 "rank": 26
                             },
                             {
@@ -196599,18 +196599,18 @@
                                 "score": 14061663
                             },
                             {
-                                "id": "100621049",
-                                "name": "学废了呀 (CN)",
-                                "rank": 25,
-                                "teamScore": -36087,
-                                "score": 14059695
-                            },
-                            {
                                 "id": "300405475",
                                 "name": "Ls (JP)",
+                                "rank": 25,
+                                "teamScore": -36054,
+                                "score": 14059962
+                            },
+                            {
+                                "id": "100621049",
+                                "name": "学废了呀 (CN)",
                                 "rank": 26,
-                                "teamScore": -36097,
-                                "score": 14059614
+                                "teamScore": -36087,
+                                "score": 14059695
                             },
                             {
                                 "id": "100507711",
@@ -200313,18 +200313,18 @@
                                 "score": 14061663
                             },
                             {
-                                "id": "100621049",
-                                "name": "学废了呀 (CN)",
-                                "rank": 25,
-                                "teamScore": -36087,
-                                "score": 14059695
-                            },
-                            {
                                 "id": "300405475",
                                 "name": "Ls (JP)",
+                                "rank": 25,
+                                "teamScore": -36054,
+                                "score": 14059962
+                            },
+                            {
+                                "id": "100621049",
+                                "name": "学废了呀 (CN)",
                                 "rank": 26,
-                                "teamScore": -36097,
-                                "score": 14059614
+                                "teamScore": -36087,
+                                "score": 14059695
                             },
                             {
                                 "id": "100507711",
