@@ -48954,7 +48954,7 @@
             }
         },
         "jp": {
-            "LastRefreshTime": "1796327560",
+            "LastRefreshTime": "1796328160",
             "Rank": [
                 {
                     "Id": "307278210",
@@ -81012,7 +81012,7 @@
                     ]
                 }
             ],
-            "Total": 8137,
+            "Total": 8140,
             "UsageByFloor": {
                 "30": [
                     {
@@ -98966,7 +98966,7 @@
             }
         },
         "kr": {
-            "LastRefreshTime": "1796327467",
+            "LastRefreshTime": "1796328067",
             "Rank": [
                 {
                     "Id": "500334045",
@@ -100267,7 +100267,7 @@
                     "Id": "500818022",
                     "NickName": "선생님",
                     "HeadIcon": 11205,
-                    "Score": 2732133,
+                    "Score": 2823272,
                     "Rank": 5,
                     "TitlePrefix": 41,
                     "TitleSuffix": 48,
@@ -100418,7 +100418,7 @@
                             "BuildCode": "AAAAnAAAAJ8AAACVwYAHbAaRgABsKGAAOwwA"
                         },
                         {
-                            "BuildScore": 11220,
+                            "BuildScore": 11610,
                             "Chars": [
                                 {
                                     "Id": 162,
@@ -100433,15 +100433,15 @@
                                     "Level": 90
                                 }
                             ],
-                            "LevelScore": 1821402,
+                            "LevelScore": 1912541,
                             "LevelId": 30,
                             "Discs": [
-                                214039,
-                                214038,
                                 214066,
-                                214030,
+                                214038,
                                 214067,
-                                214005
+                                214030,
+                                214010,
+                                214051
                             ],
                             "Potentials": [
                                 {
@@ -100453,7 +100453,15 @@
                                     "Level": 1
                                 },
                                 {
+                                    "PotentialId": 516205,
+                                    "Level": 6
+                                },
+                                {
                                     "PotentialId": 516212,
+                                    "Level": 6
+                                },
+                                {
+                                    "PotentialId": 516243,
                                     "Level": 6
                                 },
                                 {
@@ -100461,19 +100469,11 @@
                                     "Level": 6
                                 },
                                 {
-                                    "PotentialId": 516206,
-                                    "Level": 6
-                                },
-                                {
-                                    "PotentialId": 516205,
-                                    "Level": 6
-                                },
-                                {
                                     "PotentialId": 516241,
                                     "Level": 6
                                 },
                                 {
-                                    "PotentialId": 516243,
+                                    "PotentialId": 516206,
                                     "Level": 6
                                 },
                                 {
@@ -100485,23 +100485,23 @@
                                     "Level": 1
                                 },
                                 {
-                                    "PotentialId": 510733,
-                                    "Level": 1
-                                },
-                                {
-                                    "PotentialId": 510742,
-                                    "Level": 1
-                                },
-                                {
                                     "PotentialId": 510725,
                                     "Level": 6
                                 },
                                 {
-                                    "PotentialId": 511521,
+                                    "PotentialId": 510742,
+                                    "Level": 2
+                                },
+                                {
+                                    "PotentialId": 510733,
                                     "Level": 1
                                 },
                                 {
                                     "PotentialId": 511522,
+                                    "Level": 1
+                                },
+                                {
+                                    "PotentialId": 511521,
                                     "Level": 1
                                 },
                                 {
@@ -100513,50 +100513,38 @@
                                     "Level": 6
                                 },
                                 {
-                                    "PotentialId": 511527,
+                                    "PotentialId": 511531,
                                     "Level": 1
                                 }
                             ],
                             "Notes": [
                                 {
-                                    "Tid": 90022,
-                                    "Qty": 70
-                                },
-                                {
                                     "Tid": 90012,
                                     "Qty": 60
                                 },
                                 {
+                                    "Tid": 90022,
+                                    "Qty": 70
+                                },
+                                {
                                     "Tid": 90016,
-                                    "Qty": 90
-                                },
-                                {
-                                    "Tid": 90017,
-                                    "Qty": 15
-                                },
-                                {
-                                    "Tid": 90015,
-                                    "Qty": 15
+                                    "Qty": 72
                                 },
                                 {
                                     "Tid": 90014,
-                                    "Qty": 3
-                                },
-                                {
-                                    "Tid": 90013,
-                                    "Qty": 3
+                                    "Qty": 60
                                 }
                             ],
                             "ActiveSecondaryIds": [
-                                4039105,
-                                4039201,
+                                4066105,
+                                4066204,
                                 4038105,
                                 4038204,
-                                4066105,
-                                4066204
+                                4067104,
+                                4067204
                             ],
-                            "RecordRank": "37",
-                            "BuildCode": "AAAAogAAAGsAAABzzbAAYYZsAAACCMGIAAwA"
+                            "RecordRank": "38",
+                            "BuildCode": "AAAAogAAAGsAAABzzbAAYYZsAAACEMGABAwA"
                         }
                     ],
                     "Honors": [
@@ -137239,18 +137227,18 @@
                                 "score": 1916864
                             },
                             {
+                                "id": "500818022",
+                                "name": "선생님",
+                                "rank": 5,
+                                "teamScore": 1912541,
+                                "score": 1912541
+                            },
+                            {
                                 "id": "502910814",
                                 "name": "じあい",
                                 "rank": 17,
                                 "teamScore": 1902732,
                                 "score": 1902732
-                            },
-                            {
-                                "id": "500818022",
-                                "name": "선생님",
-                                "rank": 5,
-                                "teamScore": 1821402,
-                                "score": 1821402
                             },
                             {
                                 "id": "509380543",
@@ -138909,18 +138897,18 @@
                                 "score": 1916864
                             },
                             {
+                                "id": "500818022",
+                                "name": "선생님",
+                                "rank": 5,
+                                "teamScore": 1912541,
+                                "score": 1912541
+                            },
+                            {
                                 "id": "502910814",
                                 "name": "じあい",
                                 "rank": 17,
                                 "teamScore": 1902732,
                                 "score": 1902732
-                            },
-                            {
-                                "id": "500818022",
-                                "name": "선생님",
-                                "rank": 5,
-                                "teamScore": 1821402,
-                                "score": 1821402
                             },
                             {
                                 "id": "509380543",
@@ -140558,18 +140546,18 @@
                                 "score": 1916864
                             },
                             {
+                                "id": "500818022",
+                                "name": "선생님",
+                                "rank": 5,
+                                "teamScore": 1912541,
+                                "score": 1912541
+                            },
+                            {
                                 "id": "502910814",
                                 "name": "じあい",
                                 "rank": 17,
                                 "teamScore": 1902732,
                                 "score": 1902732
-                            },
-                            {
-                                "id": "500818022",
-                                "name": "선생님",
-                                "rank": 5,
-                                "teamScore": 1821402,
-                                "score": 1821402
                             },
                             {
                                 "id": "509380543",
@@ -141208,14 +141196,14 @@
                                 "p510722": 81,
                                 "p516211": 62,
                                 "p511525": 59,
-                                "p511527": 56,
+                                "p511527": 55,
                                 "p510733": 53,
                                 "p510727": 51,
                                 "p510742": 43,
                                 "p516213": 34,
                                 "p510726": 30,
                                 "p510729": 27,
-                                "p511531": 24,
+                                "p511531": 25,
                                 "p510721": 18,
                                 "p510730": 16,
                                 "p511532": 8,
@@ -141261,14 +141249,14 @@
                                 "p511521": 92,
                                 "p510723": 85,
                                 "p510722": 81,
-                                "p511527": 52,
+                                "p511527": 51,
                                 "p510727": 50,
                                 "p510742": 35,
                                 "p511525": 35,
                                 "p510733": 34,
+                                "p511531": 23,
                                 "p510726": 23,
                                 "p510729": 22,
-                                "p511531": 22,
                                 "p516213": 18,
                                 "p510721": 18,
                                 "p516211": 9,
@@ -141299,11 +141287,11 @@
                                 "d214038": 92,
                                 "d214067": 89,
                                 "d214030": 81,
-                                "d214039": 61,
-                                "d214051": 52,
-                                "d214005": 32,
+                                "d214039": 60,
+                                "d214051": 53,
+                                "d214005": 31,
                                 "d214020": 22,
-                                "d214010": 16,
+                                "d214010": 17,
                                 "d214007": 11,
                                 "d214003": 3,
                                 "d214049": 1
@@ -141311,17 +141299,17 @@
                             "main": {
                                 "d214066": 92,
                                 "d214038": 92,
-                                "d214039": 61,
-                                "d214067": 29,
+                                "d214039": 60,
+                                "d214067": 30,
                                 "d214010": 2
                             },
                             "support": {
                                 "d214030": 81,
-                                "d214067": 60,
-                                "d214051": 52,
-                                "d214005": 32,
+                                "d214067": 59,
+                                "d214051": 53,
+                                "d214005": 31,
                                 "d214020": 22,
-                                "d214010": 14,
+                                "d214010": 15,
                                 "d214007": 11,
                                 "d214003": 3,
                                 "d214049": 1
@@ -143450,18 +143438,18 @@
                                 "score": 1916864
                             },
                             {
+                                "id": "500818022",
+                                "name": "선생님",
+                                "rank": 5,
+                                "teamScore": 1912541,
+                                "score": 1912541
+                            },
+                            {
                                 "id": "502910814",
                                 "name": "じあい",
                                 "rank": 17,
                                 "teamScore": 1902732,
                                 "score": 1902732
-                            },
-                            {
-                                "id": "500818022",
-                                "name": "선생님",
-                                "rank": 5,
-                                "teamScore": 1821402,
-                                "score": 1821402
                             },
                             {
                                 "id": "509380543",
@@ -144121,14 +144109,14 @@
                                 "p510722": 84,
                                 "p516211": 65,
                                 "p511525": 61,
-                                "p511527": 58,
+                                "p511527": 57,
                                 "p510733": 55,
                                 "p510727": 53,
                                 "p510742": 43,
                                 "p516213": 34,
                                 "p510726": 30,
                                 "p510729": 27,
-                                "p511531": 24,
+                                "p511531": 25,
                                 "p510730": 19,
                                 "p510721": 19,
                                 "p510741": 8,
@@ -144174,14 +144162,14 @@
                                 "p511521": 95,
                                 "p510723": 87,
                                 "p510722": 84,
-                                "p511527": 53,
+                                "p511527": 52,
                                 "p510727": 52,
                                 "p511525": 36,
                                 "p510733": 36,
                                 "p510742": 35,
+                                "p511531": 23,
                                 "p510726": 23,
                                 "p510729": 22,
-                                "p511531": 22,
                                 "p510721": 19,
                                 "p516213": 18,
                                 "p516211": 10,
@@ -144212,11 +144200,11 @@
                                 "d214038": 95,
                                 "d214067": 92,
                                 "d214030": 84,
-                                "d214039": 63,
-                                "d214051": 53,
-                                "d214005": 33,
+                                "d214039": 62,
+                                "d214051": 54,
+                                "d214005": 32,
                                 "d214020": 23,
-                                "d214010": 16,
+                                "d214010": 17,
                                 "d214007": 12,
                                 "d214003": 3,
                                 "d214049": 1
@@ -144224,17 +144212,17 @@
                             "main": {
                                 "d214066": 95,
                                 "d214038": 95,
-                                "d214039": 63,
-                                "d214067": 30,
+                                "d214039": 62,
+                                "d214067": 31,
                                 "d214010": 2
                             },
                             "support": {
                                 "d214030": 84,
-                                "d214067": 62,
-                                "d214051": 53,
-                                "d214005": 33,
+                                "d214067": 61,
+                                "d214051": 54,
+                                "d214005": 32,
                                 "d214020": 23,
-                                "d214010": 14,
+                                "d214010": 15,
                                 "d214007": 12,
                                 "d214003": 3,
                                 "d214049": 1
@@ -195801,7 +195789,7 @@
             }
         },
         "cn": {
-            "LastRefreshTime": "1796327445",
+            "LastRefreshTime": "1796328045",
             "Rank": [
                 {
                     "Id": "100861159",
@@ -199981,7 +199969,7 @@
                         },
                         {
                             "Id": 112145,
-                            "AffinityLV": 38
+                            "AffinityLV": 39
                         }
                     ]
                 },
@@ -227606,7 +227594,7 @@
                     ]
                 }
             ],
-            "Total": 9973,
+            "Total": 9977,
             "UsageByFloor": {
                 "30": [
                     {
@@ -247390,11 +247378,308 @@
                     ]
                 },
                 {
+                    "Id": "500818022",
+                    "NickName": "선생님 (KR)",
+                    "HeadIcon": 11205,
+                    "Score": 2823272,
+                    "Rank": 14,
+                    "TitlePrefix": 41,
+                    "TitleSuffix": 48,
+                    "Teams": [
+                        {
+                            "BuildScore": 9990,
+                            "Chars": [
+                                {
+                                    "Id": 156,
+                                    "Level": 90
+                                },
+                                {
+                                    "Id": 159,
+                                    "Level": 90
+                                },
+                                {
+                                    "Id": 149,
+                                    "Level": 90
+                                }
+                            ],
+                            "LevelScore": 910731,
+                            "LevelId": 31,
+                            "Discs": [
+                                214037,
+                                214068,
+                                214023,
+                                214033,
+                                214069,
+                                214036
+                            ],
+                            "Potentials": [
+                                {
+                                    "PotentialId": 515602,
+                                    "Level": 1
+                                },
+                                {
+                                    "PotentialId": 515601,
+                                    "Level": 1
+                                },
+                                {
+                                    "PotentialId": 515613,
+                                    "Level": 6
+                                },
+                                {
+                                    "PotentialId": 515610,
+                                    "Level": 6
+                                },
+                                {
+                                    "PotentialId": 515606,
+                                    "Level": 6
+                                },
+                                {
+                                    "PotentialId": 515612,
+                                    "Level": 6
+                                },
+                                {
+                                    "PotentialId": 515643,
+                                    "Level": 6
+                                },
+                                {
+                                    "PotentialId": 515611,
+                                    "Level": 1
+                                },
+                                {
+                                    "PotentialId": 515921,
+                                    "Level": 1
+                                },
+                                {
+                                    "PotentialId": 515924,
+                                    "Level": 1
+                                },
+                                {
+                                    "PotentialId": 515942,
+                                    "Level": 5
+                                },
+                                {
+                                    "PotentialId": 515933,
+                                    "Level": 6
+                                },
+                                {
+                                    "PotentialId": 515929,
+                                    "Level": 6
+                                },
+                                {
+                                    "PotentialId": 515926,
+                                    "Level": 6
+                                },
+                                {
+                                    "PotentialId": 514923,
+                                    "Level": 1
+                                },
+                                {
+                                    "PotentialId": 514922,
+                                    "Level": 1
+                                },
+                                {
+                                    "PotentialId": 514931,
+                                    "Level": 6
+                                },
+                                {
+                                    "PotentialId": 514932,
+                                    "Level": 6
+                                },
+                                {
+                                    "PotentialId": 514933,
+                                    "Level": 6
+                                },
+                                {
+                                    "PotentialId": 514930,
+                                    "Level": 1
+                                }
+                            ],
+                            "Notes": [
+                                {
+                                    "Tid": 90012,
+                                    "Qty": 15
+                                },
+                                {
+                                    "Tid": 90021,
+                                    "Qty": 67
+                                },
+                                {
+                                    "Tid": 90016,
+                                    "Qty": 55
+                                },
+                                {
+                                    "Tid": 90017,
+                                    "Qty": 15
+                                },
+                                {
+                                    "Tid": 90011,
+                                    "Qty": 30
+                                },
+                                {
+                                    "Tid": 90013,
+                                    "Qty": 16
+                                }
+                            ],
+                            "ActiveSecondaryIds": [
+                                4037104,
+                                4037201,
+                                4068104,
+                                4068201,
+                                4023101,
+                                4023202
+                            ],
+                            "RecordRank": "34",
+                            "BuildCode": "AAAAnAAAAJ8AAACVwYAHbAaRgABsKGAAOwwA"
+                        },
+                        {
+                            "BuildScore": 11610,
+                            "Chars": [
+                                {
+                                    "Id": 162,
+                                    "Level": 90
+                                },
+                                {
+                                    "Id": 107,
+                                    "Level": 90
+                                },
+                                {
+                                    "Id": 115,
+                                    "Level": 90
+                                }
+                            ],
+                            "LevelScore": 1912541,
+                            "LevelId": 30,
+                            "Discs": [
+                                214066,
+                                214038,
+                                214067,
+                                214030,
+                                214010,
+                                214051
+                            ],
+                            "Potentials": [
+                                {
+                                    "PotentialId": 516201,
+                                    "Level": 1
+                                },
+                                {
+                                    "PotentialId": 516202,
+                                    "Level": 1
+                                },
+                                {
+                                    "PotentialId": 516205,
+                                    "Level": 6
+                                },
+                                {
+                                    "PotentialId": 516212,
+                                    "Level": 6
+                                },
+                                {
+                                    "PotentialId": 516243,
+                                    "Level": 6
+                                },
+                                {
+                                    "PotentialId": 516207,
+                                    "Level": 6
+                                },
+                                {
+                                    "PotentialId": 516241,
+                                    "Level": 6
+                                },
+                                {
+                                    "PotentialId": 516206,
+                                    "Level": 6
+                                },
+                                {
+                                    "PotentialId": 510722,
+                                    "Level": 1
+                                },
+                                {
+                                    "PotentialId": 510723,
+                                    "Level": 1
+                                },
+                                {
+                                    "PotentialId": 510725,
+                                    "Level": 6
+                                },
+                                {
+                                    "PotentialId": 510742,
+                                    "Level": 2
+                                },
+                                {
+                                    "PotentialId": 510733,
+                                    "Level": 1
+                                },
+                                {
+                                    "PotentialId": 511522,
+                                    "Level": 1
+                                },
+                                {
+                                    "PotentialId": 511521,
+                                    "Level": 1
+                                },
+                                {
+                                    "PotentialId": 511533,
+                                    "Level": 6
+                                },
+                                {
+                                    "PotentialId": 511526,
+                                    "Level": 6
+                                },
+                                {
+                                    "PotentialId": 511531,
+                                    "Level": 1
+                                }
+                            ],
+                            "Notes": [
+                                {
+                                    "Tid": 90012,
+                                    "Qty": 60
+                                },
+                                {
+                                    "Tid": 90022,
+                                    "Qty": 70
+                                },
+                                {
+                                    "Tid": 90016,
+                                    "Qty": 72
+                                },
+                                {
+                                    "Tid": 90014,
+                                    "Qty": 60
+                                }
+                            ],
+                            "ActiveSecondaryIds": [
+                                4066105,
+                                4066204,
+                                4038105,
+                                4038204,
+                                4067104,
+                                4067204
+                            ],
+                            "RecordRank": "38",
+                            "BuildCode": "AAAAogAAAGsAAABzzbAAYYZsAAACEMGABAwA"
+                        }
+                    ],
+                    "Honors": [
+                        {
+                            "Id": 112162,
+                            "AffinityLV": 46
+                        },
+                        {
+                            "Id": 114005
+                        },
+                        {
+                            "Id": 117001
+                        }
+                    ]
+                },
+                {
                     "Id": "904798180",
                     "NickName": "pLX (TW)",
                     "HeadIcon": 15603,
                     "Score": 2773139,
-                    "Rank": 14,
+                    "Rank": 15,
                     "TitlePrefix": 55,
                     "TitleSuffix": 32,
                     "Teams": [
@@ -247713,7 +247998,7 @@
                     "NickName": "白兎 (JP)",
                     "HeadIcon": 15601,
                     "Score": 2766531,
-                    "Rank": 15,
+                    "Rank": 16,
                     "TitlePrefix": 43,
                     "TitleSuffix": 44,
                     "Teams": [
@@ -248014,315 +248299,6 @@
                         },
                         {
                             "Id": 116008
-                        }
-                    ]
-                },
-                {
-                    "Id": "500818022",
-                    "NickName": "선생님 (KR)",
-                    "HeadIcon": 11205,
-                    "Score": 2732133,
-                    "Rank": 16,
-                    "TitlePrefix": 41,
-                    "TitleSuffix": 48,
-                    "Teams": [
-                        {
-                            "BuildScore": 9990,
-                            "Chars": [
-                                {
-                                    "Id": 156,
-                                    "Level": 90
-                                },
-                                {
-                                    "Id": 159,
-                                    "Level": 90
-                                },
-                                {
-                                    "Id": 149,
-                                    "Level": 90
-                                }
-                            ],
-                            "LevelScore": 910731,
-                            "LevelId": 31,
-                            "Discs": [
-                                214037,
-                                214068,
-                                214023,
-                                214033,
-                                214069,
-                                214036
-                            ],
-                            "Potentials": [
-                                {
-                                    "PotentialId": 515602,
-                                    "Level": 1
-                                },
-                                {
-                                    "PotentialId": 515601,
-                                    "Level": 1
-                                },
-                                {
-                                    "PotentialId": 515613,
-                                    "Level": 6
-                                },
-                                {
-                                    "PotentialId": 515610,
-                                    "Level": 6
-                                },
-                                {
-                                    "PotentialId": 515606,
-                                    "Level": 6
-                                },
-                                {
-                                    "PotentialId": 515612,
-                                    "Level": 6
-                                },
-                                {
-                                    "PotentialId": 515643,
-                                    "Level": 6
-                                },
-                                {
-                                    "PotentialId": 515611,
-                                    "Level": 1
-                                },
-                                {
-                                    "PotentialId": 515921,
-                                    "Level": 1
-                                },
-                                {
-                                    "PotentialId": 515924,
-                                    "Level": 1
-                                },
-                                {
-                                    "PotentialId": 515942,
-                                    "Level": 5
-                                },
-                                {
-                                    "PotentialId": 515933,
-                                    "Level": 6
-                                },
-                                {
-                                    "PotentialId": 515929,
-                                    "Level": 6
-                                },
-                                {
-                                    "PotentialId": 515926,
-                                    "Level": 6
-                                },
-                                {
-                                    "PotentialId": 514923,
-                                    "Level": 1
-                                },
-                                {
-                                    "PotentialId": 514922,
-                                    "Level": 1
-                                },
-                                {
-                                    "PotentialId": 514931,
-                                    "Level": 6
-                                },
-                                {
-                                    "PotentialId": 514932,
-                                    "Level": 6
-                                },
-                                {
-                                    "PotentialId": 514933,
-                                    "Level": 6
-                                },
-                                {
-                                    "PotentialId": 514930,
-                                    "Level": 1
-                                }
-                            ],
-                            "Notes": [
-                                {
-                                    "Tid": 90012,
-                                    "Qty": 15
-                                },
-                                {
-                                    "Tid": 90021,
-                                    "Qty": 67
-                                },
-                                {
-                                    "Tid": 90016,
-                                    "Qty": 55
-                                },
-                                {
-                                    "Tid": 90017,
-                                    "Qty": 15
-                                },
-                                {
-                                    "Tid": 90011,
-                                    "Qty": 30
-                                },
-                                {
-                                    "Tid": 90013,
-                                    "Qty": 16
-                                }
-                            ],
-                            "ActiveSecondaryIds": [
-                                4037104,
-                                4037201,
-                                4068104,
-                                4068201,
-                                4023101,
-                                4023202
-                            ],
-                            "RecordRank": "34",
-                            "BuildCode": "AAAAnAAAAJ8AAACVwYAHbAaRgABsKGAAOwwA"
-                        },
-                        {
-                            "BuildScore": 11220,
-                            "Chars": [
-                                {
-                                    "Id": 162,
-                                    "Level": 90
-                                },
-                                {
-                                    "Id": 107,
-                                    "Level": 90
-                                },
-                                {
-                                    "Id": 115,
-                                    "Level": 90
-                                }
-                            ],
-                            "LevelScore": 1821402,
-                            "LevelId": 30,
-                            "Discs": [
-                                214039,
-                                214038,
-                                214066,
-                                214030,
-                                214067,
-                                214005
-                            ],
-                            "Potentials": [
-                                {
-                                    "PotentialId": 516201,
-                                    "Level": 1
-                                },
-                                {
-                                    "PotentialId": 516202,
-                                    "Level": 1
-                                },
-                                {
-                                    "PotentialId": 516212,
-                                    "Level": 6
-                                },
-                                {
-                                    "PotentialId": 516207,
-                                    "Level": 6
-                                },
-                                {
-                                    "PotentialId": 516206,
-                                    "Level": 6
-                                },
-                                {
-                                    "PotentialId": 516205,
-                                    "Level": 6
-                                },
-                                {
-                                    "PotentialId": 516241,
-                                    "Level": 6
-                                },
-                                {
-                                    "PotentialId": 516243,
-                                    "Level": 6
-                                },
-                                {
-                                    "PotentialId": 510722,
-                                    "Level": 1
-                                },
-                                {
-                                    "PotentialId": 510723,
-                                    "Level": 1
-                                },
-                                {
-                                    "PotentialId": 510733,
-                                    "Level": 1
-                                },
-                                {
-                                    "PotentialId": 510742,
-                                    "Level": 1
-                                },
-                                {
-                                    "PotentialId": 510725,
-                                    "Level": 6
-                                },
-                                {
-                                    "PotentialId": 511521,
-                                    "Level": 1
-                                },
-                                {
-                                    "PotentialId": 511522,
-                                    "Level": 1
-                                },
-                                {
-                                    "PotentialId": 511533,
-                                    "Level": 6
-                                },
-                                {
-                                    "PotentialId": 511526,
-                                    "Level": 6
-                                },
-                                {
-                                    "PotentialId": 511527,
-                                    "Level": 1
-                                }
-                            ],
-                            "Notes": [
-                                {
-                                    "Tid": 90022,
-                                    "Qty": 70
-                                },
-                                {
-                                    "Tid": 90012,
-                                    "Qty": 60
-                                },
-                                {
-                                    "Tid": 90016,
-                                    "Qty": 90
-                                },
-                                {
-                                    "Tid": 90017,
-                                    "Qty": 15
-                                },
-                                {
-                                    "Tid": 90015,
-                                    "Qty": 15
-                                },
-                                {
-                                    "Tid": 90014,
-                                    "Qty": 3
-                                },
-                                {
-                                    "Tid": 90013,
-                                    "Qty": 3
-                                }
-                            ],
-                            "ActiveSecondaryIds": [
-                                4039105,
-                                4039201,
-                                4038105,
-                                4038204,
-                                4066105,
-                                4066204
-                            ],
-                            "RecordRank": "37",
-                            "BuildCode": "AAAAogAAAGsAAABzzbAAYYZsAAACCMGIAAwA"
-                        }
-                    ],
-                    "Honors": [
-                        {
-                            "Id": 112162,
-                            "AffinityLV": 46
-                        },
-                        {
-                            "Id": 114005
-                        },
-                        {
-                            "Id": 117001
                         }
                     ]
                 },
@@ -264715,7 +264691,7 @@
                         },
                         {
                             "Id": 112145,
-                            "AffinityLV": 38
+                            "AffinityLV": 39
                         }
                     ]
                 },
@@ -403939,8 +403915,8 @@
                     ]
                 }
             ],
-            "Total": 30677,
-            "LastRefreshTime": "1796328041",
+            "Total": 30684,
+            "LastRefreshTime": "1796328160",
             "UsageByFloor": {
                 "30": [
                     {
@@ -403994,13 +403970,13 @@
                                 "rank": 12
                             },
                             {
-                                "id": "300952297",
-                                "name": "白兎 (JP)",
-                                "rank": 15
-                            },
-                            {
                                 "id": "500818022",
                                 "name": "선생님 (KR)",
+                                "rank": 14
+                            },
+                            {
+                                "id": "300952297",
+                                "name": "白兎 (JP)",
                                 "rank": 16
                             },
                             {
@@ -406147,13 +406123,13 @@
                                 "rank": 12
                             },
                             {
-                                "id": "300952297",
-                                "name": "白兎 (JP)",
-                                "rank": 15
-                            },
-                            {
                                 "id": "500818022",
                                 "name": "선생님 (KR)",
+                                "rank": 14
+                            },
+                            {
+                                "id": "300952297",
+                                "name": "白兎 (JP)",
                                 "rank": 16
                             },
                             {
@@ -408280,13 +408256,13 @@
                                 "rank": 12
                             },
                             {
-                                "id": "300952297",
-                                "name": "白兎 (JP)",
-                                "rank": 15
-                            },
-                            {
                                 "id": "500818022",
                                 "name": "선생님 (KR)",
+                                "rank": 14
+                            },
+                            {
+                                "id": "300952297",
+                                "name": "白兎 (JP)",
                                 "rank": 16
                             },
                             {
@@ -410355,7 +410331,7 @@
                             {
                                 "id": "904798180",
                                 "name": "pLX (TW)",
-                                "rank": 14
+                                "rank": 15
                             },
                             {
                                 "id": "700344393",
@@ -410623,7 +410599,7 @@
                             {
                                 "id": "904798180",
                                 "name": "pLX (TW)",
-                                "rank": 14
+                                "rank": 15
                             },
                             {
                                 "id": "700344393",
@@ -410841,7 +410817,7 @@
                             {
                                 "id": "904798180",
                                 "name": "pLX (TW)",
-                                "rank": 14
+                                "rank": 15
                             },
                             {
                                 "id": "700344393",
@@ -411620,18 +411596,18 @@
                                 "rank": 12
                             },
                             {
+                                "id": "500818022",
+                                "name": "선생님 (KR)",
+                                "rank": 14
+                            },
+                            {
                                 "id": "904798180",
                                 "name": "pLX (TW)",
-                                "rank": 14
+                                "rank": 15
                             },
                             {
                                 "id": "300952297",
                                 "name": "白兎 (JP)",
-                                "rank": 15
-                            },
-                            {
-                                "id": "500818022",
-                                "name": "선생님 (KR)",
                                 "rank": 16
                             },
                             {
@@ -413658,18 +413634,18 @@
                                 "rank": 11
                             },
                             {
+                                "id": "500818022",
+                                "name": "선생님 (KR)",
+                                "rank": 14
+                            },
+                            {
                                 "id": "904798180",
                                 "name": "pLX (TW)",
-                                "rank": 14
+                                "rank": 15
                             },
                             {
                                 "id": "300952297",
                                 "name": "白兎 (JP)",
-                                "rank": 15
-                            },
-                            {
-                                "id": "500818022",
-                                "name": "선생님 (KR)",
                                 "rank": 16
                             },
                             {
@@ -415548,12 +415524,12 @@
                             {
                                 "id": "904798180",
                                 "name": "pLX (TW)",
-                                "rank": 14
+                                "rank": 15
                             },
                             {
                                 "id": "300952297",
                                 "name": "白兎 (JP)",
-                                "rank": 15
+                                "rank": 16
                             },
                             {
                                 "id": "301318326",
@@ -417041,7 +417017,7 @@
                             {
                                 "id": "500818022",
                                 "name": "선생님 (KR)",
-                                "rank": 16
+                                "rank": 14
                             },
                             {
                                 "id": "300971420",
@@ -419287,13 +419263,13 @@
                                 "rank": 13
                             },
                             {
-                                "id": "300952297",
-                                "name": "白兎 (JP)",
-                                "rank": 15
-                            },
-                            {
                                 "id": "500818022",
                                 "name": "선생님 (KR)",
+                                "rank": 14
+                            },
+                            {
+                                "id": "300952297",
+                                "name": "白兎 (JP)",
                                 "rank": 16
                             },
                             {
@@ -421670,13 +421646,13 @@
                                 "rank": 13
                             },
                             {
-                                "id": "300952297",
-                                "name": "白兎 (JP)",
-                                "rank": 15
-                            },
-                            {
                                 "id": "500818022",
                                 "name": "선생님 (KR)",
+                                "rank": 14
+                            },
+                            {
+                                "id": "300952297",
+                                "name": "白兎 (JP)",
                                 "rank": 16
                             },
                             {
@@ -424008,13 +423984,13 @@
                                 "rank": 13
                             },
                             {
-                                "id": "300952297",
-                                "name": "白兎 (JP)",
-                                "rank": 15
-                            },
-                            {
                                 "id": "500818022",
                                 "name": "선생님 (KR)",
+                                "rank": 14
+                            },
+                            {
+                                "id": "300952297",
+                                "name": "白兎 (JP)",
                                 "rank": 16
                             },
                             {
@@ -426306,18 +426282,18 @@
                                 "rank": 12
                             },
                             {
+                                "id": "500818022",
+                                "name": "선생님 (KR)",
+                                "rank": 14
+                            },
+                            {
                                 "id": "904798180",
                                 "name": "pLX (TW)",
-                                "rank": 14
+                                "rank": 15
                             },
                             {
                                 "id": "300952297",
                                 "name": "白兎 (JP)",
-                                "rank": 15
-                            },
-                            {
-                                "id": "500818022",
-                                "name": "선생님 (KR)",
                                 "rank": 16
                             },
                             {
@@ -428344,18 +428320,18 @@
                                 "rank": 11
                             },
                             {
+                                "id": "500818022",
+                                "name": "선생님 (KR)",
+                                "rank": 14
+                            },
+                            {
                                 "id": "904798180",
                                 "name": "pLX (TW)",
-                                "rank": 14
+                                "rank": 15
                             },
                             {
                                 "id": "300952297",
                                 "name": "白兎 (JP)",
-                                "rank": 15
-                            },
-                            {
-                                "id": "500818022",
-                                "name": "선생님 (KR)",
                                 "rank": 16
                             },
                             {
@@ -430234,12 +430210,12 @@
                             {
                                 "id": "904798180",
                                 "name": "pLX (TW)",
-                                "rank": 14
+                                "rank": 15
                             },
                             {
                                 "id": "300952297",
                                 "name": "白兎 (JP)",
-                                "rank": 15
+                                "rank": 16
                             },
                             {
                                 "id": "301318326",
@@ -431727,7 +431703,7 @@
                             {
                                 "id": "500818022",
                                 "name": "선생님 (KR)",
-                                "rank": 16
+                                "rank": 14
                             },
                             {
                                 "id": "300971420",
@@ -432270,7 +432246,7 @@
                             {
                                 "id": "904798180",
                                 "name": "pLX (TW)",
-                                "rank": 14
+                                "rank": 15
                             },
                             {
                                 "id": "700344393",
@@ -432618,7 +432594,7 @@
                             {
                                 "id": "904798180",
                                 "name": "pLX (TW)",
-                                "rank": 14
+                                "rank": 15
                             },
                             {
                                 "id": "700344393",
@@ -432836,7 +432812,7 @@
                             {
                                 "id": "904798180",
                                 "name": "pLX (TW)",
-                                "rank": 14
+                                "rank": 15
                             },
                             {
                                 "id": "700344393",
@@ -434469,6 +434445,13 @@
                                 "score": 1916864
                             },
                             {
+                                "id": "500818022",
+                                "name": "선생님 (KR)",
+                                "rank": 14,
+                                "teamScore": 1912541,
+                                "score": 1912541
+                            },
+                            {
                                 "id": "502910814",
                                 "name": "じあい (KR)",
                                 "rank": 87,
@@ -434488,13 +434471,6 @@
                                 "rank": 2,
                                 "teamScore": 1841547,
                                 "score": 1841547
-                            },
-                            {
-                                "id": "500818022",
-                                "name": "선생님 (KR)",
-                                "rank": 16,
-                                "teamScore": 1821402,
-                                "score": 1821402
                             },
                             {
                                 "id": "509380543",
@@ -434611,7 +434587,7 @@
                             {
                                 "id": "300952297",
                                 "name": "白兎 (JP)",
-                                "rank": 15,
+                                "rank": 16,
                                 "teamScore": 1612310,
                                 "score": 1612310
                             },
@@ -437383,7 +437359,7 @@
                             {
                                 "id": "904798180",
                                 "name": "pLX (TW)",
-                                "rank": 14,
+                                "rank": 15,
                                 "teamScore": 1608361,
                                 "score": 1608361
                             },
@@ -438253,14 +438229,14 @@
                             {
                                 "id": "904798180",
                                 "name": "pLX (TW)",
-                                "rank": 14,
+                                "rank": 15,
                                 "teamScore": 1164778,
                                 "score": 1164778
                             },
                             {
                                 "id": "300952297",
                                 "name": "白兎 (JP)",
-                                "rank": 15,
+                                "rank": 16,
                                 "teamScore": 1154221,
                                 "score": 1154221
                             },
@@ -440136,7 +440112,7 @@
                             {
                                 "id": "500818022",
                                 "name": "선생님 (KR)",
-                                "rank": 16,
+                                "rank": 14,
                                 "teamScore": 910731,
                                 "score": 910731
                             },
@@ -442201,6 +442177,13 @@
                                 "score": 1916864
                             },
                             {
+                                "id": "500818022",
+                                "name": "선생님 (KR)",
+                                "rank": 14,
+                                "teamScore": 1912541,
+                                "score": 1912541
+                            },
+                            {
                                 "id": "502910814",
                                 "name": "じあい (KR)",
                                 "rank": 87,
@@ -442220,13 +442203,6 @@
                                 "rank": 2,
                                 "teamScore": 1841547,
                                 "score": 1841547
-                            },
-                            {
-                                "id": "500818022",
-                                "name": "선생님 (KR)",
-                                "rank": 16,
-                                "teamScore": 1821402,
-                                "score": 1821402
                             },
                             {
                                 "id": "509380543",
@@ -442350,7 +442326,7 @@
                             {
                                 "id": "300952297",
                                 "name": "白兎 (JP)",
-                                "rank": 15,
+                                "rank": 16,
                                 "teamScore": 1612310,
                                 "score": 1612310
                             },
@@ -445472,14 +445448,14 @@
                             {
                                 "id": "904798180",
                                 "name": "pLX (TW)",
-                                "rank": 14,
+                                "rank": 15,
                                 "teamScore": 1164778,
                                 "score": 1164778
                             },
                             {
                                 "id": "300952297",
                                 "name": "白兎 (JP)",
-                                "rank": 15,
+                                "rank": 16,
                                 "teamScore": 1154221,
                                 "score": 1154221
                             },
@@ -447355,7 +447331,7 @@
                             {
                                 "id": "500818022",
                                 "name": "선생님 (KR)",
-                                "rank": 16,
+                                "rank": 14,
                                 "teamScore": 910731,
                                 "score": 910731
                             },
@@ -447978,7 +447954,7 @@
                             {
                                 "id": "904798180",
                                 "name": "pLX (TW)",
-                                "rank": 14,
+                                "rank": 15,
                                 "teamScore": 1608361,
                                 "score": 1608361
                             },
@@ -449828,6 +449804,13 @@
                                 "score": 1916864
                             },
                             {
+                                "id": "500818022",
+                                "name": "선생님 (KR)",
+                                "rank": 14,
+                                "teamScore": 1912541,
+                                "score": 1912541
+                            },
+                            {
                                 "id": "502910814",
                                 "name": "じあい (KR)",
                                 "rank": 87,
@@ -449847,13 +449830,6 @@
                                 "rank": 2,
                                 "teamScore": 1841547,
                                 "score": 1841547
-                            },
-                            {
-                                "id": "500818022",
-                                "name": "선생님 (KR)",
-                                "rank": 16,
-                                "teamScore": 1821402,
-                                "score": 1821402
                             },
                             {
                                 "id": "509380543",
@@ -449970,7 +449946,7 @@
                             {
                                 "id": "300952297",
                                 "name": "白兎 (JP)",
-                                "rank": 15,
+                                "rank": 16,
                                 "teamScore": 1612310,
                                 "score": 1612310
                             },
@@ -452728,9 +452704,9 @@
                                 "p511525": 215,
                                 "p510727": 200,
                                 "p510742": 196,
-                                "p511527": 165,
                                 "p510733": 165,
-                                "p511531": 142,
+                                "p511527": 164,
+                                "p511531": 143,
                                 "p510726": 139,
                                 "p510730": 129,
                                 "p510721": 95,
@@ -452792,9 +452768,9 @@
                                 "p510723": 360,
                                 "p510727": 192,
                                 "p510742": 179,
-                                "p511527": 155,
+                                "p511527": 154,
                                 "p511525": 146,
-                                "p511531": 138,
+                                "p511531": 139,
                                 "p510733": 132,
                                 "p510726": 113,
                                 "p510721": 95,
@@ -452836,10 +452812,10 @@
                                 "d214038": 412,
                                 "d214067": 377,
                                 "d214030": 327,
-                                "d214039": 295,
-                                "d214051": 253,
-                                "d214005": 156,
-                                "d214010": 98,
+                                "d214039": 294,
+                                "d214051": 254,
+                                "d214005": 155,
+                                "d214010": 99,
                                 "d214007": 76,
                                 "d214020": 59,
                                 "d214003": 15,
@@ -452854,8 +452830,8 @@
                             "main": {
                                 "d214066": 416,
                                 "d214038": 412,
-                                "d214039": 283,
-                                "d214067": 105,
+                                "d214039": 282,
+                                "d214067": 106,
                                 "d214051": 17,
                                 "d214010": 13,
                                 "d214007": 1,
@@ -452863,10 +452839,10 @@
                             },
                             "support": {
                                 "d214030": 327,
-                                "d214067": 272,
-                                "d214051": 236,
-                                "d214005": 156,
-                                "d214010": 85,
+                                "d214067": 271,
+                                "d214051": 237,
+                                "d214005": 155,
+                                "d214010": 86,
                                 "d214007": 75,
                                 "d214020": 58,
                                 "d214003": 15,
@@ -453079,7 +453055,7 @@
                             {
                                 "id": "904798180",
                                 "name": "pLX (TW)",
-                                "rank": 14,
+                                "rank": 15,
                                 "teamScore": 1608361,
                                 "score": 1608361
                             },
@@ -455717,14 +455693,14 @@
                             {
                                 "id": "904798180",
                                 "name": "pLX (TW)",
-                                "rank": 14,
+                                "rank": 15,
                                 "teamScore": 1164778,
                                 "score": 1164778
                             },
                             {
                                 "id": "300952297",
                                 "name": "白兎 (JP)",
-                                "rank": 15,
+                                "rank": 16,
                                 "teamScore": 1154221,
                                 "score": 1154221
                             },
@@ -458056,7 +458032,7 @@
                             {
                                 "id": "500818022",
                                 "name": "선생님 (KR)",
-                                "rank": 16,
+                                "rank": 14,
                                 "teamScore": 910731,
                                 "score": 910731
                             },
@@ -461061,6 +461037,13 @@
                                 "score": 1916864
                             },
                             {
+                                "id": "500818022",
+                                "name": "선생님 (KR)",
+                                "rank": 14,
+                                "teamScore": 1912541,
+                                "score": 1912541
+                            },
+                            {
                                 "id": "502910814",
                                 "name": "じあい (KR)",
                                 "rank": 87,
@@ -461080,13 +461063,6 @@
                                 "rank": 2,
                                 "teamScore": 1841547,
                                 "score": 1841547
-                            },
-                            {
-                                "id": "500818022",
-                                "name": "선생님 (KR)",
-                                "rank": 16,
-                                "teamScore": 1821402,
-                                "score": 1821402
                             },
                             {
                                 "id": "509380543",
@@ -461210,7 +461186,7 @@
                             {
                                 "id": "300952297",
                                 "name": "白兎 (JP)",
-                                "rank": 15,
+                                "rank": 16,
                                 "teamScore": 1612310,
                                 "score": 1612310
                             },
@@ -464235,9 +464211,9 @@
                                 "p510727": 212,
                                 "p510742": 198,
                                 "p510733": 181,
-                                "p511527": 176,
+                                "p511527": 175,
                                 "p510726": 152,
-                                "p511531": 147,
+                                "p511531": 148,
                                 "p510730": 147,
                                 "p510721": 103,
                                 "p510729": 94,
@@ -464298,10 +464274,10 @@
                                 "p510723": 391,
                                 "p510727": 204,
                                 "p510742": 181,
-                                "p511527": 165,
+                                "p511527": 164,
                                 "p511525": 159,
                                 "p510733": 147,
-                                "p511531": 143,
+                                "p511531": 144,
                                 "p510726": 124,
                                 "p510721": 103,
                                 "p510730": 89,
@@ -464342,10 +464318,10 @@
                                 "d214038": 451,
                                 "d214067": 409,
                                 "d214030": 364,
-                                "d214039": 322,
-                                "d214051": 281,
-                                "d214005": 166,
-                                "d214010": 106,
+                                "d214039": 321,
+                                "d214051": 282,
+                                "d214005": 165,
+                                "d214010": 107,
                                 "d214007": 81,
                                 "d214020": 65,
                                 "d214003": 15,
@@ -464361,8 +464337,8 @@
                             "main": {
                                 "d214066": 455,
                                 "d214038": 451,
-                                "d214039": 309,
-                                "d214067": 118,
+                                "d214039": 308,
+                                "d214067": 119,
                                 "d214051": 17,
                                 "d214010": 13,
                                 "d214007": 1,
@@ -464370,10 +464346,10 @@
                             },
                             "support": {
                                 "d214030": 364,
-                                "d214067": 291,
-                                "d214051": 264,
-                                "d214005": 166,
-                                "d214010": 93,
+                                "d214067": 290,
+                                "d214051": 265,
+                                "d214005": 165,
+                                "d214010": 94,
                                 "d214007": 80,
                                 "d214020": 64,
                                 "d214003": 15,
@@ -464909,7 +464885,7 @@
                             {
                                 "id": "904798180",
                                 "name": "pLX (TW)",
-                                "rank": 14,
+                                "rank": 15,
                                 "teamScore": 1608361,
                                 "score": 1608361
                             },
@@ -465899,14 +465875,14 @@
                             {
                                 "id": "904798180",
                                 "name": "pLX (TW)",
-                                "rank": 14,
+                                "rank": 15,
                                 "teamScore": 1164778,
                                 "score": 1164778
                             },
                             {
                                 "id": "300952297",
                                 "name": "白兎 (JP)",
-                                "rank": 15,
+                                "rank": 16,
                                 "teamScore": 1154221,
                                 "score": 1154221
                             },
@@ -468238,7 +468214,7 @@
                             {
                                 "id": "500818022",
                                 "name": "선생님 (KR)",
-                                "rank": 16,
+                                "rank": 14,
                                 "teamScore": 910731,
                                 "score": 910731
                             },
