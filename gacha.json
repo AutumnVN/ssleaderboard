@@ -3,7 +3,7 @@
     "uid": "14291125765",
     "gameUid": "701427440",
     "gameName": "AutumnVN",
-    "updatedAt": "2026-12-01T20:00:44.639Z",
+    "updatedAt": "2026-12-04T09:00:45.291Z",
     "totals": {
         "pulls": 965,
         "items": 965,
@@ -18,8 +18,8 @@
             "Char": 95,
             "Disc": 870
         },
-        "banners": 74,
-        "activeBanners": 5,
+        "banners": 78,
+        "activeBanners": 7,
         "bannersWithHistory": 16,
         "sparks": 1,
         "sparkedBannerIds": [
@@ -37,6 +37,7 @@
                 10114,
                 10115,
                 10119,
+                10121,
                 10125,
                 10130,
                 10132,
@@ -60,6 +61,7 @@
                 10161,
                 10162,
                 11110,
+                11114,
                 11115,
                 11119,
                 11133,
@@ -115,6 +117,7 @@
                 20114,
                 20115,
                 20119,
+                20121,
                 20125,
                 20130,
                 20132,
@@ -138,6 +141,7 @@
                 20161,
                 20162,
                 21110,
+                21114,
                 21115,
                 21119,
                 21133,
@@ -2963,6 +2967,67 @@
                 "countedPulls": 0,
                 "historyItems": 0,
                 "bannerPulls": null,
+                "sparked": false
+            },
+            "history": []
+        },
+        {
+            "id": 10121,
+            "storageId": 1,
+            "storageKey": "CharacterUpCardPool",
+            "storageName": "Limited Trekker Banner",
+            "type": "character",
+            "name": "Upturned Lips in Rosy Glow",
+            "icon": "tab_gacha_10121_lang",
+            "image": "Cover_10121",
+            "startTime": "2026-12-04T12:00:00+08:00",
+            "endTime": "2026-12-22T10:59:59+08:00",
+            "active": true,
+            "rateUp5Star": [
+                {
+                    "id": 121,
+                    "name": "Kaede",
+                    "element": "Ignis"
+                }
+            ],
+            "rateUp4Star": [
+                {
+                    "id": 108,
+                    "name": "Kasimira",
+                    "element": "Ignis"
+                },
+                {
+                    "id": 112,
+                    "name": "Noya",
+                    "element": "Ventus"
+                }
+            ],
+            "stats": {
+                "pulls": 0,
+                "items": 0,
+                "rateUpItems": 0,
+                "rateUpSSR": 0,
+                "byRarity": {},
+                "byType": {},
+                "firstPullTime": null,
+                "lastPullTime": null
+            },
+            "pity": {
+                "totalTimes": 940,
+                "gachaTotalTimes": 0,
+                "daysCount": 0,
+                "aupMissTimes": 0,
+                "amissTimes": 0,
+                "aupGuaranteeTimes": 18,
+                "receivedFirstTenReward": false,
+                "receivedGuaranteeReward": false
+            },
+            "spark": {
+                "sparkable": true,
+                "threshold": 120,
+                "countedPulls": 0,
+                "historyItems": 0,
+                "bannerPulls": 0,
                 "sparked": false
             },
             "history": []
@@ -5857,7 +5922,7 @@
             "image": "Cover_10161",
             "startTime": "2026-11-13T12:00:00+08:00",
             "endTime": "2026-12-04T10:59:59+08:00",
-            "active": true,
+            "active": false,
             "rateUp5Star": [
                 {
                     "id": 161,
@@ -5894,22 +5959,13 @@
                 "firstPullTime": 1794564425,
                 "lastPullTime": 1794564673
             },
-            "pity": {
-                "totalTimes": 940,
-                "gachaTotalTimes": 43,
-                "daysCount": 0,
-                "aupMissTimes": 0,
-                "amissTimes": 0,
-                "aupGuaranteeTimes": 18,
-                "receivedFirstTenReward": true,
-                "receivedGuaranteeReward": false
-            },
+            "pity": null,
             "spark": {
                 "sparkable": true,
                 "threshold": 120,
                 "countedPulls": 43,
                 "historyItems": 43,
-                "bannerPulls": 43,
+                "bannerPulls": null,
                 "sparked": false
             },
             "history": [
@@ -7684,6 +7740,67 @@
                 "countedPulls": 0,
                 "historyItems": 0,
                 "bannerPulls": null,
+                "sparked": false
+            },
+            "history": []
+        },
+        {
+            "id": 11114,
+            "storageId": 1,
+            "storageKey": "CharacterUpCardPool",
+            "storageName": "Limited Trekker Banner",
+            "type": "character",
+            "name": "Sniper of the Meowverse",
+            "icon": "tab_gacha_11114_lang",
+            "image": "Cover_11114",
+            "startTime": "2026-12-04T12:00:00+08:00",
+            "endTime": "2026-12-18T10:59:59+08:00",
+            "active": true,
+            "rateUp5Star": [
+                {
+                    "id": 114,
+                    "name": "Chaton",
+                    "element": "Ignis"
+                }
+            ],
+            "rateUp4Star": [
+                {
+                    "id": 126,
+                    "name": "Flora",
+                    "element": "Ignis"
+                },
+                {
+                    "id": 113,
+                    "name": "Shimiao",
+                    "element": "Aqua"
+                }
+            ],
+            "stats": {
+                "pulls": 0,
+                "items": 0,
+                "rateUpItems": 0,
+                "rateUpSSR": 0,
+                "byRarity": {},
+                "byType": {},
+                "firstPullTime": null,
+                "lastPullTime": null
+            },
+            "pity": {
+                "totalTimes": 940,
+                "gachaTotalTimes": 0,
+                "daysCount": 0,
+                "aupMissTimes": 0,
+                "amissTimes": 0,
+                "aupGuaranteeTimes": 18,
+                "receivedFirstTenReward": false,
+                "receivedGuaranteeReward": false
+            },
+            "spark": {
+                "sparkable": true,
+                "threshold": 120,
+                "countedPulls": 0,
+                "historyItems": 0,
+                "bannerPulls": 0,
                 "sparked": false
             },
             "history": []
@@ -10550,6 +10667,67 @@
             "history": []
         },
         {
+            "id": 20121,
+            "storageId": 3,
+            "storageKey": "DiscUpCardPool",
+            "storageName": "Limited Disc Banner",
+            "type": "disc",
+            "name": "This Is ... My One and Only Treasure",
+            "icon": "tab_gacha_20121_lang",
+            "image": "Cover_20121",
+            "startTime": "2026-12-04T12:00:00+08:00",
+            "endTime": "2026-12-22T10:59:59+08:00",
+            "active": true,
+            "rateUp5Star": [
+                {
+                    "id": 214070,
+                    "name": "Labor of Love",
+                    "element": "Ignis"
+                }
+            ],
+            "rateUp4Star": [
+                {
+                    "id": 213004,
+                    "name": "Twin Moon Mischief",
+                    "element": "Ignis"
+                },
+                {
+                    "id": 213015,
+                    "name": "Unknown Fragrance",
+                    "element": "Ventus"
+                }
+            ],
+            "stats": {
+                "pulls": 0,
+                "items": 0,
+                "rateUpItems": 0,
+                "rateUpSSR": 0,
+                "byRarity": {},
+                "byType": {},
+                "firstPullTime": null,
+                "lastPullTime": null
+            },
+            "pity": {
+                "totalTimes": 177,
+                "gachaTotalTimes": 0,
+                "daysCount": 0,
+                "aupMissTimes": 51,
+                "amissTimes": 51,
+                "aupGuaranteeTimes": 2,
+                "receivedFirstTenReward": false,
+                "receivedGuaranteeReward": false
+            },
+            "spark": {
+                "sparkable": false,
+                "threshold": 120,
+                "countedPulls": 0,
+                "historyItems": 0,
+                "bannerPulls": 0,
+                "sparked": false
+            },
+            "history": []
+        },
+        {
             "id": 20125,
             "storageId": 3,
             "storageKey": "DiscUpCardPool",
@@ -11937,7 +12115,7 @@
             "image": "Cover_20161",
             "startTime": "2026-11-13T12:00:00+08:00",
             "endTime": "2026-12-04T10:59:59+08:00",
-            "active": true,
+            "active": false,
             "rateUp5Star": [
                 {
                     "id": 214068,
@@ -11967,22 +12145,13 @@
                 "firstPullTime": null,
                 "lastPullTime": null
             },
-            "pity": {
-                "totalTimes": 177,
-                "gachaTotalTimes": 0,
-                "daysCount": 0,
-                "aupMissTimes": 51,
-                "amissTimes": 51,
-                "aupGuaranteeTimes": 2,
-                "receivedFirstTenReward": false,
-                "receivedGuaranteeReward": false
-            },
+            "pity": null,
             "spark": {
                 "sparkable": false,
                 "threshold": 120,
                 "countedPulls": 0,
                 "historyItems": 0,
-                "bannerPulls": 0,
+                "bannerPulls": null,
                 "sparked": false
             },
             "history": []
@@ -12323,6 +12492,67 @@
                 "countedPulls": 0,
                 "historyItems": 0,
                 "bannerPulls": null,
+                "sparked": false
+            },
+            "history": []
+        },
+        {
+            "id": 21114,
+            "storageId": 3,
+            "storageKey": "DiscUpCardPool",
+            "storageName": "Limited Disc Banner",
+            "type": "disc",
+            "name": "Your Heart in Meow Sights",
+            "icon": "tab_gacha_21114_lang",
+            "image": "Cover_21114",
+            "startTime": "2026-12-04T12:00:00+08:00",
+            "endTime": "2026-12-18T10:59:59+08:00",
+            "active": true,
+            "rateUp5Star": [
+                {
+                    "id": 214029,
+                    "name": "The Cat's Treasure",
+                    "element": "Ignis"
+                }
+            ],
+            "rateUp4Star": [
+                {
+                    "id": 213016,
+                    "name": "Cage of Roses",
+                    "element": "Ignis"
+                },
+                {
+                    "id": 213010,
+                    "name": "Steam Syndrome",
+                    "element": "Aqua"
+                }
+            ],
+            "stats": {
+                "pulls": 0,
+                "items": 0,
+                "rateUpItems": 0,
+                "rateUpSSR": 0,
+                "byRarity": {},
+                "byType": {},
+                "firstPullTime": null,
+                "lastPullTime": null
+            },
+            "pity": {
+                "totalTimes": 177,
+                "gachaTotalTimes": 0,
+                "daysCount": 0,
+                "aupMissTimes": 51,
+                "amissTimes": 51,
+                "aupGuaranteeTimes": 2,
+                "receivedFirstTenReward": false,
+                "receivedGuaranteeReward": false
+            },
+            "spark": {
+                "sparkable": false,
+                "threshold": 120,
+                "countedPulls": 0,
+                "historyItems": 0,
+                "bannerPulls": 0,
                 "sparked": false
             },
             "history": []
