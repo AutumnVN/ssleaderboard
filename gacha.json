@@ -3,27 +3,28 @@
     "uid": "14291125765",
     "gameUid": "701427440",
     "gameName": "AutumnVN",
-    "updatedAt": "2026-12-04T09:00:45.291Z",
+    "updatedAt": "2026-12-04T10:45:46.161Z",
     "totals": {
-        "pulls": 965,
-        "items": 965,
-        "rateUpItems": 41,
+        "pulls": 1107,
+        "items": 1107,
+        "rateUpItems": 48,
         "rateUpSSR": 9,
         "byRarity": {
-            "R": 816,
-            "SR": 127,
-            "SSR": 22
+            "R": 938,
+            "SR": 145,
+            "SSR": 24
         },
         "byType": {
-            "Char": 95,
-            "Disc": 870
+            "Char": 109,
+            "Disc": 998
         },
         "banners": 78,
         "activeBanners": 7,
-        "bannersWithHistory": 16,
-        "sparks": 1,
+        "bannersWithHistory": 17,
+        "sparks": 2,
         "sparkedBannerIds": [
-            10115
+            10115,
+            10121
         ]
     },
     "storages": [
@@ -71,18 +72,18 @@
                 11144,
                 11155
             ],
-            "pulls": 440,
-            "items": 440,
-            "rateUpItems": 33,
+            "pulls": 560,
+            "items": 560,
+            "rateUpItems": 40,
             "rateUpSSR": 8,
             "byRarity": {
-                "R": 368,
-                "SR": 59,
-                "SSR": 13
+                "R": 471,
+                "SR": 74,
+                "SSR": 15
             },
             "byType": {
-                "Char": 59,
-                "Disc": 381
+                "Char": 73,
+                "Disc": 487
             }
         },
         {
@@ -172,17 +173,17 @@
             "bannerIds": [
                 2
             ],
-            "pulls": 176,
-            "items": 176,
+            "pulls": 198,
+            "items": 198,
             "rateUpItems": 0,
             "rateUpSSR": 0,
             "byRarity": {
-                "R": 155,
-                "SR": 19,
+                "R": 174,
+                "SR": 22,
                 "SSR": 2
             },
             "byType": {
-                "Disc": 176
+                "Disc": 198
             }
         },
         {
@@ -3003,34 +3004,1777 @@
                 }
             ],
             "stats": {
-                "pulls": 0,
-                "items": 0,
-                "rateUpItems": 0,
+                "pulls": 120,
+                "items": 120,
+                "rateUpItems": 7,
                 "rateUpSSR": 0,
-                "byRarity": {},
-                "byType": {},
-                "firstPullTime": null,
-                "lastPullTime": null
+                "byRarity": {
+                    "R": 103,
+                    "SR": 15,
+                    "SSR": 2
+                },
+                "byType": {
+                    "Char": 14,
+                    "Disc": 106
+                },
+                "firstPullTime": 1796377136,
+                "lastPullTime": 1796377743
             },
             "pity": {
-                "totalTimes": 940,
-                "gachaTotalTimes": 0,
-                "daysCount": 0,
-                "aupMissTimes": 0,
-                "amissTimes": 0,
+                "totalTimes": 1060,
+                "gachaTotalTimes": 120,
+                "daysCount": 120,
+                "aupMissTimes": 120,
+                "amissTimes": 38,
                 "aupGuaranteeTimes": 18,
-                "receivedFirstTenReward": false,
-                "receivedGuaranteeReward": false
+                "receivedFirstTenReward": true,
+                "receivedGuaranteeReward": true
             },
             "spark": {
                 "sparkable": true,
                 "threshold": 120,
-                "countedPulls": 0,
-                "historyItems": 0,
-                "bannerPulls": 0,
-                "sparked": false
+                "countedPulls": 120,
+                "historyItems": 120,
+                "bannerPulls": 120,
+                "sparked": true
             },
-            "history": []
+            "history": [
+                {
+                    "time": 1796377743,
+                    "timeISO": "2026-12-04T09:49:03.000Z",
+                    "ids": [
+                        212005
+                    ],
+                    "items": [
+                        {
+                            "id": 212005,
+                            "name": "Flare Frenzy",
+                            "type": "Disc",
+                            "rarity": "R"
+                        }
+                    ]
+                },
+                {
+                    "time": 1796377738,
+                    "timeISO": "2026-12-04T09:48:58.000Z",
+                    "ids": [
+                        212006
+                    ],
+                    "items": [
+                        {
+                            "id": 212006,
+                            "name": "Auspicious Glow",
+                            "type": "Disc",
+                            "rarity": "R"
+                        }
+                    ]
+                },
+                {
+                    "time": 1796377735,
+                    "timeISO": "2026-12-04T09:48:55.000Z",
+                    "ids": [
+                        211003
+                    ],
+                    "items": [
+                        {
+                            "id": 211003,
+                            "name": "Indigo Sunset",
+                            "type": "Disc",
+                            "rarity": "R"
+                        }
+                    ]
+                },
+                {
+                    "time": 1796377730,
+                    "timeISO": "2026-12-04T09:48:50.000Z",
+                    "ids": [
+                        108
+                    ],
+                    "items": [
+                        {
+                            "id": 108,
+                            "name": "Kasimira",
+                            "type": "Char",
+                            "rarity": "SR",
+                            "rateUp": 4
+                        }
+                    ]
+                },
+                {
+                    "time": 1796377726,
+                    "timeISO": "2026-12-04T09:48:46.000Z",
+                    "ids": [
+                        211005
+                    ],
+                    "items": [
+                        {
+                            "id": 211005,
+                            "name": "Lonely Dunes",
+                            "type": "Disc",
+                            "rarity": "R"
+                        }
+                    ]
+                },
+                {
+                    "time": 1796377721,
+                    "timeISO": "2026-12-04T09:48:41.000Z",
+                    "ids": [
+                        212002
+                    ],
+                    "items": [
+                        {
+                            "id": 212002,
+                            "name": "Whoopla",
+                            "type": "Disc",
+                            "rarity": "R"
+                        }
+                    ]
+                },
+                {
+                    "time": 1796377718,
+                    "timeISO": "2026-12-04T09:48:38.000Z",
+                    "ids": [
+                        212006
+                    ],
+                    "items": [
+                        {
+                            "id": 212006,
+                            "name": "Auspicious Glow",
+                            "type": "Disc",
+                            "rarity": "R"
+                        }
+                    ]
+                },
+                {
+                    "time": 1796377715,
+                    "timeISO": "2026-12-04T09:48:35.000Z",
+                    "ids": [
+                        212005
+                    ],
+                    "items": [
+                        {
+                            "id": 212005,
+                            "name": "Flare Frenzy",
+                            "type": "Disc",
+                            "rarity": "R"
+                        }
+                    ]
+                },
+                {
+                    "time": 1796377710,
+                    "timeISO": "2026-12-04T09:48:30.000Z",
+                    "ids": [
+                        211003
+                    ],
+                    "items": [
+                        {
+                            "id": 211003,
+                            "name": "Indigo Sunset",
+                            "type": "Disc",
+                            "rarity": "R"
+                        }
+                    ]
+                },
+                {
+                    "time": 1796377703,
+                    "timeISO": "2026-12-04T09:48:23.000Z",
+                    "ids": [
+                        213010
+                    ],
+                    "items": [
+                        {
+                            "id": 213010,
+                            "name": "Steam Syndrome",
+                            "type": "Disc",
+                            "rarity": "SR"
+                        }
+                    ]
+                },
+                {
+                    "time": 1796377691,
+                    "timeISO": "2026-12-04T09:48:11.000Z",
+                    "ids": [
+                        211003
+                    ],
+                    "items": [
+                        {
+                            "id": 211003,
+                            "name": "Indigo Sunset",
+                            "type": "Disc",
+                            "rarity": "R"
+                        }
+                    ]
+                },
+                {
+                    "time": 1796377687,
+                    "timeISO": "2026-12-04T09:48:07.000Z",
+                    "ids": [
+                        211008
+                    ],
+                    "items": [
+                        {
+                            "id": 211008,
+                            "name": "Homeward Path",
+                            "type": "Disc",
+                            "rarity": "R"
+                        }
+                    ]
+                },
+                {
+                    "time": 1796377684,
+                    "timeISO": "2026-12-04T09:48:04.000Z",
+                    "ids": [
+                        211004
+                    ],
+                    "items": [
+                        {
+                            "id": 211004,
+                            "name": "Pink Dream",
+                            "type": "Disc",
+                            "rarity": "R"
+                        }
+                    ]
+                },
+                {
+                    "time": 1796377680,
+                    "timeISO": "2026-12-04T09:48:00.000Z",
+                    "ids": [
+                        127
+                    ],
+                    "items": [
+                        {
+                            "id": 127,
+                            "name": "Teresa",
+                            "type": "Char",
+                            "rarity": "SR"
+                        }
+                    ]
+                },
+                {
+                    "time": 1796377676,
+                    "timeISO": "2026-12-04T09:47:56.000Z",
+                    "ids": [
+                        212009
+                    ],
+                    "items": [
+                        {
+                            "id": 212009,
+                            "name": "Eclipse",
+                            "type": "Disc",
+                            "rarity": "R"
+                        }
+                    ]
+                },
+                {
+                    "time": 1796377673,
+                    "timeISO": "2026-12-04T09:47:53.000Z",
+                    "ids": [
+                        212010
+                    ],
+                    "items": [
+                        {
+                            "id": 212010,
+                            "name": "Fortitude",
+                            "type": "Disc",
+                            "rarity": "R"
+                        }
+                    ]
+                },
+                {
+                    "time": 1796377668,
+                    "timeISO": "2026-12-04T09:47:48.000Z",
+                    "ids": [
+                        211002
+                    ],
+                    "items": [
+                        {
+                            "id": 211002,
+                            "name": "Sunny Breeze",
+                            "type": "Disc",
+                            "rarity": "R"
+                        }
+                    ]
+                },
+                {
+                    "time": 1796377662,
+                    "timeISO": "2026-12-04T09:47:42.000Z",
+                    "ids": [
+                        212010
+                    ],
+                    "items": [
+                        {
+                            "id": 212010,
+                            "name": "Fortitude",
+                            "type": "Disc",
+                            "rarity": "R"
+                        }
+                    ]
+                },
+                {
+                    "time": 1796377657,
+                    "timeISO": "2026-12-04T09:47:37.000Z",
+                    "ids": [
+                        212008
+                    ],
+                    "items": [
+                        {
+                            "id": 212008,
+                            "name": "Bubbles",
+                            "type": "Disc",
+                            "rarity": "R"
+                        }
+                    ]
+                },
+                {
+                    "time": 1796377653,
+                    "timeISO": "2026-12-04T09:47:33.000Z",
+                    "ids": [
+                        213010
+                    ],
+                    "items": [
+                        {
+                            "id": 213010,
+                            "name": "Steam Syndrome",
+                            "type": "Disc",
+                            "rarity": "SR"
+                        }
+                    ]
+                },
+                {
+                    "time": 1796377648,
+                    "timeISO": "2026-12-04T09:47:28.000Z",
+                    "ids": [
+                        211002
+                    ],
+                    "items": [
+                        {
+                            "id": 211002,
+                            "name": "Sunny Breeze",
+                            "type": "Disc",
+                            "rarity": "R"
+                        }
+                    ]
+                },
+                {
+                    "time": 1796377645,
+                    "timeISO": "2026-12-04T09:47:25.000Z",
+                    "ids": [
+                        211003
+                    ],
+                    "items": [
+                        {
+                            "id": 211003,
+                            "name": "Indigo Sunset",
+                            "type": "Disc",
+                            "rarity": "R"
+                        }
+                    ]
+                },
+                {
+                    "time": 1796377642,
+                    "timeISO": "2026-12-04T09:47:22.000Z",
+                    "ids": [
+                        211006
+                    ],
+                    "items": [
+                        {
+                            "id": 211006,
+                            "name": "Sweet Creek",
+                            "type": "Disc",
+                            "rarity": "R"
+                        }
+                    ]
+                },
+                {
+                    "time": 1796377637,
+                    "timeISO": "2026-12-04T09:47:17.000Z",
+                    "ids": [
+                        108
+                    ],
+                    "items": [
+                        {
+                            "id": 108,
+                            "name": "Kasimira",
+                            "type": "Char",
+                            "rarity": "SR",
+                            "rateUp": 4
+                        }
+                    ]
+                },
+                {
+                    "time": 1796377634,
+                    "timeISO": "2026-12-04T09:47:14.000Z",
+                    "ids": [
+                        211008
+                    ],
+                    "items": [
+                        {
+                            "id": 211008,
+                            "name": "Homeward Path",
+                            "type": "Disc",
+                            "rarity": "R"
+                        }
+                    ]
+                },
+                {
+                    "time": 1796377630,
+                    "timeISO": "2026-12-04T09:47:10.000Z",
+                    "ids": [
+                        212005
+                    ],
+                    "items": [
+                        {
+                            "id": 212005,
+                            "name": "Flare Frenzy",
+                            "type": "Disc",
+                            "rarity": "R"
+                        }
+                    ]
+                },
+                {
+                    "time": 1796377626,
+                    "timeISO": "2026-12-04T09:47:06.000Z",
+                    "ids": [
+                        211003
+                    ],
+                    "items": [
+                        {
+                            "id": 211003,
+                            "name": "Indigo Sunset",
+                            "type": "Disc",
+                            "rarity": "R"
+                        }
+                    ]
+                },
+                {
+                    "time": 1796377623,
+                    "timeISO": "2026-12-04T09:47:03.000Z",
+                    "ids": [
+                        212007
+                    ],
+                    "items": [
+                        {
+                            "id": 212007,
+                            "name": "Brave the Wind",
+                            "type": "Disc",
+                            "rarity": "R"
+                        }
+                    ]
+                },
+                {
+                    "time": 1796377619,
+                    "timeISO": "2026-12-04T09:46:59.000Z",
+                    "ids": [
+                        211006
+                    ],
+                    "items": [
+                        {
+                            "id": 211006,
+                            "name": "Sweet Creek",
+                            "type": "Disc",
+                            "rarity": "R"
+                        }
+                    ]
+                },
+                {
+                    "time": 1796377615,
+                    "timeISO": "2026-12-04T09:46:55.000Z",
+                    "ids": [
+                        212002
+                    ],
+                    "items": [
+                        {
+                            "id": 212002,
+                            "name": "Whoopla",
+                            "type": "Disc",
+                            "rarity": "R"
+                        }
+                    ]
+                },
+                {
+                    "time": 1796377612,
+                    "timeISO": "2026-12-04T09:46:52.000Z",
+                    "ids": [
+                        211001
+                    ],
+                    "items": [
+                        {
+                            "id": 211001,
+                            "name": "Crisp Morning",
+                            "type": "Disc",
+                            "rarity": "R"
+                        }
+                    ]
+                },
+                {
+                    "time": 1796377608,
+                    "timeISO": "2026-12-04T09:46:48.000Z",
+                    "ids": [
+                        212009
+                    ],
+                    "items": [
+                        {
+                            "id": 212009,
+                            "name": "Eclipse",
+                            "type": "Disc",
+                            "rarity": "R"
+                        }
+                    ]
+                },
+                {
+                    "time": 1796377605,
+                    "timeISO": "2026-12-04T09:46:45.000Z",
+                    "ids": [
+                        212003
+                    ],
+                    "items": [
+                        {
+                            "id": 212003,
+                            "name": "Elysium",
+                            "type": "Disc",
+                            "rarity": "R"
+                        }
+                    ]
+                },
+                {
+                    "time": 1796377600,
+                    "timeISO": "2026-12-04T09:46:40.000Z",
+                    "ids": [
+                        150
+                    ],
+                    "items": [
+                        {
+                            "id": 150,
+                            "name": "Laru",
+                            "type": "Char",
+                            "rarity": "SR"
+                        }
+                    ]
+                },
+                {
+                    "time": 1796377597,
+                    "timeISO": "2026-12-04T09:46:37.000Z",
+                    "ids": [
+                        212001
+                    ],
+                    "items": [
+                        {
+                            "id": 212001,
+                            "name": "Grand Feast",
+                            "type": "Disc",
+                            "rarity": "R"
+                        }
+                    ]
+                },
+                {
+                    "time": 1796377593,
+                    "timeISO": "2026-12-04T09:46:33.000Z",
+                    "ids": [
+                        211008
+                    ],
+                    "items": [
+                        {
+                            "id": 211008,
+                            "name": "Homeward Path",
+                            "type": "Disc",
+                            "rarity": "R"
+                        }
+                    ]
+                },
+                {
+                    "time": 1796377590,
+                    "timeISO": "2026-12-04T09:46:30.000Z",
+                    "ids": [
+                        212002
+                    ],
+                    "items": [
+                        {
+                            "id": 212002,
+                            "name": "Whoopla",
+                            "type": "Disc",
+                            "rarity": "R"
+                        }
+                    ]
+                },
+                {
+                    "time": 1796377586,
+                    "timeISO": "2026-12-04T09:46:26.000Z",
+                    "ids": [
+                        211007
+                    ],
+                    "items": [
+                        {
+                            "id": 211007,
+                            "name": "Starlit Hope",
+                            "type": "Disc",
+                            "rarity": "R"
+                        }
+                    ]
+                },
+                {
+                    "time": 1796377578,
+                    "timeISO": "2026-12-04T09:46:18.000Z",
+                    "ids": [
+                        125
+                    ],
+                    "items": [
+                        {
+                            "id": 125,
+                            "name": "Freesia",
+                            "type": "Char",
+                            "rarity": "SSR"
+                        }
+                    ]
+                },
+                {
+                    "time": 1796377574,
+                    "timeISO": "2026-12-04T09:46:14.000Z",
+                    "ids": [
+                        118
+                    ],
+                    "items": [
+                        {
+                            "id": 118,
+                            "name": "Coronis",
+                            "type": "Char",
+                            "rarity": "SR"
+                        }
+                    ]
+                },
+                {
+                    "time": 1796377570,
+                    "timeISO": "2026-12-04T09:46:10.000Z",
+                    "ids": [
+                        211003
+                    ],
+                    "items": [
+                        {
+                            "id": 211003,
+                            "name": "Indigo Sunset",
+                            "type": "Disc",
+                            "rarity": "R"
+                        }
+                    ]
+                },
+                {
+                    "time": 1796377566,
+                    "timeISO": "2026-12-04T09:46:06.000Z",
+                    "ids": [
+                        211006
+                    ],
+                    "items": [
+                        {
+                            "id": 211006,
+                            "name": "Sweet Creek",
+                            "type": "Disc",
+                            "rarity": "R"
+                        }
+                    ]
+                },
+                {
+                    "time": 1796377563,
+                    "timeISO": "2026-12-04T09:46:03.000Z",
+                    "ids": [
+                        212005
+                    ],
+                    "items": [
+                        {
+                            "id": 212005,
+                            "name": "Flare Frenzy",
+                            "type": "Disc",
+                            "rarity": "R"
+                        }
+                    ]
+                },
+                {
+                    "time": 1796377560,
+                    "timeISO": "2026-12-04T09:46:00.000Z",
+                    "ids": [
+                        212001
+                    ],
+                    "items": [
+                        {
+                            "id": 212001,
+                            "name": "Grand Feast",
+                            "type": "Disc",
+                            "rarity": "R"
+                        }
+                    ]
+                },
+                {
+                    "time": 1796377556,
+                    "timeISO": "2026-12-04T09:45:56.000Z",
+                    "ids": [
+                        108
+                    ],
+                    "items": [
+                        {
+                            "id": 108,
+                            "name": "Kasimira",
+                            "type": "Char",
+                            "rarity": "SR",
+                            "rateUp": 4
+                        }
+                    ]
+                },
+                {
+                    "time": 1796377552,
+                    "timeISO": "2026-12-04T09:45:52.000Z",
+                    "ids": [
+                        212003
+                    ],
+                    "items": [
+                        {
+                            "id": 212003,
+                            "name": "Elysium",
+                            "type": "Disc",
+                            "rarity": "R"
+                        }
+                    ]
+                },
+                {
+                    "time": 1796377549,
+                    "timeISO": "2026-12-04T09:45:49.000Z",
+                    "ids": [
+                        212009
+                    ],
+                    "items": [
+                        {
+                            "id": 212009,
+                            "name": "Eclipse",
+                            "type": "Disc",
+                            "rarity": "R"
+                        }
+                    ]
+                },
+                {
+                    "time": 1796377546,
+                    "timeISO": "2026-12-04T09:45:46.000Z",
+                    "ids": [
+                        211006
+                    ],
+                    "items": [
+                        {
+                            "id": 211006,
+                            "name": "Sweet Creek",
+                            "type": "Disc",
+                            "rarity": "R"
+                        }
+                    ]
+                },
+                {
+                    "time": 1796377542,
+                    "timeISO": "2026-12-04T09:45:42.000Z",
+                    "ids": [
+                        211008
+                    ],
+                    "items": [
+                        {
+                            "id": 211008,
+                            "name": "Homeward Path",
+                            "type": "Disc",
+                            "rarity": "R"
+                        }
+                    ]
+                },
+                {
+                    "time": 1796377539,
+                    "timeISO": "2026-12-04T09:45:39.000Z",
+                    "ids": [
+                        211002
+                    ],
+                    "items": [
+                        {
+                            "id": 211002,
+                            "name": "Sunny Breeze",
+                            "type": "Disc",
+                            "rarity": "R"
+                        }
+                    ]
+                },
+                {
+                    "time": 1796377536,
+                    "timeISO": "2026-12-04T09:45:36.000Z",
+                    "ids": [
+                        212006
+                    ],
+                    "items": [
+                        {
+                            "id": 212006,
+                            "name": "Auspicious Glow",
+                            "type": "Disc",
+                            "rarity": "R"
+                        }
+                    ]
+                },
+                {
+                    "time": 1796377532,
+                    "timeISO": "2026-12-04T09:45:32.000Z",
+                    "ids": [
+                        211006
+                    ],
+                    "items": [
+                        {
+                            "id": 211006,
+                            "name": "Sweet Creek",
+                            "type": "Disc",
+                            "rarity": "R"
+                        }
+                    ]
+                },
+                {
+                    "time": 1796377529,
+                    "timeISO": "2026-12-04T09:45:29.000Z",
+                    "ids": [
+                        212010
+                    ],
+                    "items": [
+                        {
+                            "id": 212010,
+                            "name": "Fortitude",
+                            "type": "Disc",
+                            "rarity": "R"
+                        }
+                    ]
+                },
+                {
+                    "time": 1796377526,
+                    "timeISO": "2026-12-04T09:45:26.000Z",
+                    "ids": [
+                        212006
+                    ],
+                    "items": [
+                        {
+                            "id": 212006,
+                            "name": "Auspicious Glow",
+                            "type": "Disc",
+                            "rarity": "R"
+                        }
+                    ]
+                },
+                {
+                    "time": 1796377522,
+                    "timeISO": "2026-12-04T09:45:22.000Z",
+                    "ids": [
+                        112
+                    ],
+                    "items": [
+                        {
+                            "id": 112,
+                            "name": "Noya",
+                            "type": "Char",
+                            "rarity": "SR",
+                            "rateUp": 4
+                        }
+                    ]
+                },
+                {
+                    "time": 1796377518,
+                    "timeISO": "2026-12-04T09:45:18.000Z",
+                    "ids": [
+                        212010
+                    ],
+                    "items": [
+                        {
+                            "id": 212010,
+                            "name": "Fortitude",
+                            "type": "Disc",
+                            "rarity": "R"
+                        }
+                    ]
+                },
+                {
+                    "time": 1796377515,
+                    "timeISO": "2026-12-04T09:45:15.000Z",
+                    "ids": [
+                        211001
+                    ],
+                    "items": [
+                        {
+                            "id": 211001,
+                            "name": "Crisp Morning",
+                            "type": "Disc",
+                            "rarity": "R"
+                        }
+                    ]
+                },
+                {
+                    "time": 1796377512,
+                    "timeISO": "2026-12-04T09:45:12.000Z",
+                    "ids": [
+                        211007
+                    ],
+                    "items": [
+                        {
+                            "id": 211007,
+                            "name": "Starlit Hope",
+                            "type": "Disc",
+                            "rarity": "R"
+                        }
+                    ]
+                },
+                {
+                    "time": 1796377509,
+                    "timeISO": "2026-12-04T09:45:09.000Z",
+                    "ids": [
+                        212007
+                    ],
+                    "items": [
+                        {
+                            "id": 212007,
+                            "name": "Brave the Wind",
+                            "type": "Disc",
+                            "rarity": "R"
+                        }
+                    ]
+                },
+                {
+                    "time": 1796377505,
+                    "timeISO": "2026-12-04T09:45:05.000Z",
+                    "ids": [
+                        211001
+                    ],
+                    "items": [
+                        {
+                            "id": 211001,
+                            "name": "Crisp Morning",
+                            "type": "Disc",
+                            "rarity": "R"
+                        }
+                    ]
+                },
+                {
+                    "time": 1796377502,
+                    "timeISO": "2026-12-04T09:45:02.000Z",
+                    "ids": [
+                        212009
+                    ],
+                    "items": [
+                        {
+                            "id": 212009,
+                            "name": "Eclipse",
+                            "type": "Disc",
+                            "rarity": "R"
+                        }
+                    ]
+                },
+                {
+                    "time": 1796377499,
+                    "timeISO": "2026-12-04T09:44:59.000Z",
+                    "ids": [
+                        212008
+                    ],
+                    "items": [
+                        {
+                            "id": 212008,
+                            "name": "Bubbles",
+                            "type": "Disc",
+                            "rarity": "R"
+                        }
+                    ]
+                },
+                {
+                    "time": 1796377495,
+                    "timeISO": "2026-12-04T09:44:55.000Z",
+                    "ids": [
+                        211001
+                    ],
+                    "items": [
+                        {
+                            "id": 211001,
+                            "name": "Crisp Morning",
+                            "type": "Disc",
+                            "rarity": "R"
+                        }
+                    ]
+                },
+                {
+                    "time": 1796377492,
+                    "timeISO": "2026-12-04T09:44:52.000Z",
+                    "ids": [
+                        211003
+                    ],
+                    "items": [
+                        {
+                            "id": 211003,
+                            "name": "Indigo Sunset",
+                            "type": "Disc",
+                            "rarity": "R"
+                        }
+                    ]
+                },
+                {
+                    "time": 1796377489,
+                    "timeISO": "2026-12-04T09:44:49.000Z",
+                    "ids": [
+                        112
+                    ],
+                    "items": [
+                        {
+                            "id": 112,
+                            "name": "Noya",
+                            "type": "Char",
+                            "rarity": "SR",
+                            "rateUp": 4
+                        }
+                    ]
+                },
+                {
+                    "time": 1796377485,
+                    "timeISO": "2026-12-04T09:44:45.000Z",
+                    "ids": [
+                        211004
+                    ],
+                    "items": [
+                        {
+                            "id": 211004,
+                            "name": "Pink Dream",
+                            "type": "Disc",
+                            "rarity": "R"
+                        }
+                    ]
+                },
+                {
+                    "time": 1796377481,
+                    "timeISO": "2026-12-04T09:44:41.000Z",
+                    "ids": [
+                        212002
+                    ],
+                    "items": [
+                        {
+                            "id": 212002,
+                            "name": "Whoopla",
+                            "type": "Disc",
+                            "rarity": "R"
+                        }
+                    ]
+                },
+                {
+                    "time": 1796377478,
+                    "timeISO": "2026-12-04T09:44:38.000Z",
+                    "ids": [
+                        211002
+                    ],
+                    "items": [
+                        {
+                            "id": 211002,
+                            "name": "Sunny Breeze",
+                            "type": "Disc",
+                            "rarity": "R"
+                        }
+                    ]
+                },
+                {
+                    "time": 1796377475,
+                    "timeISO": "2026-12-04T09:44:35.000Z",
+                    "ids": [
+                        211007
+                    ],
+                    "items": [
+                        {
+                            "id": 211007,
+                            "name": "Starlit Hope",
+                            "type": "Disc",
+                            "rarity": "R"
+                        }
+                    ]
+                },
+                {
+                    "time": 1796377471,
+                    "timeISO": "2026-12-04T09:44:31.000Z",
+                    "ids": [
+                        211003
+                    ],
+                    "items": [
+                        {
+                            "id": 211003,
+                            "name": "Indigo Sunset",
+                            "type": "Disc",
+                            "rarity": "R"
+                        }
+                    ]
+                },
+                {
+                    "time": 1796377468,
+                    "timeISO": "2026-12-04T09:44:28.000Z",
+                    "ids": [
+                        212002
+                    ],
+                    "items": [
+                        {
+                            "id": 212002,
+                            "name": "Whoopla",
+                            "type": "Disc",
+                            "rarity": "R"
+                        }
+                    ]
+                },
+                {
+                    "time": 1796377465,
+                    "timeISO": "2026-12-04T09:44:25.000Z",
+                    "ids": [
+                        211005
+                    ],
+                    "items": [
+                        {
+                            "id": 211005,
+                            "name": "Lonely Dunes",
+                            "type": "Disc",
+                            "rarity": "R"
+                        }
+                    ]
+                },
+                {
+                    "time": 1796377461,
+                    "timeISO": "2026-12-04T09:44:21.000Z",
+                    "ids": [
+                        213013
+                    ],
+                    "items": [
+                        {
+                            "id": 213013,
+                            "name": "Leaf Her to Me",
+                            "type": "Disc",
+                            "rarity": "SR"
+                        }
+                    ]
+                },
+                {
+                    "time": 1796377458,
+                    "timeISO": "2026-12-04T09:44:18.000Z",
+                    "ids": [
+                        112
+                    ],
+                    "items": [
+                        {
+                            "id": 112,
+                            "name": "Noya",
+                            "type": "Char",
+                            "rarity": "SR",
+                            "rateUp": 4
+                        }
+                    ]
+                },
+                {
+                    "time": 1796377454,
+                    "timeISO": "2026-12-04T09:44:14.000Z",
+                    "ids": [
+                        211007
+                    ],
+                    "items": [
+                        {
+                            "id": 211007,
+                            "name": "Starlit Hope",
+                            "type": "Disc",
+                            "rarity": "R"
+                        }
+                    ]
+                },
+                {
+                    "time": 1796377451,
+                    "timeISO": "2026-12-04T09:44:11.000Z",
+                    "ids": [
+                        211001
+                    ],
+                    "items": [
+                        {
+                            "id": 211001,
+                            "name": "Crisp Morning",
+                            "type": "Disc",
+                            "rarity": "R"
+                        }
+                    ]
+                },
+                {
+                    "time": 1796377447,
+                    "timeISO": "2026-12-04T09:44:07.000Z",
+                    "ids": [
+                        212008
+                    ],
+                    "items": [
+                        {
+                            "id": 212008,
+                            "name": "Bubbles",
+                            "type": "Disc",
+                            "rarity": "R"
+                        }
+                    ]
+                },
+                {
+                    "time": 1796377444,
+                    "timeISO": "2026-12-04T09:44:04.000Z",
+                    "ids": [
+                        211002
+                    ],
+                    "items": [
+                        {
+                            "id": 211002,
+                            "name": "Sunny Breeze",
+                            "type": "Disc",
+                            "rarity": "R"
+                        }
+                    ]
+                },
+                {
+                    "time": 1796377440,
+                    "timeISO": "2026-12-04T09:44:00.000Z",
+                    "ids": [
+                        212003
+                    ],
+                    "items": [
+                        {
+                            "id": 212003,
+                            "name": "Elysium",
+                            "type": "Disc",
+                            "rarity": "R"
+                        }
+                    ]
+                },
+                {
+                    "time": 1796377437,
+                    "timeISO": "2026-12-04T09:43:57.000Z",
+                    "ids": [
+                        212007
+                    ],
+                    "items": [
+                        {
+                            "id": 212007,
+                            "name": "Brave the Wind",
+                            "type": "Disc",
+                            "rarity": "R"
+                        }
+                    ]
+                },
+                {
+                    "time": 1796377434,
+                    "timeISO": "2026-12-04T09:43:54.000Z",
+                    "ids": [
+                        211002
+                    ],
+                    "items": [
+                        {
+                            "id": 211002,
+                            "name": "Sunny Breeze",
+                            "type": "Disc",
+                            "rarity": "R"
+                        }
+                    ]
+                },
+                {
+                    "time": 1796377430,
+                    "timeISO": "2026-12-04T09:43:50.000Z",
+                    "ids": [
+                        211006
+                    ],
+                    "items": [
+                        {
+                            "id": 211006,
+                            "name": "Sweet Creek",
+                            "type": "Disc",
+                            "rarity": "R"
+                        }
+                    ]
+                },
+                {
+                    "time": 1796377427,
+                    "timeISO": "2026-12-04T09:43:47.000Z",
+                    "ids": [
+                        211006
+                    ],
+                    "items": [
+                        {
+                            "id": 211006,
+                            "name": "Sweet Creek",
+                            "type": "Disc",
+                            "rarity": "R"
+                        }
+                    ]
+                },
+                {
+                    "time": 1796377423,
+                    "timeISO": "2026-12-04T09:43:43.000Z",
+                    "ids": [
+                        127
+                    ],
+                    "items": [
+                        {
+                            "id": 127,
+                            "name": "Teresa",
+                            "type": "Char",
+                            "rarity": "SR"
+                        }
+                    ]
+                },
+                {
+                    "time": 1796377420,
+                    "timeISO": "2026-12-04T09:43:40.000Z",
+                    "ids": [
+                        212001
+                    ],
+                    "items": [
+                        {
+                            "id": 212001,
+                            "name": "Grand Feast",
+                            "type": "Disc",
+                            "rarity": "R"
+                        }
+                    ]
+                },
+                {
+                    "time": 1796377417,
+                    "timeISO": "2026-12-04T09:43:37.000Z",
+                    "ids": [
+                        212003
+                    ],
+                    "items": [
+                        {
+                            "id": 212003,
+                            "name": "Elysium",
+                            "type": "Disc",
+                            "rarity": "R"
+                        }
+                    ]
+                },
+                {
+                    "time": 1796377414,
+                    "timeISO": "2026-12-04T09:43:34.000Z",
+                    "ids": [
+                        212003
+                    ],
+                    "items": [
+                        {
+                            "id": 212003,
+                            "name": "Elysium",
+                            "type": "Disc",
+                            "rarity": "R"
+                        }
+                    ]
+                },
+                {
+                    "time": 1796377410,
+                    "timeISO": "2026-12-04T09:43:30.000Z",
+                    "ids": [
+                        211007
+                    ],
+                    "items": [
+                        {
+                            "id": 211007,
+                            "name": "Starlit Hope",
+                            "type": "Disc",
+                            "rarity": "R"
+                        }
+                    ]
+                },
+                {
+                    "time": 1796377407,
+                    "timeISO": "2026-12-04T09:43:27.000Z",
+                    "ids": [
+                        211001
+                    ],
+                    "items": [
+                        {
+                            "id": 211001,
+                            "name": "Crisp Morning",
+                            "type": "Disc",
+                            "rarity": "R"
+                        }
+                    ]
+                },
+                {
+                    "time": 1796377402,
+                    "timeISO": "2026-12-04T09:43:22.000Z",
+                    "ids": [
+                        212009
+                    ],
+                    "items": [
+                        {
+                            "id": 212009,
+                            "name": "Eclipse",
+                            "type": "Disc",
+                            "rarity": "R"
+                        }
+                    ]
+                },
+                {
+                    "time": 1796377398,
+                    "timeISO": "2026-12-04T09:43:18.000Z",
+                    "ids": [
+                        211002
+                    ],
+                    "items": [
+                        {
+                            "id": 211002,
+                            "name": "Sunny Breeze",
+                            "type": "Disc",
+                            "rarity": "R"
+                        }
+                    ]
+                },
+                {
+                    "time": 1796377392,
+                    "timeISO": "2026-12-04T09:43:12.000Z",
+                    "ids": [
+                        211008
+                    ],
+                    "items": [
+                        {
+                            "id": 211008,
+                            "name": "Homeward Path",
+                            "type": "Disc",
+                            "rarity": "R"
+                        }
+                    ]
+                },
+                {
+                    "time": 1796377387,
+                    "timeISO": "2026-12-04T09:43:07.000Z",
+                    "ids": [
+                        212002
+                    ],
+                    "items": [
+                        {
+                            "id": 212002,
+                            "name": "Whoopla",
+                            "type": "Disc",
+                            "rarity": "R"
+                        }
+                    ]
+                },
+                {
+                    "time": 1796377381,
+                    "timeISO": "2026-12-04T09:43:01.000Z",
+                    "ids": [
+                        108
+                    ],
+                    "items": [
+                        {
+                            "id": 108,
+                            "name": "Kasimira",
+                            "type": "Char",
+                            "rarity": "SR",
+                            "rateUp": 4
+                        }
+                    ]
+                },
+                {
+                    "time": 1796377371,
+                    "timeISO": "2026-12-04T09:42:51.000Z",
+                    "ids": [
+                        212002
+                    ],
+                    "items": [
+                        {
+                            "id": 212002,
+                            "name": "Whoopla",
+                            "type": "Disc",
+                            "rarity": "R"
+                        }
+                    ]
+                },
+                {
+                    "time": 1796377366,
+                    "timeISO": "2026-12-04T09:42:46.000Z",
+                    "ids": [
+                        212003
+                    ],
+                    "items": [
+                        {
+                            "id": 212003,
+                            "name": "Elysium",
+                            "type": "Disc",
+                            "rarity": "R"
+                        }
+                    ]
+                },
+                {
+                    "time": 1796377361,
+                    "timeISO": "2026-12-04T09:42:41.000Z",
+                    "ids": [
+                        212010
+                    ],
+                    "items": [
+                        {
+                            "id": 212010,
+                            "name": "Fortitude",
+                            "type": "Disc",
+                            "rarity": "R"
+                        }
+                    ]
+                },
+                {
+                    "time": 1796377349,
+                    "timeISO": "2026-12-04T09:42:29.000Z",
+                    "ids": [
+                        211008
+                    ],
+                    "items": [
+                        {
+                            "id": 211008,
+                            "name": "Homeward Path",
+                            "type": "Disc",
+                            "rarity": "R"
+                        }
+                    ]
+                },
+                {
+                    "time": 1796377345,
+                    "timeISO": "2026-12-04T09:42:25.000Z",
+                    "ids": [
+                        211005
+                    ],
+                    "items": [
+                        {
+                            "id": 211005,
+                            "name": "Lonely Dunes",
+                            "type": "Disc",
+                            "rarity": "R"
+                        }
+                    ]
+                },
+                {
+                    "time": 1796377339,
+                    "timeISO": "2026-12-04T09:42:19.000Z",
+                    "ids": [
+                        212003
+                    ],
+                    "items": [
+                        {
+                            "id": 212003,
+                            "name": "Elysium",
+                            "type": "Disc",
+                            "rarity": "R"
+                        }
+                    ]
+                },
+                {
+                    "time": 1796377335,
+                    "timeISO": "2026-12-04T09:42:15.000Z",
+                    "ids": [
+                        212008
+                    ],
+                    "items": [
+                        {
+                            "id": 212008,
+                            "name": "Bubbles",
+                            "type": "Disc",
+                            "rarity": "R"
+                        }
+                    ]
+                },
+                {
+                    "time": 1796377330,
+                    "timeISO": "2026-12-04T09:42:10.000Z",
+                    "ids": [
+                        212009
+                    ],
+                    "items": [
+                        {
+                            "id": 212009,
+                            "name": "Eclipse",
+                            "type": "Disc",
+                            "rarity": "R"
+                        }
+                    ]
+                },
+                {
+                    "time": 1796377325,
+                    "timeISO": "2026-12-04T09:42:05.000Z",
+                    "ids": [
+                        212008
+                    ],
+                    "items": [
+                        {
+                            "id": 212008,
+                            "name": "Bubbles",
+                            "type": "Disc",
+                            "rarity": "R"
+                        }
+                    ]
+                },
+                {
+                    "time": 1796377191,
+                    "timeISO": "2026-12-04T09:39:51.000Z",
+                    "ids": [
+                        141
+                    ],
+                    "items": [
+                        {
+                            "id": 141,
+                            "name": "Chixia",
+                            "type": "Char",
+                            "rarity": "SSR"
+                        }
+                    ]
+                },
+                {
+                    "time": 1796377186,
+                    "timeISO": "2026-12-04T09:39:46.000Z",
+                    "ids": [
+                        212010
+                    ],
+                    "items": [
+                        {
+                            "id": 212010,
+                            "name": "Fortitude",
+                            "type": "Disc",
+                            "rarity": "R"
+                        }
+                    ]
+                },
+                {
+                    "time": 1796377181,
+                    "timeISO": "2026-12-04T09:39:41.000Z",
+                    "ids": [
+                        211002
+                    ],
+                    "items": [
+                        {
+                            "id": 211002,
+                            "name": "Sunny Breeze",
+                            "type": "Disc",
+                            "rarity": "R"
+                        }
+                    ]
+                },
+                {
+                    "time": 1796377176,
+                    "timeISO": "2026-12-04T09:39:36.000Z",
+                    "ids": [
+                        212007
+                    ],
+                    "items": [
+                        {
+                            "id": 212007,
+                            "name": "Brave the Wind",
+                            "type": "Disc",
+                            "rarity": "R"
+                        }
+                    ]
+                },
+                {
+                    "time": 1796377169,
+                    "timeISO": "2026-12-04T09:39:29.000Z",
+                    "ids": [
+                        211003
+                    ],
+                    "items": [
+                        {
+                            "id": 211003,
+                            "name": "Indigo Sunset",
+                            "type": "Disc",
+                            "rarity": "R"
+                        }
+                    ]
+                },
+                {
+                    "time": 1796377161,
+                    "timeISO": "2026-12-04T09:39:21.000Z",
+                    "ids": [
+                        212003
+                    ],
+                    "items": [
+                        {
+                            "id": 212003,
+                            "name": "Elysium",
+                            "type": "Disc",
+                            "rarity": "R"
+                        }
+                    ]
+                },
+                {
+                    "time": 1796377150,
+                    "timeISO": "2026-12-04T09:39:10.000Z",
+                    "ids": [
+                        211005
+                    ],
+                    "items": [
+                        {
+                            "id": 211005,
+                            "name": "Lonely Dunes",
+                            "type": "Disc",
+                            "rarity": "R"
+                        }
+                    ]
+                },
+                {
+                    "time": 1796377136,
+                    "timeISO": "2026-12-04T09:38:56.000Z",
+                    "ids": [
+                        211004,
+                        212010,
+                        212007,
+                        212003,
+                        212003,
+                        212010,
+                        212002,
+                        211004,
+                        212006,
+                        120
+                    ],
+                    "items": [
+                        {
+                            "id": 211004,
+                            "name": "Pink Dream",
+                            "type": "Disc",
+                            "rarity": "R"
+                        },
+                        {
+                            "id": 212010,
+                            "name": "Fortitude",
+                            "type": "Disc",
+                            "rarity": "R"
+                        },
+                        {
+                            "id": 212007,
+                            "name": "Brave the Wind",
+                            "type": "Disc",
+                            "rarity": "R"
+                        },
+                        {
+                            "id": 212003,
+                            "name": "Elysium",
+                            "type": "Disc",
+                            "rarity": "R"
+                        },
+                        {
+                            "id": 212003,
+                            "name": "Elysium",
+                            "type": "Disc",
+                            "rarity": "R"
+                        },
+                        {
+                            "id": 212010,
+                            "name": "Fortitude",
+                            "type": "Disc",
+                            "rarity": "R"
+                        },
+                        {
+                            "id": 212002,
+                            "name": "Whoopla",
+                            "type": "Disc",
+                            "rarity": "R"
+                        },
+                        {
+                            "id": 211004,
+                            "name": "Pink Dream",
+                            "type": "Disc",
+                            "rarity": "R"
+                        },
+                        {
+                            "id": 212006,
+                            "name": "Auspicious Glow",
+                            "type": "Disc",
+                            "rarity": "R"
+                        },
+                        {
+                            "id": 120,
+                            "name": "Canace",
+                            "type": "Char",
+                            "rarity": "SR"
+                        }
+                    ]
+                }
+            ]
         },
         {
             "id": 10125,
@@ -7786,11 +9530,11 @@
                 "lastPullTime": null
             },
             "pity": {
-                "totalTimes": 940,
+                "totalTimes": 1060,
                 "gachaTotalTimes": 0,
                 "daysCount": 0,
-                "aupMissTimes": 0,
-                "amissTimes": 0,
+                "aupMissTimes": 120,
+                "amissTimes": 38,
                 "aupGuaranteeTimes": 18,
                 "receivedFirstTenReward": false,
                 "receivedGuaranteeReward": false
@@ -12986,27 +14730,27 @@
             "rateUp5Star": [],
             "rateUp4Star": [],
             "stats": {
-                "pulls": 176,
-                "items": 176,
+                "pulls": 198,
+                "items": 198,
                 "rateUpItems": 0,
                 "rateUpSSR": 0,
                 "byRarity": {
-                    "R": 155,
-                    "SR": 19,
+                    "R": 174,
+                    "SR": 22,
                     "SSR": 2
                 },
                 "byType": {
-                    "Disc": 176
+                    "Disc": 198
                 },
                 "firstPullTime": 1777683119,
-                "lastPullTime": 1796092753
+                "lastPullTime": 1796377272
             },
             "pity": {
-                "totalTimes": 420,
-                "gachaTotalTimes": 420,
-                "daysCount": 0,
+                "totalTimes": 442,
+                "gachaTotalTimes": 442,
+                "daysCount": 22,
                 "aupMissTimes": 0,
-                "amissTimes": 51,
+                "amissTimes": 73,
                 "aupGuaranteeTimes": 0,
                 "receivedFirstTenReward": false,
                 "receivedGuaranteeReward": false
@@ -13014,12 +14758,198 @@
             "spark": {
                 "sparkable": false,
                 "threshold": 120,
-                "countedPulls": 176,
-                "historyItems": 176,
-                "bannerPulls": 420,
+                "countedPulls": 198,
+                "historyItems": 198,
+                "bannerPulls": 442,
                 "sparked": false
             },
             "history": [
+                {
+                    "time": 1796377272,
+                    "timeISO": "2026-12-04T09:41:12.000Z",
+                    "ids": [
+                        212002
+                    ],
+                    "items": [
+                        {
+                            "id": 212002,
+                            "name": "Whoopla",
+                            "type": "Disc",
+                            "rarity": "R"
+                        }
+                    ]
+                },
+                {
+                    "time": 1796377267,
+                    "timeISO": "2026-12-04T09:41:07.000Z",
+                    "ids": [
+                        213019
+                    ],
+                    "items": [
+                        {
+                            "id": 213019,
+                            "name": "Delusion",
+                            "type": "Disc",
+                            "rarity": "SR"
+                        }
+                    ]
+                },
+                {
+                    "time": 1796377262,
+                    "timeISO": "2026-12-04T09:41:02.000Z",
+                    "ids": [
+                        213020,
+                        211004,
+                        212007,
+                        211008,
+                        211004,
+                        212005,
+                        212001,
+                        211006,
+                        211008,
+                        212002
+                    ],
+                    "items": [
+                        {
+                            "id": 213020,
+                            "name": "The Shining",
+                            "type": "Disc",
+                            "rarity": "SR"
+                        },
+                        {
+                            "id": 211004,
+                            "name": "Pink Dream",
+                            "type": "Disc",
+                            "rarity": "R"
+                        },
+                        {
+                            "id": 212007,
+                            "name": "Brave the Wind",
+                            "type": "Disc",
+                            "rarity": "R"
+                        },
+                        {
+                            "id": 211008,
+                            "name": "Homeward Path",
+                            "type": "Disc",
+                            "rarity": "R"
+                        },
+                        {
+                            "id": 211004,
+                            "name": "Pink Dream",
+                            "type": "Disc",
+                            "rarity": "R"
+                        },
+                        {
+                            "id": 212005,
+                            "name": "Flare Frenzy",
+                            "type": "Disc",
+                            "rarity": "R"
+                        },
+                        {
+                            "id": 212001,
+                            "name": "Grand Feast",
+                            "type": "Disc",
+                            "rarity": "R"
+                        },
+                        {
+                            "id": 211006,
+                            "name": "Sweet Creek",
+                            "type": "Disc",
+                            "rarity": "R"
+                        },
+                        {
+                            "id": 211008,
+                            "name": "Homeward Path",
+                            "type": "Disc",
+                            "rarity": "R"
+                        },
+                        {
+                            "id": 212002,
+                            "name": "Whoopla",
+                            "type": "Disc",
+                            "rarity": "R"
+                        }
+                    ]
+                },
+                {
+                    "time": 1796377253,
+                    "timeISO": "2026-12-04T09:40:53.000Z",
+                    "ids": [
+                        211002,
+                        212008,
+                        212007,
+                        212007,
+                        212002,
+                        212006,
+                        213005,
+                        212006,
+                        212005,
+                        211001
+                    ],
+                    "items": [
+                        {
+                            "id": 211002,
+                            "name": "Sunny Breeze",
+                            "type": "Disc",
+                            "rarity": "R"
+                        },
+                        {
+                            "id": 212008,
+                            "name": "Bubbles",
+                            "type": "Disc",
+                            "rarity": "R"
+                        },
+                        {
+                            "id": 212007,
+                            "name": "Brave the Wind",
+                            "type": "Disc",
+                            "rarity": "R"
+                        },
+                        {
+                            "id": 212007,
+                            "name": "Brave the Wind",
+                            "type": "Disc",
+                            "rarity": "R"
+                        },
+                        {
+                            "id": 212002,
+                            "name": "Whoopla",
+                            "type": "Disc",
+                            "rarity": "R"
+                        },
+                        {
+                            "id": 212006,
+                            "name": "Auspicious Glow",
+                            "type": "Disc",
+                            "rarity": "R"
+                        },
+                        {
+                            "id": 213005,
+                            "name": "★Bam Bam Girl★",
+                            "type": "Disc",
+                            "rarity": "SR"
+                        },
+                        {
+                            "id": 212006,
+                            "name": "Auspicious Glow",
+                            "type": "Disc",
+                            "rarity": "R"
+                        },
+                        {
+                            "id": 212005,
+                            "name": "Flare Frenzy",
+                            "type": "Disc",
+                            "rarity": "R"
+                        },
+                        {
+                            "id": 211001,
+                            "name": "Crisp Morning",
+                            "type": "Disc",
+                            "rarity": "R"
+                        }
+                    ]
+                },
                 {
                     "time": 1796092753,
                     "timeISO": "2026-12-01T02:39:13.000Z",
@@ -15552,7 +17482,8 @@
             "id": 112,
             "name": "Noya",
             "type": "Char",
-            "rarity": "SR"
+            "rarity": "SR",
+            "rateUp": 4
         },
         "113": {
             "id": 113,
@@ -15951,6 +17882,1298 @@
         }
     },
     "history": [
+        {
+            "bannerId": 10121,
+            "bannerName": "Upturned Lips in Rosy Glow",
+            "storageId": 1,
+            "time": 1796377743,
+            "timeISO": "2026-12-04T09:49:03.000Z",
+            "count": 1,
+            "ids": [
+                212005
+            ]
+        },
+        {
+            "bannerId": 10121,
+            "bannerName": "Upturned Lips in Rosy Glow",
+            "storageId": 1,
+            "time": 1796377738,
+            "timeISO": "2026-12-04T09:48:58.000Z",
+            "count": 1,
+            "ids": [
+                212006
+            ]
+        },
+        {
+            "bannerId": 10121,
+            "bannerName": "Upturned Lips in Rosy Glow",
+            "storageId": 1,
+            "time": 1796377735,
+            "timeISO": "2026-12-04T09:48:55.000Z",
+            "count": 1,
+            "ids": [
+                211003
+            ]
+        },
+        {
+            "bannerId": 10121,
+            "bannerName": "Upturned Lips in Rosy Glow",
+            "storageId": 1,
+            "time": 1796377730,
+            "timeISO": "2026-12-04T09:48:50.000Z",
+            "count": 1,
+            "ids": [
+                108
+            ]
+        },
+        {
+            "bannerId": 10121,
+            "bannerName": "Upturned Lips in Rosy Glow",
+            "storageId": 1,
+            "time": 1796377726,
+            "timeISO": "2026-12-04T09:48:46.000Z",
+            "count": 1,
+            "ids": [
+                211005
+            ]
+        },
+        {
+            "bannerId": 10121,
+            "bannerName": "Upturned Lips in Rosy Glow",
+            "storageId": 1,
+            "time": 1796377721,
+            "timeISO": "2026-12-04T09:48:41.000Z",
+            "count": 1,
+            "ids": [
+                212002
+            ]
+        },
+        {
+            "bannerId": 10121,
+            "bannerName": "Upturned Lips in Rosy Glow",
+            "storageId": 1,
+            "time": 1796377718,
+            "timeISO": "2026-12-04T09:48:38.000Z",
+            "count": 1,
+            "ids": [
+                212006
+            ]
+        },
+        {
+            "bannerId": 10121,
+            "bannerName": "Upturned Lips in Rosy Glow",
+            "storageId": 1,
+            "time": 1796377715,
+            "timeISO": "2026-12-04T09:48:35.000Z",
+            "count": 1,
+            "ids": [
+                212005
+            ]
+        },
+        {
+            "bannerId": 10121,
+            "bannerName": "Upturned Lips in Rosy Glow",
+            "storageId": 1,
+            "time": 1796377710,
+            "timeISO": "2026-12-04T09:48:30.000Z",
+            "count": 1,
+            "ids": [
+                211003
+            ]
+        },
+        {
+            "bannerId": 10121,
+            "bannerName": "Upturned Lips in Rosy Glow",
+            "storageId": 1,
+            "time": 1796377703,
+            "timeISO": "2026-12-04T09:48:23.000Z",
+            "count": 1,
+            "ids": [
+                213010
+            ]
+        },
+        {
+            "bannerId": 10121,
+            "bannerName": "Upturned Lips in Rosy Glow",
+            "storageId": 1,
+            "time": 1796377691,
+            "timeISO": "2026-12-04T09:48:11.000Z",
+            "count": 1,
+            "ids": [
+                211003
+            ]
+        },
+        {
+            "bannerId": 10121,
+            "bannerName": "Upturned Lips in Rosy Glow",
+            "storageId": 1,
+            "time": 1796377687,
+            "timeISO": "2026-12-04T09:48:07.000Z",
+            "count": 1,
+            "ids": [
+                211008
+            ]
+        },
+        {
+            "bannerId": 10121,
+            "bannerName": "Upturned Lips in Rosy Glow",
+            "storageId": 1,
+            "time": 1796377684,
+            "timeISO": "2026-12-04T09:48:04.000Z",
+            "count": 1,
+            "ids": [
+                211004
+            ]
+        },
+        {
+            "bannerId": 10121,
+            "bannerName": "Upturned Lips in Rosy Glow",
+            "storageId": 1,
+            "time": 1796377680,
+            "timeISO": "2026-12-04T09:48:00.000Z",
+            "count": 1,
+            "ids": [
+                127
+            ]
+        },
+        {
+            "bannerId": 10121,
+            "bannerName": "Upturned Lips in Rosy Glow",
+            "storageId": 1,
+            "time": 1796377676,
+            "timeISO": "2026-12-04T09:47:56.000Z",
+            "count": 1,
+            "ids": [
+                212009
+            ]
+        },
+        {
+            "bannerId": 10121,
+            "bannerName": "Upturned Lips in Rosy Glow",
+            "storageId": 1,
+            "time": 1796377673,
+            "timeISO": "2026-12-04T09:47:53.000Z",
+            "count": 1,
+            "ids": [
+                212010
+            ]
+        },
+        {
+            "bannerId": 10121,
+            "bannerName": "Upturned Lips in Rosy Glow",
+            "storageId": 1,
+            "time": 1796377668,
+            "timeISO": "2026-12-04T09:47:48.000Z",
+            "count": 1,
+            "ids": [
+                211002
+            ]
+        },
+        {
+            "bannerId": 10121,
+            "bannerName": "Upturned Lips in Rosy Glow",
+            "storageId": 1,
+            "time": 1796377662,
+            "timeISO": "2026-12-04T09:47:42.000Z",
+            "count": 1,
+            "ids": [
+                212010
+            ]
+        },
+        {
+            "bannerId": 10121,
+            "bannerName": "Upturned Lips in Rosy Glow",
+            "storageId": 1,
+            "time": 1796377657,
+            "timeISO": "2026-12-04T09:47:37.000Z",
+            "count": 1,
+            "ids": [
+                212008
+            ]
+        },
+        {
+            "bannerId": 10121,
+            "bannerName": "Upturned Lips in Rosy Glow",
+            "storageId": 1,
+            "time": 1796377653,
+            "timeISO": "2026-12-04T09:47:33.000Z",
+            "count": 1,
+            "ids": [
+                213010
+            ]
+        },
+        {
+            "bannerId": 10121,
+            "bannerName": "Upturned Lips in Rosy Glow",
+            "storageId": 1,
+            "time": 1796377648,
+            "timeISO": "2026-12-04T09:47:28.000Z",
+            "count": 1,
+            "ids": [
+                211002
+            ]
+        },
+        {
+            "bannerId": 10121,
+            "bannerName": "Upturned Lips in Rosy Glow",
+            "storageId": 1,
+            "time": 1796377645,
+            "timeISO": "2026-12-04T09:47:25.000Z",
+            "count": 1,
+            "ids": [
+                211003
+            ]
+        },
+        {
+            "bannerId": 10121,
+            "bannerName": "Upturned Lips in Rosy Glow",
+            "storageId": 1,
+            "time": 1796377642,
+            "timeISO": "2026-12-04T09:47:22.000Z",
+            "count": 1,
+            "ids": [
+                211006
+            ]
+        },
+        {
+            "bannerId": 10121,
+            "bannerName": "Upturned Lips in Rosy Glow",
+            "storageId": 1,
+            "time": 1796377637,
+            "timeISO": "2026-12-04T09:47:17.000Z",
+            "count": 1,
+            "ids": [
+                108
+            ]
+        },
+        {
+            "bannerId": 10121,
+            "bannerName": "Upturned Lips in Rosy Glow",
+            "storageId": 1,
+            "time": 1796377634,
+            "timeISO": "2026-12-04T09:47:14.000Z",
+            "count": 1,
+            "ids": [
+                211008
+            ]
+        },
+        {
+            "bannerId": 10121,
+            "bannerName": "Upturned Lips in Rosy Glow",
+            "storageId": 1,
+            "time": 1796377630,
+            "timeISO": "2026-12-04T09:47:10.000Z",
+            "count": 1,
+            "ids": [
+                212005
+            ]
+        },
+        {
+            "bannerId": 10121,
+            "bannerName": "Upturned Lips in Rosy Glow",
+            "storageId": 1,
+            "time": 1796377626,
+            "timeISO": "2026-12-04T09:47:06.000Z",
+            "count": 1,
+            "ids": [
+                211003
+            ]
+        },
+        {
+            "bannerId": 10121,
+            "bannerName": "Upturned Lips in Rosy Glow",
+            "storageId": 1,
+            "time": 1796377623,
+            "timeISO": "2026-12-04T09:47:03.000Z",
+            "count": 1,
+            "ids": [
+                212007
+            ]
+        },
+        {
+            "bannerId": 10121,
+            "bannerName": "Upturned Lips in Rosy Glow",
+            "storageId": 1,
+            "time": 1796377619,
+            "timeISO": "2026-12-04T09:46:59.000Z",
+            "count": 1,
+            "ids": [
+                211006
+            ]
+        },
+        {
+            "bannerId": 10121,
+            "bannerName": "Upturned Lips in Rosy Glow",
+            "storageId": 1,
+            "time": 1796377615,
+            "timeISO": "2026-12-04T09:46:55.000Z",
+            "count": 1,
+            "ids": [
+                212002
+            ]
+        },
+        {
+            "bannerId": 10121,
+            "bannerName": "Upturned Lips in Rosy Glow",
+            "storageId": 1,
+            "time": 1796377612,
+            "timeISO": "2026-12-04T09:46:52.000Z",
+            "count": 1,
+            "ids": [
+                211001
+            ]
+        },
+        {
+            "bannerId": 10121,
+            "bannerName": "Upturned Lips in Rosy Glow",
+            "storageId": 1,
+            "time": 1796377608,
+            "timeISO": "2026-12-04T09:46:48.000Z",
+            "count": 1,
+            "ids": [
+                212009
+            ]
+        },
+        {
+            "bannerId": 10121,
+            "bannerName": "Upturned Lips in Rosy Glow",
+            "storageId": 1,
+            "time": 1796377605,
+            "timeISO": "2026-12-04T09:46:45.000Z",
+            "count": 1,
+            "ids": [
+                212003
+            ]
+        },
+        {
+            "bannerId": 10121,
+            "bannerName": "Upturned Lips in Rosy Glow",
+            "storageId": 1,
+            "time": 1796377600,
+            "timeISO": "2026-12-04T09:46:40.000Z",
+            "count": 1,
+            "ids": [
+                150
+            ]
+        },
+        {
+            "bannerId": 10121,
+            "bannerName": "Upturned Lips in Rosy Glow",
+            "storageId": 1,
+            "time": 1796377597,
+            "timeISO": "2026-12-04T09:46:37.000Z",
+            "count": 1,
+            "ids": [
+                212001
+            ]
+        },
+        {
+            "bannerId": 10121,
+            "bannerName": "Upturned Lips in Rosy Glow",
+            "storageId": 1,
+            "time": 1796377593,
+            "timeISO": "2026-12-04T09:46:33.000Z",
+            "count": 1,
+            "ids": [
+                211008
+            ]
+        },
+        {
+            "bannerId": 10121,
+            "bannerName": "Upturned Lips in Rosy Glow",
+            "storageId": 1,
+            "time": 1796377590,
+            "timeISO": "2026-12-04T09:46:30.000Z",
+            "count": 1,
+            "ids": [
+                212002
+            ]
+        },
+        {
+            "bannerId": 10121,
+            "bannerName": "Upturned Lips in Rosy Glow",
+            "storageId": 1,
+            "time": 1796377586,
+            "timeISO": "2026-12-04T09:46:26.000Z",
+            "count": 1,
+            "ids": [
+                211007
+            ]
+        },
+        {
+            "bannerId": 10121,
+            "bannerName": "Upturned Lips in Rosy Glow",
+            "storageId": 1,
+            "time": 1796377578,
+            "timeISO": "2026-12-04T09:46:18.000Z",
+            "count": 1,
+            "ids": [
+                125
+            ]
+        },
+        {
+            "bannerId": 10121,
+            "bannerName": "Upturned Lips in Rosy Glow",
+            "storageId": 1,
+            "time": 1796377574,
+            "timeISO": "2026-12-04T09:46:14.000Z",
+            "count": 1,
+            "ids": [
+                118
+            ]
+        },
+        {
+            "bannerId": 10121,
+            "bannerName": "Upturned Lips in Rosy Glow",
+            "storageId": 1,
+            "time": 1796377570,
+            "timeISO": "2026-12-04T09:46:10.000Z",
+            "count": 1,
+            "ids": [
+                211003
+            ]
+        },
+        {
+            "bannerId": 10121,
+            "bannerName": "Upturned Lips in Rosy Glow",
+            "storageId": 1,
+            "time": 1796377566,
+            "timeISO": "2026-12-04T09:46:06.000Z",
+            "count": 1,
+            "ids": [
+                211006
+            ]
+        },
+        {
+            "bannerId": 10121,
+            "bannerName": "Upturned Lips in Rosy Glow",
+            "storageId": 1,
+            "time": 1796377563,
+            "timeISO": "2026-12-04T09:46:03.000Z",
+            "count": 1,
+            "ids": [
+                212005
+            ]
+        },
+        {
+            "bannerId": 10121,
+            "bannerName": "Upturned Lips in Rosy Glow",
+            "storageId": 1,
+            "time": 1796377560,
+            "timeISO": "2026-12-04T09:46:00.000Z",
+            "count": 1,
+            "ids": [
+                212001
+            ]
+        },
+        {
+            "bannerId": 10121,
+            "bannerName": "Upturned Lips in Rosy Glow",
+            "storageId": 1,
+            "time": 1796377556,
+            "timeISO": "2026-12-04T09:45:56.000Z",
+            "count": 1,
+            "ids": [
+                108
+            ]
+        },
+        {
+            "bannerId": 10121,
+            "bannerName": "Upturned Lips in Rosy Glow",
+            "storageId": 1,
+            "time": 1796377552,
+            "timeISO": "2026-12-04T09:45:52.000Z",
+            "count": 1,
+            "ids": [
+                212003
+            ]
+        },
+        {
+            "bannerId": 10121,
+            "bannerName": "Upturned Lips in Rosy Glow",
+            "storageId": 1,
+            "time": 1796377549,
+            "timeISO": "2026-12-04T09:45:49.000Z",
+            "count": 1,
+            "ids": [
+                212009
+            ]
+        },
+        {
+            "bannerId": 10121,
+            "bannerName": "Upturned Lips in Rosy Glow",
+            "storageId": 1,
+            "time": 1796377546,
+            "timeISO": "2026-12-04T09:45:46.000Z",
+            "count": 1,
+            "ids": [
+                211006
+            ]
+        },
+        {
+            "bannerId": 10121,
+            "bannerName": "Upturned Lips in Rosy Glow",
+            "storageId": 1,
+            "time": 1796377542,
+            "timeISO": "2026-12-04T09:45:42.000Z",
+            "count": 1,
+            "ids": [
+                211008
+            ]
+        },
+        {
+            "bannerId": 10121,
+            "bannerName": "Upturned Lips in Rosy Glow",
+            "storageId": 1,
+            "time": 1796377539,
+            "timeISO": "2026-12-04T09:45:39.000Z",
+            "count": 1,
+            "ids": [
+                211002
+            ]
+        },
+        {
+            "bannerId": 10121,
+            "bannerName": "Upturned Lips in Rosy Glow",
+            "storageId": 1,
+            "time": 1796377536,
+            "timeISO": "2026-12-04T09:45:36.000Z",
+            "count": 1,
+            "ids": [
+                212006
+            ]
+        },
+        {
+            "bannerId": 10121,
+            "bannerName": "Upturned Lips in Rosy Glow",
+            "storageId": 1,
+            "time": 1796377532,
+            "timeISO": "2026-12-04T09:45:32.000Z",
+            "count": 1,
+            "ids": [
+                211006
+            ]
+        },
+        {
+            "bannerId": 10121,
+            "bannerName": "Upturned Lips in Rosy Glow",
+            "storageId": 1,
+            "time": 1796377529,
+            "timeISO": "2026-12-04T09:45:29.000Z",
+            "count": 1,
+            "ids": [
+                212010
+            ]
+        },
+        {
+            "bannerId": 10121,
+            "bannerName": "Upturned Lips in Rosy Glow",
+            "storageId": 1,
+            "time": 1796377526,
+            "timeISO": "2026-12-04T09:45:26.000Z",
+            "count": 1,
+            "ids": [
+                212006
+            ]
+        },
+        {
+            "bannerId": 10121,
+            "bannerName": "Upturned Lips in Rosy Glow",
+            "storageId": 1,
+            "time": 1796377522,
+            "timeISO": "2026-12-04T09:45:22.000Z",
+            "count": 1,
+            "ids": [
+                112
+            ]
+        },
+        {
+            "bannerId": 10121,
+            "bannerName": "Upturned Lips in Rosy Glow",
+            "storageId": 1,
+            "time": 1796377518,
+            "timeISO": "2026-12-04T09:45:18.000Z",
+            "count": 1,
+            "ids": [
+                212010
+            ]
+        },
+        {
+            "bannerId": 10121,
+            "bannerName": "Upturned Lips in Rosy Glow",
+            "storageId": 1,
+            "time": 1796377515,
+            "timeISO": "2026-12-04T09:45:15.000Z",
+            "count": 1,
+            "ids": [
+                211001
+            ]
+        },
+        {
+            "bannerId": 10121,
+            "bannerName": "Upturned Lips in Rosy Glow",
+            "storageId": 1,
+            "time": 1796377512,
+            "timeISO": "2026-12-04T09:45:12.000Z",
+            "count": 1,
+            "ids": [
+                211007
+            ]
+        },
+        {
+            "bannerId": 10121,
+            "bannerName": "Upturned Lips in Rosy Glow",
+            "storageId": 1,
+            "time": 1796377509,
+            "timeISO": "2026-12-04T09:45:09.000Z",
+            "count": 1,
+            "ids": [
+                212007
+            ]
+        },
+        {
+            "bannerId": 10121,
+            "bannerName": "Upturned Lips in Rosy Glow",
+            "storageId": 1,
+            "time": 1796377505,
+            "timeISO": "2026-12-04T09:45:05.000Z",
+            "count": 1,
+            "ids": [
+                211001
+            ]
+        },
+        {
+            "bannerId": 10121,
+            "bannerName": "Upturned Lips in Rosy Glow",
+            "storageId": 1,
+            "time": 1796377502,
+            "timeISO": "2026-12-04T09:45:02.000Z",
+            "count": 1,
+            "ids": [
+                212009
+            ]
+        },
+        {
+            "bannerId": 10121,
+            "bannerName": "Upturned Lips in Rosy Glow",
+            "storageId": 1,
+            "time": 1796377499,
+            "timeISO": "2026-12-04T09:44:59.000Z",
+            "count": 1,
+            "ids": [
+                212008
+            ]
+        },
+        {
+            "bannerId": 10121,
+            "bannerName": "Upturned Lips in Rosy Glow",
+            "storageId": 1,
+            "time": 1796377495,
+            "timeISO": "2026-12-04T09:44:55.000Z",
+            "count": 1,
+            "ids": [
+                211001
+            ]
+        },
+        {
+            "bannerId": 10121,
+            "bannerName": "Upturned Lips in Rosy Glow",
+            "storageId": 1,
+            "time": 1796377492,
+            "timeISO": "2026-12-04T09:44:52.000Z",
+            "count": 1,
+            "ids": [
+                211003
+            ]
+        },
+        {
+            "bannerId": 10121,
+            "bannerName": "Upturned Lips in Rosy Glow",
+            "storageId": 1,
+            "time": 1796377489,
+            "timeISO": "2026-12-04T09:44:49.000Z",
+            "count": 1,
+            "ids": [
+                112
+            ]
+        },
+        {
+            "bannerId": 10121,
+            "bannerName": "Upturned Lips in Rosy Glow",
+            "storageId": 1,
+            "time": 1796377485,
+            "timeISO": "2026-12-04T09:44:45.000Z",
+            "count": 1,
+            "ids": [
+                211004
+            ]
+        },
+        {
+            "bannerId": 10121,
+            "bannerName": "Upturned Lips in Rosy Glow",
+            "storageId": 1,
+            "time": 1796377481,
+            "timeISO": "2026-12-04T09:44:41.000Z",
+            "count": 1,
+            "ids": [
+                212002
+            ]
+        },
+        {
+            "bannerId": 10121,
+            "bannerName": "Upturned Lips in Rosy Glow",
+            "storageId": 1,
+            "time": 1796377478,
+            "timeISO": "2026-12-04T09:44:38.000Z",
+            "count": 1,
+            "ids": [
+                211002
+            ]
+        },
+        {
+            "bannerId": 10121,
+            "bannerName": "Upturned Lips in Rosy Glow",
+            "storageId": 1,
+            "time": 1796377475,
+            "timeISO": "2026-12-04T09:44:35.000Z",
+            "count": 1,
+            "ids": [
+                211007
+            ]
+        },
+        {
+            "bannerId": 10121,
+            "bannerName": "Upturned Lips in Rosy Glow",
+            "storageId": 1,
+            "time": 1796377471,
+            "timeISO": "2026-12-04T09:44:31.000Z",
+            "count": 1,
+            "ids": [
+                211003
+            ]
+        },
+        {
+            "bannerId": 10121,
+            "bannerName": "Upturned Lips in Rosy Glow",
+            "storageId": 1,
+            "time": 1796377468,
+            "timeISO": "2026-12-04T09:44:28.000Z",
+            "count": 1,
+            "ids": [
+                212002
+            ]
+        },
+        {
+            "bannerId": 10121,
+            "bannerName": "Upturned Lips in Rosy Glow",
+            "storageId": 1,
+            "time": 1796377465,
+            "timeISO": "2026-12-04T09:44:25.000Z",
+            "count": 1,
+            "ids": [
+                211005
+            ]
+        },
+        {
+            "bannerId": 10121,
+            "bannerName": "Upturned Lips in Rosy Glow",
+            "storageId": 1,
+            "time": 1796377461,
+            "timeISO": "2026-12-04T09:44:21.000Z",
+            "count": 1,
+            "ids": [
+                213013
+            ]
+        },
+        {
+            "bannerId": 10121,
+            "bannerName": "Upturned Lips in Rosy Glow",
+            "storageId": 1,
+            "time": 1796377458,
+            "timeISO": "2026-12-04T09:44:18.000Z",
+            "count": 1,
+            "ids": [
+                112
+            ]
+        },
+        {
+            "bannerId": 10121,
+            "bannerName": "Upturned Lips in Rosy Glow",
+            "storageId": 1,
+            "time": 1796377454,
+            "timeISO": "2026-12-04T09:44:14.000Z",
+            "count": 1,
+            "ids": [
+                211007
+            ]
+        },
+        {
+            "bannerId": 10121,
+            "bannerName": "Upturned Lips in Rosy Glow",
+            "storageId": 1,
+            "time": 1796377451,
+            "timeISO": "2026-12-04T09:44:11.000Z",
+            "count": 1,
+            "ids": [
+                211001
+            ]
+        },
+        {
+            "bannerId": 10121,
+            "bannerName": "Upturned Lips in Rosy Glow",
+            "storageId": 1,
+            "time": 1796377447,
+            "timeISO": "2026-12-04T09:44:07.000Z",
+            "count": 1,
+            "ids": [
+                212008
+            ]
+        },
+        {
+            "bannerId": 10121,
+            "bannerName": "Upturned Lips in Rosy Glow",
+            "storageId": 1,
+            "time": 1796377444,
+            "timeISO": "2026-12-04T09:44:04.000Z",
+            "count": 1,
+            "ids": [
+                211002
+            ]
+        },
+        {
+            "bannerId": 10121,
+            "bannerName": "Upturned Lips in Rosy Glow",
+            "storageId": 1,
+            "time": 1796377440,
+            "timeISO": "2026-12-04T09:44:00.000Z",
+            "count": 1,
+            "ids": [
+                212003
+            ]
+        },
+        {
+            "bannerId": 10121,
+            "bannerName": "Upturned Lips in Rosy Glow",
+            "storageId": 1,
+            "time": 1796377437,
+            "timeISO": "2026-12-04T09:43:57.000Z",
+            "count": 1,
+            "ids": [
+                212007
+            ]
+        },
+        {
+            "bannerId": 10121,
+            "bannerName": "Upturned Lips in Rosy Glow",
+            "storageId": 1,
+            "time": 1796377434,
+            "timeISO": "2026-12-04T09:43:54.000Z",
+            "count": 1,
+            "ids": [
+                211002
+            ]
+        },
+        {
+            "bannerId": 10121,
+            "bannerName": "Upturned Lips in Rosy Glow",
+            "storageId": 1,
+            "time": 1796377430,
+            "timeISO": "2026-12-04T09:43:50.000Z",
+            "count": 1,
+            "ids": [
+                211006
+            ]
+        },
+        {
+            "bannerId": 10121,
+            "bannerName": "Upturned Lips in Rosy Glow",
+            "storageId": 1,
+            "time": 1796377427,
+            "timeISO": "2026-12-04T09:43:47.000Z",
+            "count": 1,
+            "ids": [
+                211006
+            ]
+        },
+        {
+            "bannerId": 10121,
+            "bannerName": "Upturned Lips in Rosy Glow",
+            "storageId": 1,
+            "time": 1796377423,
+            "timeISO": "2026-12-04T09:43:43.000Z",
+            "count": 1,
+            "ids": [
+                127
+            ]
+        },
+        {
+            "bannerId": 10121,
+            "bannerName": "Upturned Lips in Rosy Glow",
+            "storageId": 1,
+            "time": 1796377420,
+            "timeISO": "2026-12-04T09:43:40.000Z",
+            "count": 1,
+            "ids": [
+                212001
+            ]
+        },
+        {
+            "bannerId": 10121,
+            "bannerName": "Upturned Lips in Rosy Glow",
+            "storageId": 1,
+            "time": 1796377417,
+            "timeISO": "2026-12-04T09:43:37.000Z",
+            "count": 1,
+            "ids": [
+                212003
+            ]
+        },
+        {
+            "bannerId": 10121,
+            "bannerName": "Upturned Lips in Rosy Glow",
+            "storageId": 1,
+            "time": 1796377414,
+            "timeISO": "2026-12-04T09:43:34.000Z",
+            "count": 1,
+            "ids": [
+                212003
+            ]
+        },
+        {
+            "bannerId": 10121,
+            "bannerName": "Upturned Lips in Rosy Glow",
+            "storageId": 1,
+            "time": 1796377410,
+            "timeISO": "2026-12-04T09:43:30.000Z",
+            "count": 1,
+            "ids": [
+                211007
+            ]
+        },
+        {
+            "bannerId": 10121,
+            "bannerName": "Upturned Lips in Rosy Glow",
+            "storageId": 1,
+            "time": 1796377407,
+            "timeISO": "2026-12-04T09:43:27.000Z",
+            "count": 1,
+            "ids": [
+                211001
+            ]
+        },
+        {
+            "bannerId": 10121,
+            "bannerName": "Upturned Lips in Rosy Glow",
+            "storageId": 1,
+            "time": 1796377402,
+            "timeISO": "2026-12-04T09:43:22.000Z",
+            "count": 1,
+            "ids": [
+                212009
+            ]
+        },
+        {
+            "bannerId": 10121,
+            "bannerName": "Upturned Lips in Rosy Glow",
+            "storageId": 1,
+            "time": 1796377398,
+            "timeISO": "2026-12-04T09:43:18.000Z",
+            "count": 1,
+            "ids": [
+                211002
+            ]
+        },
+        {
+            "bannerId": 10121,
+            "bannerName": "Upturned Lips in Rosy Glow",
+            "storageId": 1,
+            "time": 1796377392,
+            "timeISO": "2026-12-04T09:43:12.000Z",
+            "count": 1,
+            "ids": [
+                211008
+            ]
+        },
+        {
+            "bannerId": 10121,
+            "bannerName": "Upturned Lips in Rosy Glow",
+            "storageId": 1,
+            "time": 1796377387,
+            "timeISO": "2026-12-04T09:43:07.000Z",
+            "count": 1,
+            "ids": [
+                212002
+            ]
+        },
+        {
+            "bannerId": 10121,
+            "bannerName": "Upturned Lips in Rosy Glow",
+            "storageId": 1,
+            "time": 1796377381,
+            "timeISO": "2026-12-04T09:43:01.000Z",
+            "count": 1,
+            "ids": [
+                108
+            ]
+        },
+        {
+            "bannerId": 10121,
+            "bannerName": "Upturned Lips in Rosy Glow",
+            "storageId": 1,
+            "time": 1796377371,
+            "timeISO": "2026-12-04T09:42:51.000Z",
+            "count": 1,
+            "ids": [
+                212002
+            ]
+        },
+        {
+            "bannerId": 10121,
+            "bannerName": "Upturned Lips in Rosy Glow",
+            "storageId": 1,
+            "time": 1796377366,
+            "timeISO": "2026-12-04T09:42:46.000Z",
+            "count": 1,
+            "ids": [
+                212003
+            ]
+        },
+        {
+            "bannerId": 10121,
+            "bannerName": "Upturned Lips in Rosy Glow",
+            "storageId": 1,
+            "time": 1796377361,
+            "timeISO": "2026-12-04T09:42:41.000Z",
+            "count": 1,
+            "ids": [
+                212010
+            ]
+        },
+        {
+            "bannerId": 10121,
+            "bannerName": "Upturned Lips in Rosy Glow",
+            "storageId": 1,
+            "time": 1796377349,
+            "timeISO": "2026-12-04T09:42:29.000Z",
+            "count": 1,
+            "ids": [
+                211008
+            ]
+        },
+        {
+            "bannerId": 10121,
+            "bannerName": "Upturned Lips in Rosy Glow",
+            "storageId": 1,
+            "time": 1796377345,
+            "timeISO": "2026-12-04T09:42:25.000Z",
+            "count": 1,
+            "ids": [
+                211005
+            ]
+        },
+        {
+            "bannerId": 10121,
+            "bannerName": "Upturned Lips in Rosy Glow",
+            "storageId": 1,
+            "time": 1796377339,
+            "timeISO": "2026-12-04T09:42:19.000Z",
+            "count": 1,
+            "ids": [
+                212003
+            ]
+        },
+        {
+            "bannerId": 10121,
+            "bannerName": "Upturned Lips in Rosy Glow",
+            "storageId": 1,
+            "time": 1796377335,
+            "timeISO": "2026-12-04T09:42:15.000Z",
+            "count": 1,
+            "ids": [
+                212008
+            ]
+        },
+        {
+            "bannerId": 10121,
+            "bannerName": "Upturned Lips in Rosy Glow",
+            "storageId": 1,
+            "time": 1796377330,
+            "timeISO": "2026-12-04T09:42:10.000Z",
+            "count": 1,
+            "ids": [
+                212009
+            ]
+        },
+        {
+            "bannerId": 10121,
+            "bannerName": "Upturned Lips in Rosy Glow",
+            "storageId": 1,
+            "time": 1796377325,
+            "timeISO": "2026-12-04T09:42:05.000Z",
+            "count": 1,
+            "ids": [
+                212008
+            ]
+        },
+        {
+            "bannerId": 2,
+            "bannerName": "Memories Rewind",
+            "storageId": 4,
+            "time": 1796377272,
+            "timeISO": "2026-12-04T09:41:12.000Z",
+            "count": 1,
+            "ids": [
+                212002
+            ]
+        },
+        {
+            "bannerId": 2,
+            "bannerName": "Memories Rewind",
+            "storageId": 4,
+            "time": 1796377267,
+            "timeISO": "2026-12-04T09:41:07.000Z",
+            "count": 1,
+            "ids": [
+                213019
+            ]
+        },
+        {
+            "bannerId": 2,
+            "bannerName": "Memories Rewind",
+            "storageId": 4,
+            "time": 1796377262,
+            "timeISO": "2026-12-04T09:41:02.000Z",
+            "count": 10,
+            "ids": [
+                213020,
+                211004,
+                212007,
+                211008,
+                211004,
+                212005,
+                212001,
+                211006,
+                211008,
+                212002
+            ]
+        },
+        {
+            "bannerId": 2,
+            "bannerName": "Memories Rewind",
+            "storageId": 4,
+            "time": 1796377253,
+            "timeISO": "2026-12-04T09:40:53.000Z",
+            "count": 10,
+            "ids": [
+                211002,
+                212008,
+                212007,
+                212007,
+                212002,
+                212006,
+                213005,
+                212006,
+                212005,
+                211001
+            ]
+        },
+        {
+            "bannerId": 10121,
+            "bannerName": "Upturned Lips in Rosy Glow",
+            "storageId": 1,
+            "time": 1796377191,
+            "timeISO": "2026-12-04T09:39:51.000Z",
+            "count": 1,
+            "ids": [
+                141
+            ]
+        },
+        {
+            "bannerId": 10121,
+            "bannerName": "Upturned Lips in Rosy Glow",
+            "storageId": 1,
+            "time": 1796377186,
+            "timeISO": "2026-12-04T09:39:46.000Z",
+            "count": 1,
+            "ids": [
+                212010
+            ]
+        },
+        {
+            "bannerId": 10121,
+            "bannerName": "Upturned Lips in Rosy Glow",
+            "storageId": 1,
+            "time": 1796377181,
+            "timeISO": "2026-12-04T09:39:41.000Z",
+            "count": 1,
+            "ids": [
+                211002
+            ]
+        },
+        {
+            "bannerId": 10121,
+            "bannerName": "Upturned Lips in Rosy Glow",
+            "storageId": 1,
+            "time": 1796377176,
+            "timeISO": "2026-12-04T09:39:36.000Z",
+            "count": 1,
+            "ids": [
+                212007
+            ]
+        },
+        {
+            "bannerId": 10121,
+            "bannerName": "Upturned Lips in Rosy Glow",
+            "storageId": 1,
+            "time": 1796377169,
+            "timeISO": "2026-12-04T09:39:29.000Z",
+            "count": 1,
+            "ids": [
+                211003
+            ]
+        },
+        {
+            "bannerId": 10121,
+            "bannerName": "Upturned Lips in Rosy Glow",
+            "storageId": 1,
+            "time": 1796377161,
+            "timeISO": "2026-12-04T09:39:21.000Z",
+            "count": 1,
+            "ids": [
+                212003
+            ]
+        },
+        {
+            "bannerId": 10121,
+            "bannerName": "Upturned Lips in Rosy Glow",
+            "storageId": 1,
+            "time": 1796377150,
+            "timeISO": "2026-12-04T09:39:10.000Z",
+            "count": 1,
+            "ids": [
+                211005
+            ]
+        },
+        {
+            "bannerId": 10121,
+            "bannerName": "Upturned Lips in Rosy Glow",
+            "storageId": 1,
+            "time": 1796377136,
+            "timeISO": "2026-12-04T09:38:56.000Z",
+            "count": 10,
+            "ids": [
+                211004,
+                212010,
+                212007,
+                212003,
+                212003,
+                212010,
+                212002,
+                211004,
+                212006,
+                120
+            ]
+        },
         {
             "bannerId": 2,
             "bannerName": "Memories Rewind",
