@@ -147464,7 +147464,7 @@
             }
         },
         "tw": {
-            "LastRefreshTime": "1796514629",
+            "LastRefreshTime": "1796515229",
             "Rank": [
                 {
                     "Id": "900334820",
@@ -148774,7 +148774,7 @@
                     "Id": "907702995",
                     "NickName": "發霉的理想",
                     "HeadIcon": 130006,
-                    "Score": 2355905,
+                    "Score": 2366023,
                     "Rank": 5,
                     "TitlePrefix": 27,
                     "TitleSuffix": 28,
@@ -148937,7 +148937,7 @@
                             "BuildCode": "AAAAogAAAHMAAABrzbADaYbBiAQMAGyIAAAI"
                         },
                         {
-                            "BuildScore": 10395,
+                            "BuildScore": 11025,
                             "Chars": [
                                 {
                                     "Id": 156,
@@ -148952,27 +148952,31 @@
                                     "Level": 90
                                 }
                             ],
-                            "LevelScore": 745408,
+                            "LevelScore": 755526,
                             "LevelId": 31,
                             "Discs": [
                                 214068,
-                                214036,
+                                214023,
                                 214037,
                                 214033,
                                 214069,
-                                214052
+                                214036
                             ],
                             "Potentials": [
-                                {
-                                    "PotentialId": 515602,
-                                    "Level": 1
-                                },
                                 {
                                     "PotentialId": 515601,
                                     "Level": 1
                                 },
                                 {
-                                    "PotentialId": 515610,
+                                    "PotentialId": 515602,
+                                    "Level": 1
+                                },
+                                {
+                                    "PotentialId": 515606,
+                                    "Level": 6
+                                },
+                                {
+                                    "PotentialId": 515613,
                                     "Level": 6
                                 },
                                 {
@@ -148984,20 +148988,12 @@
                                     "Level": 6
                                 },
                                 {
-                                    "PotentialId": 515606,
-                                    "Level": 6
-                                },
-                                {
-                                    "PotentialId": 515613,
-                                    "Level": 6
-                                },
-                                {
                                     "PotentialId": 515611,
-                                    "Level": 2
+                                    "Level": 1
                                 },
                                 {
-                                    "PotentialId": 515609,
-                                    "Level": 1
+                                    "PotentialId": 515610,
+                                    "Level": 3
                                 },
                                 {
                                     "PotentialId": 515924,
@@ -149008,24 +149004,20 @@
                                     "Level": 1
                                 },
                                 {
-                                    "PotentialId": 515926,
-                                    "Level": 6
-                                },
-                                {
-                                    "PotentialId": 515929,
-                                    "Level": 6
-                                },
-                                {
                                     "PotentialId": 515933,
                                     "Level": 6
                                 },
                                 {
-                                    "PotentialId": 515942,
+                                    "PotentialId": 515926,
                                     "Level": 6
                                 },
                                 {
-                                    "PotentialId": 515928,
-                                    "Level": 1
+                                    "PotentialId": 515942,
+                                    "Level": 5
+                                },
+                                {
+                                    "PotentialId": 515929,
+                                    "Level": 4
                                 },
                                 {
                                     "PotentialId": 514922,
@@ -149034,10 +149026,6 @@
                                 {
                                     "PotentialId": 514923,
                                     "Level": 1
-                                },
-                                {
-                                    "PotentialId": 514933,
-                                    "Level": 6
                                 },
                                 {
                                     "PotentialId": 514931,
@@ -149052,50 +149040,46 @@
                                     "Level": 1
                                 },
                                 {
-                                    "PotentialId": 514929,
-                                    "Level": 2
+                                    "PotentialId": 514933,
+                                    "Level": 6
                                 }
                             ],
                             "Notes": [
                                 {
                                     "Tid": 90012,
-                                    "Qty": 36
+                                    "Qty": 32
                                 },
                                 {
                                     "Tid": 90021,
-                                    "Qty": 51
+                                    "Qty": 72
                                 },
                                 {
                                     "Tid": 90016,
-                                    "Qty": 30
-                                },
-                                {
-                                    "Tid": 90015,
-                                    "Qty": 3
+                                    "Qty": 72
                                 },
                                 {
                                     "Tid": 90017,
-                                    "Qty": 40
+                                    "Qty": 34
                                 },
                                 {
                                     "Tid": 90011,
-                                    "Qty": 30
+                                    "Qty": 32
                                 },
                                 {
                                     "Tid": 90013,
-                                    "Qty": 11
+                                    "Qty": 5
                                 }
                             ],
                             "ActiveSecondaryIds": [
-                                4068102,
+                                4068105,
                                 4068202,
-                                4036103,
-                                4036202,
-                                4037102,
+                                4023102,
+                                4023202,
+                                4037105,
                                 4037202
                             ],
-                            "RecordRank": "35",
-                            "BuildCode": "AAAAnAAAAJ8AAACVwYArbAaRgQBsMGAAOywA"
+                            "RecordRank": "37",
+                            "BuildCode": "AAAAnAAAAJ8AAACVwYAHPAaRgABMKGAAOwwA"
                         }
                     ],
                     "Honors": [
@@ -179766,7 +179750,7 @@
                     ]
                 }
             ],
-            "Total": 3741,
+            "Total": 3743,
             "UsageByFloor": {
                 "30": [
                     {
@@ -187645,8 +187629,8 @@
                                 "id": "907702995",
                                 "name": "發霉的理想",
                                 "rank": 5,
-                                "teamScore": 745408,
-                                "score": 745408
+                                "teamScore": 755526,
+                                "score": 755526
                             },
                             {
                                 "id": "900830184",
@@ -189376,8 +189360,8 @@
                                 "id": "907702995",
                                 "name": "發霉的理想",
                                 "rank": 5,
-                                "teamScore": 745408,
-                                "score": 745408
+                                "teamScore": 755526,
+                                "score": 755526
                             },
                             {
                                 "id": "900830184",
@@ -192706,8 +192690,8 @@
                                 "id": "907702995",
                                 "name": "發霉的理想",
                                 "rank": 5,
-                                "teamScore": 745408,
-                                "score": 745408
+                                "teamScore": 755526,
+                                "score": 755526
                             },
                             {
                                 "id": "900830184",
@@ -192783,9 +192767,7 @@
                                 "p515929": 8,
                                 "p514922": 8,
                                 "p515927": 5,
-                                "p514929": 4,
-                                "p515609": 1,
-                                "p515928": 1,
+                                "p514929": 3,
                                 "p514924": 1,
                                 "p515603": 1
                             },
@@ -192798,10 +192780,10 @@
                                 "p515933": 9,
                                 "p514931": 9,
                                 "p514932": 9,
-                                "p515610": 8,
                                 "p515942": 8,
                                 "p515929": 8,
                                 "p514933": 8,
+                                "p515610": 7,
                                 "p515611": 1
                             },
                             "low": {
@@ -192814,9 +192796,8 @@
                                 "p514922": 8,
                                 "p515611": 7,
                                 "p515927": 5,
-                                "p514929": 4,
-                                "p515609": 1,
-                                "p515928": 1,
+                                "p514929": 3,
+                                "p515610": 1,
                                 "p515942": 1,
                                 "p514924": 1,
                                 "p515603": 1,
@@ -192827,19 +192808,19 @@
                             "all": {
                                 "d214037": 9,
                                 "d214036": 8,
+                                "d214023": 7,
                                 "d214042": 7,
                                 "d214044": 6,
                                 "d214033": 6,
-                                "d214023": 6,
                                 "d214068": 4,
                                 "d214069": 3,
-                                "d214052": 3,
-                                "d214054": 2
+                                "d214054": 2,
+                                "d214052": 2
                             },
                             "main": {
                                 "d214037": 9,
-                                "d214036": 6,
-                                "d214023": 5,
+                                "d214023": 6,
+                                "d214036": 5,
                                 "d214068": 4,
                                 "d214054": 2,
                                 "d214044": 1
@@ -192849,8 +192830,8 @@
                                 "d214033": 6,
                                 "d214044": 5,
                                 "d214069": 3,
-                                "d214052": 3,
-                                "d214036": 2,
+                                "d214036": 3,
+                                "d214052": 2,
                                 "d214023": 1
                             }
                         }
@@ -195987,8 +195968,8 @@
                                 "id": "907702995",
                                 "name": "發霉的理想",
                                 "rank": 5,
-                                "teamScore": 745408,
-                                "score": 745408
+                                "teamScore": 755526,
+                                "score": 755526
                             },
                             {
                                 "id": "900830184",
@@ -196064,9 +196045,7 @@
                                 "p515929": 8,
                                 "p514922": 8,
                                 "p515927": 5,
-                                "p514929": 4,
-                                "p515609": 1,
-                                "p515928": 1,
+                                "p514929": 3,
                                 "p514924": 1,
                                 "p515603": 1
                             },
@@ -196079,10 +196058,10 @@
                                 "p515933": 9,
                                 "p514931": 9,
                                 "p514932": 9,
-                                "p515610": 8,
                                 "p515942": 8,
                                 "p515929": 8,
                                 "p514933": 8,
+                                "p515610": 7,
                                 "p515611": 1
                             },
                             "low": {
@@ -196095,9 +196074,8 @@
                                 "p514922": 8,
                                 "p515611": 7,
                                 "p515927": 5,
-                                "p514929": 4,
-                                "p515609": 1,
-                                "p515928": 1,
+                                "p514929": 3,
+                                "p515610": 1,
                                 "p515942": 1,
                                 "p514924": 1,
                                 "p515603": 1,
@@ -196108,19 +196086,19 @@
                             "all": {
                                 "d214037": 9,
                                 "d214036": 8,
+                                "d214023": 7,
                                 "d214042": 7,
                                 "d214044": 6,
                                 "d214033": 6,
-                                "d214023": 6,
                                 "d214068": 4,
                                 "d214069": 3,
-                                "d214052": 3,
-                                "d214054": 2
+                                "d214054": 2,
+                                "d214052": 2
                             },
                             "main": {
                                 "d214037": 9,
-                                "d214036": 6,
-                                "d214023": 5,
+                                "d214023": 6,
+                                "d214036": 5,
                                 "d214068": 4,
                                 "d214054": 2,
                                 "d214044": 1
@@ -196130,8 +196108,8 @@
                                 "d214033": 6,
                                 "d214044": 5,
                                 "d214069": 3,
-                                "d214052": 3,
-                                "d214036": 2,
+                                "d214036": 3,
+                                "d214052": 2,
                                 "d214023": 1
                             }
                         }
@@ -272513,11 +272491,336 @@
                     ]
                 },
                 {
+                    "Id": "907702995",
+                    "NickName": "發霉的理想 (TW)",
+                    "HeadIcon": 130006,
+                    "Score": 2366023,
+                    "Rank": 84,
+                    "TitlePrefix": 27,
+                    "TitleSuffix": 28,
+                    "Teams": [
+                        {
+                            "BuildScore": 11355,
+                            "Chars": [
+                                {
+                                    "Id": 162,
+                                    "Level": 90
+                                },
+                                {
+                                    "Id": 115,
+                                    "Level": 90
+                                },
+                                {
+                                    "Id": 107,
+                                    "Level": 90
+                                }
+                            ],
+                            "LevelScore": 1610497,
+                            "LevelId": 30,
+                            "Discs": [
+                                214038,
+                                214066,
+                                214067,
+                                214030,
+                                214051,
+                                214020
+                            ],
+                            "Potentials": [
+                                {
+                                    "PotentialId": 516201,
+                                    "Level": 1
+                                },
+                                {
+                                    "PotentialId": 516202,
+                                    "Level": 1
+                                },
+                                {
+                                    "PotentialId": 516211,
+                                    "Level": 6
+                                },
+                                {
+                                    "PotentialId": 516212,
+                                    "Level": 6
+                                },
+                                {
+                                    "PotentialId": 516207,
+                                    "Level": 6
+                                },
+                                {
+                                    "PotentialId": 516206,
+                                    "Level": 6
+                                },
+                                {
+                                    "PotentialId": 516243,
+                                    "Level": 6
+                                },
+                                {
+                                    "PotentialId": 516213,
+                                    "Level": 4
+                                },
+                                {
+                                    "PotentialId": 516205,
+                                    "Level": 6
+                                },
+                                {
+                                    "PotentialId": 516241,
+                                    "Level": 6
+                                },
+                                {
+                                    "PotentialId": 511521,
+                                    "Level": 1
+                                },
+                                {
+                                    "PotentialId": 511522,
+                                    "Level": 1
+                                },
+                                {
+                                    "PotentialId": 511526,
+                                    "Level": 6
+                                },
+                                {
+                                    "PotentialId": 511531,
+                                    "Level": 1
+                                },
+                                {
+                                    "PotentialId": 511533,
+                                    "Level": 6
+                                },
+                                {
+                                    "PotentialId": 511527,
+                                    "Level": 1
+                                },
+                                {
+                                    "PotentialId": 510723,
+                                    "Level": 1
+                                },
+                                {
+                                    "PotentialId": 510722,
+                                    "Level": 1
+                                },
+                                {
+                                    "PotentialId": 510725,
+                                    "Level": 6
+                                },
+                                {
+                                    "PotentialId": 510726,
+                                    "Level": 2
+                                },
+                                {
+                                    "PotentialId": 510742,
+                                    "Level": 1
+                                },
+                                {
+                                    "PotentialId": 510727,
+                                    "Level": 1
+                                }
+                            ],
+                            "Notes": [
+                                {
+                                    "Tid": 90012,
+                                    "Qty": 46
+                                },
+                                {
+                                    "Tid": 90022,
+                                    "Qty": 70
+                                },
+                                {
+                                    "Tid": 90016,
+                                    "Qty": 87
+                                },
+                                {
+                                    "Tid": 90014,
+                                    "Qty": 35
+                                },
+                                {
+                                    "Tid": 90011,
+                                    "Qty": 1
+                                },
+                                {
+                                    "Tid": 90017,
+                                    "Qty": 3
+                                },
+                                {
+                                    "Tid": 90013,
+                                    "Qty": 3
+                                }
+                            ],
+                            "ActiveSecondaryIds": [
+                                4038105,
+                                4038203,
+                                4066105,
+                                4066203,
+                                4067102,
+                                4067202
+                            ],
+                            "RecordRank": "38",
+                            "BuildCode": "AAAAogAAAHMAAABrzbADaYbBiAQMAGyIAAAI"
+                        },
+                        {
+                            "BuildScore": 11025,
+                            "Chars": [
+                                {
+                                    "Id": 156,
+                                    "Level": 90
+                                },
+                                {
+                                    "Id": 159,
+                                    "Level": 90
+                                },
+                                {
+                                    "Id": 149,
+                                    "Level": 90
+                                }
+                            ],
+                            "LevelScore": 755526,
+                            "LevelId": 31,
+                            "Discs": [
+                                214068,
+                                214023,
+                                214037,
+                                214033,
+                                214069,
+                                214036
+                            ],
+                            "Potentials": [
+                                {
+                                    "PotentialId": 515601,
+                                    "Level": 1
+                                },
+                                {
+                                    "PotentialId": 515602,
+                                    "Level": 1
+                                },
+                                {
+                                    "PotentialId": 515606,
+                                    "Level": 6
+                                },
+                                {
+                                    "PotentialId": 515613,
+                                    "Level": 6
+                                },
+                                {
+                                    "PotentialId": 515612,
+                                    "Level": 6
+                                },
+                                {
+                                    "PotentialId": 515643,
+                                    "Level": 6
+                                },
+                                {
+                                    "PotentialId": 515611,
+                                    "Level": 1
+                                },
+                                {
+                                    "PotentialId": 515610,
+                                    "Level": 3
+                                },
+                                {
+                                    "PotentialId": 515924,
+                                    "Level": 1
+                                },
+                                {
+                                    "PotentialId": 515921,
+                                    "Level": 1
+                                },
+                                {
+                                    "PotentialId": 515933,
+                                    "Level": 6
+                                },
+                                {
+                                    "PotentialId": 515926,
+                                    "Level": 6
+                                },
+                                {
+                                    "PotentialId": 515942,
+                                    "Level": 5
+                                },
+                                {
+                                    "PotentialId": 515929,
+                                    "Level": 4
+                                },
+                                {
+                                    "PotentialId": 514922,
+                                    "Level": 1
+                                },
+                                {
+                                    "PotentialId": 514923,
+                                    "Level": 1
+                                },
+                                {
+                                    "PotentialId": 514931,
+                                    "Level": 6
+                                },
+                                {
+                                    "PotentialId": 514932,
+                                    "Level": 6
+                                },
+                                {
+                                    "PotentialId": 514930,
+                                    "Level": 1
+                                },
+                                {
+                                    "PotentialId": 514933,
+                                    "Level": 6
+                                }
+                            ],
+                            "Notes": [
+                                {
+                                    "Tid": 90012,
+                                    "Qty": 32
+                                },
+                                {
+                                    "Tid": 90021,
+                                    "Qty": 72
+                                },
+                                {
+                                    "Tid": 90016,
+                                    "Qty": 72
+                                },
+                                {
+                                    "Tid": 90017,
+                                    "Qty": 34
+                                },
+                                {
+                                    "Tid": 90011,
+                                    "Qty": 32
+                                },
+                                {
+                                    "Tid": 90013,
+                                    "Qty": 5
+                                }
+                            ],
+                            "ActiveSecondaryIds": [
+                                4068105,
+                                4068202,
+                                4023102,
+                                4023202,
+                                4037105,
+                                4037202
+                            ],
+                            "RecordRank": "37",
+                            "BuildCode": "AAAAnAAAAJ8AAACVwYAHPAaRgABMKGAAOwwA"
+                        }
+                    ],
+                    "Honors": [
+                        {
+                            "Id": 111010
+                        },
+                        {
+                            "Id": 116010
+                        },
+                        {
+                            "Id": 112155,
+                            "AffinityLV": 23
+                        }
+                    ]
+                },
+                {
                     "Id": "300476227",
                     "NickName": "アルメ (JP)",
                     "HeadIcon": 130008,
                     "Score": 2358508,
-                    "Rank": 84,
+                    "Rank": 85,
                     "TitlePrefix": 13,
                     "TitleSuffix": 14,
                     "Teams": [
@@ -272828,347 +273131,6 @@
                         {
                             "Id": 112133,
                             "AffinityLV": 45
-                        }
-                    ]
-                },
-                {
-                    "Id": "907702995",
-                    "NickName": "發霉的理想 (TW)",
-                    "HeadIcon": 130006,
-                    "Score": 2355905,
-                    "Rank": 85,
-                    "TitlePrefix": 27,
-                    "TitleSuffix": 28,
-                    "Teams": [
-                        {
-                            "BuildScore": 11355,
-                            "Chars": [
-                                {
-                                    "Id": 162,
-                                    "Level": 90
-                                },
-                                {
-                                    "Id": 115,
-                                    "Level": 90
-                                },
-                                {
-                                    "Id": 107,
-                                    "Level": 90
-                                }
-                            ],
-                            "LevelScore": 1610497,
-                            "LevelId": 30,
-                            "Discs": [
-                                214038,
-                                214066,
-                                214067,
-                                214030,
-                                214051,
-                                214020
-                            ],
-                            "Potentials": [
-                                {
-                                    "PotentialId": 516201,
-                                    "Level": 1
-                                },
-                                {
-                                    "PotentialId": 516202,
-                                    "Level": 1
-                                },
-                                {
-                                    "PotentialId": 516211,
-                                    "Level": 6
-                                },
-                                {
-                                    "PotentialId": 516212,
-                                    "Level": 6
-                                },
-                                {
-                                    "PotentialId": 516207,
-                                    "Level": 6
-                                },
-                                {
-                                    "PotentialId": 516206,
-                                    "Level": 6
-                                },
-                                {
-                                    "PotentialId": 516243,
-                                    "Level": 6
-                                },
-                                {
-                                    "PotentialId": 516213,
-                                    "Level": 4
-                                },
-                                {
-                                    "PotentialId": 516205,
-                                    "Level": 6
-                                },
-                                {
-                                    "PotentialId": 516241,
-                                    "Level": 6
-                                },
-                                {
-                                    "PotentialId": 511521,
-                                    "Level": 1
-                                },
-                                {
-                                    "PotentialId": 511522,
-                                    "Level": 1
-                                },
-                                {
-                                    "PotentialId": 511526,
-                                    "Level": 6
-                                },
-                                {
-                                    "PotentialId": 511531,
-                                    "Level": 1
-                                },
-                                {
-                                    "PotentialId": 511533,
-                                    "Level": 6
-                                },
-                                {
-                                    "PotentialId": 511527,
-                                    "Level": 1
-                                },
-                                {
-                                    "PotentialId": 510723,
-                                    "Level": 1
-                                },
-                                {
-                                    "PotentialId": 510722,
-                                    "Level": 1
-                                },
-                                {
-                                    "PotentialId": 510725,
-                                    "Level": 6
-                                },
-                                {
-                                    "PotentialId": 510726,
-                                    "Level": 2
-                                },
-                                {
-                                    "PotentialId": 510742,
-                                    "Level": 1
-                                },
-                                {
-                                    "PotentialId": 510727,
-                                    "Level": 1
-                                }
-                            ],
-                            "Notes": [
-                                {
-                                    "Tid": 90012,
-                                    "Qty": 46
-                                },
-                                {
-                                    "Tid": 90022,
-                                    "Qty": 70
-                                },
-                                {
-                                    "Tid": 90016,
-                                    "Qty": 87
-                                },
-                                {
-                                    "Tid": 90014,
-                                    "Qty": 35
-                                },
-                                {
-                                    "Tid": 90011,
-                                    "Qty": 1
-                                },
-                                {
-                                    "Tid": 90017,
-                                    "Qty": 3
-                                },
-                                {
-                                    "Tid": 90013,
-                                    "Qty": 3
-                                }
-                            ],
-                            "ActiveSecondaryIds": [
-                                4038105,
-                                4038203,
-                                4066105,
-                                4066203,
-                                4067102,
-                                4067202
-                            ],
-                            "RecordRank": "38",
-                            "BuildCode": "AAAAogAAAHMAAABrzbADaYbBiAQMAGyIAAAI"
-                        },
-                        {
-                            "BuildScore": 10395,
-                            "Chars": [
-                                {
-                                    "Id": 156,
-                                    "Level": 90
-                                },
-                                {
-                                    "Id": 159,
-                                    "Level": 90
-                                },
-                                {
-                                    "Id": 149,
-                                    "Level": 90
-                                }
-                            ],
-                            "LevelScore": 745408,
-                            "LevelId": 31,
-                            "Discs": [
-                                214068,
-                                214036,
-                                214037,
-                                214033,
-                                214069,
-                                214052
-                            ],
-                            "Potentials": [
-                                {
-                                    "PotentialId": 515602,
-                                    "Level": 1
-                                },
-                                {
-                                    "PotentialId": 515601,
-                                    "Level": 1
-                                },
-                                {
-                                    "PotentialId": 515610,
-                                    "Level": 6
-                                },
-                                {
-                                    "PotentialId": 515612,
-                                    "Level": 6
-                                },
-                                {
-                                    "PotentialId": 515643,
-                                    "Level": 6
-                                },
-                                {
-                                    "PotentialId": 515606,
-                                    "Level": 6
-                                },
-                                {
-                                    "PotentialId": 515613,
-                                    "Level": 6
-                                },
-                                {
-                                    "PotentialId": 515611,
-                                    "Level": 2
-                                },
-                                {
-                                    "PotentialId": 515609,
-                                    "Level": 1
-                                },
-                                {
-                                    "PotentialId": 515924,
-                                    "Level": 1
-                                },
-                                {
-                                    "PotentialId": 515921,
-                                    "Level": 1
-                                },
-                                {
-                                    "PotentialId": 515926,
-                                    "Level": 6
-                                },
-                                {
-                                    "PotentialId": 515929,
-                                    "Level": 6
-                                },
-                                {
-                                    "PotentialId": 515933,
-                                    "Level": 6
-                                },
-                                {
-                                    "PotentialId": 515942,
-                                    "Level": 6
-                                },
-                                {
-                                    "PotentialId": 515928,
-                                    "Level": 1
-                                },
-                                {
-                                    "PotentialId": 514922,
-                                    "Level": 1
-                                },
-                                {
-                                    "PotentialId": 514923,
-                                    "Level": 1
-                                },
-                                {
-                                    "PotentialId": 514933,
-                                    "Level": 6
-                                },
-                                {
-                                    "PotentialId": 514931,
-                                    "Level": 6
-                                },
-                                {
-                                    "PotentialId": 514932,
-                                    "Level": 6
-                                },
-                                {
-                                    "PotentialId": 514930,
-                                    "Level": 1
-                                },
-                                {
-                                    "PotentialId": 514929,
-                                    "Level": 2
-                                }
-                            ],
-                            "Notes": [
-                                {
-                                    "Tid": 90012,
-                                    "Qty": 36
-                                },
-                                {
-                                    "Tid": 90021,
-                                    "Qty": 51
-                                },
-                                {
-                                    "Tid": 90016,
-                                    "Qty": 30
-                                },
-                                {
-                                    "Tid": 90015,
-                                    "Qty": 3
-                                },
-                                {
-                                    "Tid": 90017,
-                                    "Qty": 40
-                                },
-                                {
-                                    "Tid": 90011,
-                                    "Qty": 30
-                                },
-                                {
-                                    "Tid": 90013,
-                                    "Qty": 11
-                                }
-                            ],
-                            "ActiveSecondaryIds": [
-                                4068102,
-                                4068202,
-                                4036103,
-                                4036202,
-                                4037102,
-                                4037202
-                            ],
-                            "RecordRank": "35",
-                            "BuildCode": "AAAAnAAAAJ8AAACVwYArbAaRgQBsMGAAOywA"
-                        }
-                    ],
-                    "Honors": [
-                        {
-                            "Id": 111010
-                        },
-                        {
-                            "Id": 116010
-                        },
-                        {
-                            "Id": 112155,
-                            "AffinityLV": 23
                         }
                     ]
                 },
@@ -406377,8 +406339,8 @@
                     ]
                 }
             ],
-            "Total": 43648,
-            "LastRefreshTime": "1796514881",
+            "Total": 43650,
+            "LastRefreshTime": "1796515229",
             "UsageByFloor": {
                 "30": [
                     {
@@ -406612,13 +406574,13 @@
                                 "rank": 81
                             },
                             {
-                                "id": "300476227",
-                                "name": "アルメ (JP)",
+                                "id": "907702995",
+                                "name": "發霉的理想 (TW)",
                                 "rank": 84
                             },
                             {
-                                "id": "907702995",
-                                "name": "發霉的理想 (TW)",
+                                "id": "300476227",
+                                "name": "アルメ (JP)",
                                 "rank": 85
                             },
                             {
@@ -408567,7 +408529,7 @@
                             {
                                 "id": "907702995",
                                 "name": "發霉的理想 (TW)",
-                                "rank": 85
+                                "rank": 84
                             },
                             {
                                 "id": "300855210",
@@ -410495,7 +410457,7 @@
                             {
                                 "id": "907702995",
                                 "name": "發霉的理想 (TW)",
-                                "rank": 85
+                                "rank": 84
                             },
                             {
                                 "id": "300855210",
@@ -412303,7 +412265,7 @@
                             {
                                 "id": "300476227",
                                 "name": "アルメ (JP)",
-                                "rank": 84
+                                "rank": 85
                             },
                             {
                                 "id": "302237369",
@@ -413784,7 +413746,7 @@
                             {
                                 "id": "300476227",
                                 "name": "アルメ (JP)",
-                                "rank": 84
+                                "rank": 85
                             },
                             {
                                 "id": "701421784",
@@ -414274,13 +414236,13 @@
                                 "rank": 81
                             },
                             {
-                                "id": "300476227",
-                                "name": "アルメ (JP)",
+                                "id": "907702995",
+                                "name": "發霉的理想 (TW)",
                                 "rank": 84
                             },
                             {
-                                "id": "907702995",
-                                "name": "發霉的理想 (TW)",
+                                "id": "300476227",
+                                "name": "アルメ (JP)",
                                 "rank": 85
                             },
                             {
@@ -416162,13 +416124,13 @@
                                 "rank": 79
                             },
                             {
-                                "id": "300476227",
-                                "name": "アルメ (JP)",
+                                "id": "907702995",
+                                "name": "發霉的理想 (TW)",
                                 "rank": 84
                             },
                             {
-                                "id": "907702995",
-                                "name": "發霉的理想 (TW)",
+                                "id": "300476227",
+                                "name": "アルメ (JP)",
                                 "rank": 85
                             },
                             {
@@ -417937,7 +417899,7 @@
                             {
                                 "id": "300476227",
                                 "name": "アルメ (JP)",
-                                "rank": 84
+                                "rank": 85
                             },
                             {
                                 "id": "300855210",
@@ -419335,7 +419297,7 @@
                             {
                                 "id": "907702995",
                                 "name": "發霉的理想 (TW)",
-                                "rank": 85
+                                "rank": 84
                             },
                             {
                                 "id": "100447961",
@@ -422099,13 +422061,13 @@
                                 "rank": 83
                             },
                             {
-                                "id": "300476227",
-                                "name": "アルメ (JP)",
+                                "id": "907702995",
+                                "name": "發霉的理想 (TW)",
                                 "rank": 84
                             },
                             {
-                                "id": "907702995",
-                                "name": "發霉的理想 (TW)",
+                                "id": "300476227",
+                                "name": "アルメ (JP)",
                                 "rank": 85
                             },
                             {
@@ -424419,7 +424381,7 @@
                             {
                                 "id": "907702995",
                                 "name": "發霉的理想 (TW)",
-                                "rank": 85
+                                "rank": 84
                             },
                             {
                                 "id": "300855210",
@@ -426687,7 +426649,7 @@
                             {
                                 "id": "907702995",
                                 "name": "發霉的理想 (TW)",
-                                "rank": 85
+                                "rank": 84
                             },
                             {
                                 "id": "300855210",
@@ -428783,13 +428745,13 @@
                                 "rank": 81
                             },
                             {
-                                "id": "300476227",
-                                "name": "アルメ (JP)",
+                                "id": "907702995",
+                                "name": "發霉的理想 (TW)",
                                 "rank": 84
                             },
                             {
-                                "id": "907702995",
-                                "name": "發霉的理想 (TW)",
+                                "id": "300476227",
+                                "name": "アルメ (JP)",
                                 "rank": 85
                             },
                             {
@@ -430671,13 +430633,13 @@
                                 "rank": 79
                             },
                             {
-                                "id": "300476227",
-                                "name": "アルメ (JP)",
+                                "id": "907702995",
+                                "name": "發霉的理想 (TW)",
                                 "rank": 84
                             },
                             {
-                                "id": "907702995",
-                                "name": "發霉的理想 (TW)",
+                                "id": "300476227",
+                                "name": "アルメ (JP)",
                                 "rank": 85
                             },
                             {
@@ -432446,7 +432408,7 @@
                             {
                                 "id": "300476227",
                                 "name": "アルメ (JP)",
-                                "rank": 84
+                                "rank": 85
                             },
                             {
                                 "id": "300855210",
@@ -433844,7 +433806,7 @@
                             {
                                 "id": "907702995",
                                 "name": "發霉的理想 (TW)",
-                                "rank": 85
+                                "rank": 84
                             },
                             {
                                 "id": "100447961",
@@ -434342,7 +434304,7 @@
                             {
                                 "id": "300476227",
                                 "name": "アルメ (JP)",
-                                "rank": 84
+                                "rank": 85
                             },
                             {
                                 "id": "301066887",
@@ -436626,7 +436588,7 @@
                             {
                                 "id": "300476227",
                                 "name": "アルメ (JP)",
-                                "rank": 84
+                                "rank": 85
                             },
                             {
                                 "id": "701421784",
@@ -437184,7 +437146,7 @@
                             {
                                 "id": "907702995",
                                 "name": "發霉的理想 (TW)",
-                                "rank": 85,
+                                "rank": 84,
                                 "teamScore": 1610497,
                                 "score": 1610497
                             },
@@ -440425,7 +440387,7 @@
                             {
                                 "id": "300476227",
                                 "name": "アルメ (JP)",
-                                "rank": 84,
+                                "rank": 85,
                                 "teamScore": 1836871,
                                 "score": 1836871
                             },
@@ -440475,7 +440437,7 @@
                         "topUser": {
                             "id": "300476227",
                             "name": "アルメ (JP)",
-                            "rank": 84,
+                            "rank": 85,
                             "teamScore": 1836871,
                             "score": 1836871
                         },
@@ -442289,7 +442251,7 @@
                             {
                                 "id": "300476227",
                                 "name": "アルメ (JP)",
-                                "rank": 84,
+                                "rank": 85,
                                 "teamScore": 521637,
                                 "score": 521637
                             },
@@ -442875,6 +442837,13 @@
                                 "score": 758201
                             },
                             {
+                                "id": "907702995",
+                                "name": "發霉的理想 (TW)",
+                                "rank": 84,
+                                "teamScore": 755526,
+                                "score": 755526
+                            },
+                            {
                                 "id": "500703064",
                                 "name": "고블린 (KR)",
                                 "rank": 163,
@@ -442887,13 +442856,6 @@
                                 "rank": 260,
                                 "teamScore": 748077,
                                 "score": 748077
-                            },
-                            {
-                                "id": "907702995",
-                                "name": "發霉的理想 (TW)",
-                                "rank": 85,
-                                "teamScore": 745408,
-                                "score": 745408
                             },
                             {
                                 "id": "700409079",
@@ -445056,7 +445018,7 @@
                             {
                                 "id": "907702995",
                                 "name": "發霉的理想 (TW)",
-                                "rank": 85,
+                                "rank": 84,
                                 "teamScore": 1610497,
                                 "score": 1610497
                             },
@@ -449466,7 +449428,7 @@
                             {
                                 "id": "300476227",
                                 "name": "アルメ (JP)",
-                                "rank": 84,
+                                "rank": 85,
                                 "teamScore": 521637,
                                 "score": 521637
                             },
@@ -450052,6 +450014,13 @@
                                 "score": 758201
                             },
                             {
+                                "id": "907702995",
+                                "name": "發霉的理想 (TW)",
+                                "rank": 84,
+                                "teamScore": 755526,
+                                "score": 755526
+                            },
+                            {
                                 "id": "500703064",
                                 "name": "고블린 (KR)",
                                 "rank": 163,
@@ -450064,13 +450033,6 @@
                                 "rank": 260,
                                 "teamScore": 748077,
                                 "score": 748077
-                            },
-                            {
-                                "id": "907702995",
-                                "name": "發霉的理想 (TW)",
-                                "rank": 85,
-                                "teamScore": 745408,
-                                "score": 745408
                             },
                             {
                                 "id": "700409079",
@@ -451706,7 +451668,7 @@
                             {
                                 "id": "300476227",
                                 "name": "アルメ (JP)",
-                                "rank": 84,
+                                "rank": 85,
                                 "teamScore": 1836871,
                                 "score": 1836871
                             },
@@ -451756,7 +451718,7 @@
                         "topUser": {
                             "id": "300476227",
                             "name": "アルメ (JP)",
-                            "rank": 84,
+                            "rank": 85,
                             "teamScore": 1836871,
                             "score": 1836871
                         },
@@ -452760,7 +452722,7 @@
                             {
                                 "id": "907702995",
                                 "name": "發霉的理想 (TW)",
-                                "rank": 85,
+                                "rank": 84,
                                 "teamScore": 1610497,
                                 "score": 1610497
                             },
@@ -456388,7 +456350,7 @@
                             {
                                 "id": "300476227",
                                 "name": "アルメ (JP)",
-                                "rank": 84,
+                                "rank": 85,
                                 "teamScore": 1836871,
                                 "score": 1836871
                             },
@@ -456438,7 +456400,7 @@
                         "topUser": {
                             "id": "300476227",
                             "name": "アルメ (JP)",
-                            "rank": 84,
+                            "rank": 85,
                             "teamScore": 1836871,
                             "score": 1836871
                         },
@@ -460200,7 +460162,7 @@
                             {
                                 "id": "300476227",
                                 "name": "アルメ (JP)",
-                                "rank": 84,
+                                "rank": 85,
                                 "teamScore": 521637,
                                 "score": 521637
                             },
@@ -461791,6 +461753,13 @@
                                 "score": 758201
                             },
                             {
+                                "id": "907702995",
+                                "name": "發霉的理想 (TW)",
+                                "rank": 84,
+                                "teamScore": 755526,
+                                "score": 755526
+                            },
+                            {
                                 "id": "500703064",
                                 "name": "고블린 (KR)",
                                 "rank": 163,
@@ -461803,13 +461772,6 @@
                                 "rank": 260,
                                 "teamScore": 748077,
                                 "score": 748077
-                            },
-                            {
-                                "id": "907702995",
-                                "name": "發霉的理想 (TW)",
-                                "rank": 85,
-                                "teamScore": 745408,
-                                "score": 745408
                             },
                             {
                                 "id": "700409079",
@@ -462116,7 +462078,7 @@
                                 "p515601": 68,
                                 "p515611": 52,
                                 "p515927": 24,
-                                "p514929": 12,
+                                "p514929": 11,
                                 "p515608": 10,
                                 "p514927": 8,
                                 "p515932": 6,
@@ -462126,10 +462088,9 @@
                                 "p515941": 3,
                                 "p514924": 2,
                                 "p514926": 2,
-                                "p515928": 2,
                                 "p515925": 1,
                                 "p514921": 1,
-                                "p515609": 1,
+                                "p515928": 1,
                                 "p515605": 1,
                                 "p514942": 1,
                                 "p515607": 1,
@@ -462140,9 +462101,9 @@
                                 "p515606": 72,
                                 "p515613": 72,
                                 "p515933": 72,
-                                "p515610": 71,
                                 "p514932": 71,
                                 "p514931": 71,
+                                "p515610": 70,
                                 "p515643": 70,
                                 "p515929": 70,
                                 "p515926": 70,
@@ -462162,7 +462123,7 @@
                                 "p515601": 68,
                                 "p515611": 44,
                                 "p515927": 23,
-                                "p514929": 12,
+                                "p514929": 11,
                                 "p515608": 10,
                                 "p514927": 8,
                                 "p515942": 7,
@@ -462174,10 +462135,10 @@
                                 "p515641": 2,
                                 "p514924": 2,
                                 "p514926": 2,
-                                "p515928": 2,
                                 "p515925": 1,
+                                "p515610": 1,
                                 "p514921": 1,
-                                "p515609": 1,
+                                "p515928": 1,
                                 "p515605": 1,
                                 "p514942": 1,
                                 "p514932": 1,
@@ -462191,12 +462152,12 @@
                             "all": {
                                 "d214037": 69,
                                 "d214042": 55,
-                                "d214023": 52,
+                                "d214023": 53,
                                 "d214036": 50,
                                 "d214069": 49,
                                 "d214068": 38,
                                 "d214033": 38,
-                                "d214052": 30,
+                                "d214052": 29,
                                 "d214044": 20,
                                 "d214054": 11,
                                 "d214027": 4,
@@ -462213,8 +462174,8 @@
                             },
                             "main": {
                                 "d214037": 69,
-                                "d214023": 50,
-                                "d214036": 41,
+                                "d214023": 51,
+                                "d214036": 40,
                                 "d214068": 38,
                                 "d214054": 9,
                                 "d214033": 3,
@@ -462226,9 +462187,9 @@
                                 "d214042": 54,
                                 "d214069": 49,
                                 "d214033": 35,
-                                "d214052": 30,
+                                "d214052": 29,
                                 "d214044": 18,
-                                "d214036": 9,
+                                "d214036": 10,
                                 "d214027": 4,
                                 "d214041": 3,
                                 "d214023": 2,
@@ -464477,7 +464438,7 @@
                             {
                                 "id": "907702995",
                                 "name": "發霉的理想 (TW)",
-                                "rank": 85,
+                                "rank": 84,
                                 "teamScore": 1610497,
                                 "score": 1610497
                             },
@@ -468890,7 +468851,7 @@
                             {
                                 "id": "300476227",
                                 "name": "アルメ (JP)",
-                                "rank": 84,
+                                "rank": 85,
                                 "teamScore": 1836871,
                                 "score": 1836871
                             },
@@ -468940,7 +468901,7 @@
                         "topUser": {
                             "id": "300476227",
                             "name": "アルメ (JP)",
-                            "rank": 84,
+                            "rank": 85,
                             "teamScore": 1836871,
                             "score": 1836871
                         },
@@ -470879,7 +470840,7 @@
                             {
                                 "id": "300476227",
                                 "name": "アルメ (JP)",
-                                "rank": 84,
+                                "rank": 85,
                                 "teamScore": 521637,
                                 "score": 521637
                             },
@@ -472822,6 +472783,13 @@
                                 "score": 758201
                             },
                             {
+                                "id": "907702995",
+                                "name": "發霉的理想 (TW)",
+                                "rank": 84,
+                                "teamScore": 755526,
+                                "score": 755526
+                            },
+                            {
                                 "id": "500703064",
                                 "name": "고블린 (KR)",
                                 "rank": 163,
@@ -472834,13 +472802,6 @@
                                 "rank": 260,
                                 "teamScore": 748077,
                                 "score": 748077
-                            },
-                            {
-                                "id": "907702995",
-                                "name": "發霉的理想 (TW)",
-                                "rank": 85,
-                                "teamScore": 745408,
-                                "score": 745408
                             },
                             {
                                 "id": "700409079",
@@ -473147,7 +473108,7 @@
                                 "p515601": 68,
                                 "p515611": 52,
                                 "p515927": 24,
-                                "p514929": 12,
+                                "p514929": 11,
                                 "p515608": 10,
                                 "p514927": 8,
                                 "p515932": 6,
@@ -473157,10 +473118,9 @@
                                 "p515941": 3,
                                 "p514924": 2,
                                 "p514926": 2,
-                                "p515928": 2,
                                 "p515925": 1,
                                 "p514921": 1,
-                                "p515609": 1,
+                                "p515928": 1,
                                 "p515605": 1,
                                 "p514942": 1,
                                 "p515607": 1,
@@ -473171,9 +473131,9 @@
                                 "p515606": 72,
                                 "p515613": 72,
                                 "p515933": 72,
-                                "p515610": 71,
                                 "p514932": 71,
                                 "p514931": 71,
+                                "p515610": 70,
                                 "p515643": 70,
                                 "p515929": 70,
                                 "p515926": 70,
@@ -473193,7 +473153,7 @@
                                 "p515601": 68,
                                 "p515611": 44,
                                 "p515927": 23,
-                                "p514929": 12,
+                                "p514929": 11,
                                 "p515608": 10,
                                 "p514927": 8,
                                 "p515942": 7,
@@ -473205,10 +473165,10 @@
                                 "p515641": 2,
                                 "p514924": 2,
                                 "p514926": 2,
-                                "p515928": 2,
                                 "p515925": 1,
+                                "p515610": 1,
                                 "p514921": 1,
-                                "p515609": 1,
+                                "p515928": 1,
                                 "p515605": 1,
                                 "p514942": 1,
                                 "p514932": 1,
@@ -473222,12 +473182,12 @@
                             "all": {
                                 "d214037": 69,
                                 "d214042": 55,
-                                "d214023": 52,
+                                "d214023": 53,
                                 "d214036": 50,
                                 "d214069": 49,
                                 "d214068": 38,
                                 "d214033": 38,
-                                "d214052": 30,
+                                "d214052": 29,
                                 "d214044": 20,
                                 "d214054": 11,
                                 "d214027": 4,
@@ -473244,8 +473204,8 @@
                             },
                             "main": {
                                 "d214037": 69,
-                                "d214023": 50,
-                                "d214036": 41,
+                                "d214023": 51,
+                                "d214036": 40,
                                 "d214068": 38,
                                 "d214054": 9,
                                 "d214033": 3,
@@ -473257,9 +473217,9 @@
                                 "d214042": 54,
                                 "d214069": 49,
                                 "d214033": 35,
-                                "d214052": 30,
+                                "d214052": 29,
                                 "d214044": 18,
-                                "d214036": 9,
+                                "d214036": 10,
                                 "d214027": 4,
                                 "d214041": 3,
                                 "d214023": 2,
