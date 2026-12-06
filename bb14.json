@@ -1,13 +1,13 @@
 {
     "region": {
         "en": {
-            "LastRefreshTime": "1796571684",
+            "LastRefreshTime": "1796572285",
             "Self": {
                 "Id": "701427440",
                 "NickName": "AutumnVN",
                 "HeadIcon": 15602,
                 "Score": 805754,
-                "Rank": 729,
+                "Rank": 730,
                 "TitlePrefix": 57,
                 "TitleSuffix": 58,
                 "Teams": [
@@ -32497,7 +32497,7 @@
                     ]
                 }
             ],
-            "Total": 12018,
+            "Total": 12033,
             "UsageByFloor": {
                 "30": [
                     {
@@ -49406,7 +49406,7 @@
             }
         },
         "jp": {
-            "LastRefreshTime": "1796571918",
+            "LastRefreshTime": "1796572519",
             "Rank": [
                 {
                     "Id": "307278210",
@@ -65660,11 +65660,208 @@
                     ]
                 },
                 {
+                    "Id": "300994285",
+                    "NickName": "残るは真実のみ",
+                    "HeadIcon": 12603,
+                    "Score": 2188824,
+                    "Rank": 52,
+                    "TitlePrefix": 1,
+                    "TitleSuffix": 2,
+                    "Teams": [
+                        {
+                            "BuildScore": 225,
+                            "Chars": [
+                                {
+                                    "Id": 117,
+                                    "Level": 90
+                                },
+                                {
+                                    "Id": 147,
+                                    "Level": 90
+                                },
+                                {
+                                    "Id": 103,
+                                    "Level": 90
+                                }
+                            ],
+                            "LevelScore": 1,
+                            "LevelId": 31,
+                            "Discs": [
+                                211008,
+                                211005,
+                                211007
+                            ],
+                            "Potentials": [
+                                {
+                                    "PotentialId": 514724,
+                                    "Level": 1
+                                }
+                            ],
+                            "Notes": [
+                                {
+                                    "Tid": 90014,
+                                    "Qty": 3
+                                }
+                            ],
+                            "RecordRank": "2",
+                            "BuildCode": "AAAAdQAAAJMAAABnAAAAAAAQAAAAAAAAAAAA"
+                        },
+                        {
+                            "BuildScore": 11490,
+                            "Chars": [
+                                {
+                                    "Id": 162,
+                                    "Level": 90
+                                },
+                                {
+                                    "Id": 115,
+                                    "Level": 90
+                                },
+                                {
+                                    "Id": 107,
+                                    "Level": 90
+                                }
+                            ],
+                            "LevelScore": 2188823,
+                            "LevelId": 30,
+                            "Discs": [
+                                214066,
+                                214067,
+                                214038,
+                                214010,
+                                214051,
+                                214030
+                            ],
+                            "Potentials": [
+                                {
+                                    "PotentialId": 516201,
+                                    "Level": 1
+                                },
+                                {
+                                    "PotentialId": 516202,
+                                    "Level": 1
+                                },
+                                {
+                                    "PotentialId": 516205,
+                                    "Level": 6
+                                },
+                                {
+                                    "PotentialId": 516213,
+                                    "Level": 6
+                                },
+                                {
+                                    "PotentialId": 516206,
+                                    "Level": 6
+                                },
+                                {
+                                    "PotentialId": 516207,
+                                    "Level": 6
+                                },
+                                {
+                                    "PotentialId": 516243,
+                                    "Level": 6
+                                },
+                                {
+                                    "PotentialId": 516241,
+                                    "Level": 6
+                                },
+                                {
+                                    "PotentialId": 516212,
+                                    "Level": 5
+                                },
+                                {
+                                    "PotentialId": 516211,
+                                    "Level": 6
+                                },
+                                {
+                                    "PotentialId": 511521,
+                                    "Level": 1
+                                },
+                                {
+                                    "PotentialId": 511522,
+                                    "Level": 1
+                                },
+                                {
+                                    "PotentialId": 511526,
+                                    "Level": 6
+                                },
+                                {
+                                    "PotentialId": 511533,
+                                    "Level": 6
+                                },
+                                {
+                                    "PotentialId": 510722,
+                                    "Level": 1
+                                },
+                                {
+                                    "PotentialId": 510723,
+                                    "Level": 1
+                                },
+                                {
+                                    "PotentialId": 510725,
+                                    "Level": 6
+                                },
+                                {
+                                    "PotentialId": 510742,
+                                    "Level": 1
+                                },
+                                {
+                                    "PotentialId": 510727,
+                                    "Level": 1
+                                }
+                            ],
+                            "Notes": [
+                                {
+                                    "Tid": 90016,
+                                    "Qty": 70
+                                },
+                                {
+                                    "Tid": 90014,
+                                    "Qty": 50
+                                },
+                                {
+                                    "Tid": 90012,
+                                    "Qty": 45
+                                },
+                                {
+                                    "Tid": 90022,
+                                    "Qty": 70
+                                },
+                                {
+                                    "Tid": 90015,
+                                    "Qty": 3
+                                },
+                                {
+                                    "Tid": 90013,
+                                    "Qty": 12
+                                }
+                            ],
+                            "ActiveSecondaryIds": [
+                                4066105,
+                                4066203,
+                                4067103,
+                                4067203,
+                                4038105,
+                                4038203
+                            ],
+                            "RecordRank": "38",
+                            "BuildCode": "AAAAogAAAHMAAABrzbADXYbBgAAMAGwIAAAI"
+                        }
+                    ],
+                    "Honors": [
+                        {
+                            "Id": 111011
+                        },
+                        {},
+                        {}
+                    ]
+                },
+                {
                     "Id": "302237369",
                     "NickName": "ほっしー",
                     "HeadIcon": 14703,
                     "Score": 2185690,
-                    "Rank": 52,
+                    "Rank": 53,
                     "TitlePrefix": 11,
                     "TitleSuffix": 50,
                     "Teams": [
@@ -65995,203 +66192,6 @@
                             "Id": 119902,
                             "AffinityLV": 18
                         }
-                    ]
-                },
-                {
-                    "Id": "300994285",
-                    "NickName": "残るは真実のみ",
-                    "HeadIcon": 12603,
-                    "Score": 2157796,
-                    "Rank": 53,
-                    "TitlePrefix": 1,
-                    "TitleSuffix": 2,
-                    "Teams": [
-                        {
-                            "BuildScore": 225,
-                            "Chars": [
-                                {
-                                    "Id": 117,
-                                    "Level": 90
-                                },
-                                {
-                                    "Id": 147,
-                                    "Level": 90
-                                },
-                                {
-                                    "Id": 103,
-                                    "Level": 90
-                                }
-                            ],
-                            "LevelScore": 1,
-                            "LevelId": 31,
-                            "Discs": [
-                                211008,
-                                211005,
-                                211007
-                            ],
-                            "Potentials": [
-                                {
-                                    "PotentialId": 514724,
-                                    "Level": 1
-                                }
-                            ],
-                            "Notes": [
-                                {
-                                    "Tid": 90014,
-                                    "Qty": 3
-                                }
-                            ],
-                            "RecordRank": "2",
-                            "BuildCode": "AAAAdQAAAJMAAABnAAAAAAAQAAAAAAAAAAAA"
-                        },
-                        {
-                            "BuildScore": 11490,
-                            "Chars": [
-                                {
-                                    "Id": 162,
-                                    "Level": 90
-                                },
-                                {
-                                    "Id": 115,
-                                    "Level": 90
-                                },
-                                {
-                                    "Id": 107,
-                                    "Level": 90
-                                }
-                            ],
-                            "LevelScore": 2157795,
-                            "LevelId": 30,
-                            "Discs": [
-                                214066,
-                                214067,
-                                214038,
-                                214010,
-                                214051,
-                                214030
-                            ],
-                            "Potentials": [
-                                {
-                                    "PotentialId": 516201,
-                                    "Level": 1
-                                },
-                                {
-                                    "PotentialId": 516202,
-                                    "Level": 1
-                                },
-                                {
-                                    "PotentialId": 516205,
-                                    "Level": 6
-                                },
-                                {
-                                    "PotentialId": 516213,
-                                    "Level": 6
-                                },
-                                {
-                                    "PotentialId": 516206,
-                                    "Level": 6
-                                },
-                                {
-                                    "PotentialId": 516207,
-                                    "Level": 6
-                                },
-                                {
-                                    "PotentialId": 516243,
-                                    "Level": 6
-                                },
-                                {
-                                    "PotentialId": 516241,
-                                    "Level": 6
-                                },
-                                {
-                                    "PotentialId": 516212,
-                                    "Level": 5
-                                },
-                                {
-                                    "PotentialId": 516211,
-                                    "Level": 6
-                                },
-                                {
-                                    "PotentialId": 511521,
-                                    "Level": 1
-                                },
-                                {
-                                    "PotentialId": 511522,
-                                    "Level": 1
-                                },
-                                {
-                                    "PotentialId": 511526,
-                                    "Level": 6
-                                },
-                                {
-                                    "PotentialId": 511533,
-                                    "Level": 6
-                                },
-                                {
-                                    "PotentialId": 510722,
-                                    "Level": 1
-                                },
-                                {
-                                    "PotentialId": 510723,
-                                    "Level": 1
-                                },
-                                {
-                                    "PotentialId": 510725,
-                                    "Level": 6
-                                },
-                                {
-                                    "PotentialId": 510742,
-                                    "Level": 1
-                                },
-                                {
-                                    "PotentialId": 510727,
-                                    "Level": 1
-                                }
-                            ],
-                            "Notes": [
-                                {
-                                    "Tid": 90016,
-                                    "Qty": 70
-                                },
-                                {
-                                    "Tid": 90014,
-                                    "Qty": 50
-                                },
-                                {
-                                    "Tid": 90012,
-                                    "Qty": 45
-                                },
-                                {
-                                    "Tid": 90022,
-                                    "Qty": 70
-                                },
-                                {
-                                    "Tid": 90015,
-                                    "Qty": 3
-                                },
-                                {
-                                    "Tid": 90013,
-                                    "Qty": 12
-                                }
-                            ],
-                            "ActiveSecondaryIds": [
-                                4066105,
-                                4066203,
-                                4067103,
-                                4067203,
-                                4038105,
-                                4038203
-                            ],
-                            "RecordRank": "38",
-                            "BuildCode": "AAAAogAAAHMAAABrzbADXYbBgAAMAGwIAAAI"
-                        }
-                    ],
-                    "Honors": [
-                        {
-                            "Id": 111011
-                        },
-                        {},
-                        {}
                     ]
                 },
                 {
@@ -81225,7 +81225,7 @@
                     ]
                 }
             ],
-            "Total": 13074,
+            "Total": 13088,
             "UsageByFloor": {
                 "30": [
                     {
@@ -81361,7 +81361,7 @@
                             {
                                 "id": "300994285",
                                 "name": "残るは真実のみ",
-                                "rank": 53
+                                "rank": 52
                             },
                             {
                                 "id": "300410280",
@@ -81639,7 +81639,7 @@
                             {
                                 "id": "300994285",
                                 "name": "残るは真実のみ",
-                                "rank": 53
+                                "rank": 52
                             },
                             {
                                 "id": "300410280",
@@ -81917,7 +81917,7 @@
                             {
                                 "id": "300994285",
                                 "name": "残るは真実のみ",
-                                "rank": 53
+                                "rank": 52
                             },
                             {
                                 "id": "300410280",
@@ -82140,7 +82140,7 @@
                             {
                                 "id": "302237369",
                                 "name": "ほっしー",
-                                "rank": 52
+                                "rank": 53
                             },
                             {
                                 "id": "300939353",
@@ -82258,7 +82258,7 @@
                             {
                                 "id": "302237369",
                                 "name": "ほっしー",
-                                "rank": 52
+                                "rank": 53
                             },
                             {
                                 "id": "300939353",
@@ -82376,7 +82376,7 @@
                             {
                                 "id": "302237369",
                                 "name": "ほっしー",
-                                "rank": 52
+                                "rank": 53
                             },
                             {
                                 "id": "300939353",
@@ -83709,7 +83709,7 @@
                             {
                                 "id": "302237369",
                                 "name": "ほっしー",
-                                "rank": 52
+                                "rank": 53
                             },
                             {
                                 "id": "300939353",
@@ -83887,7 +83887,7 @@
                             {
                                 "id": "302237369",
                                 "name": "ほっしー",
-                                "rank": 52
+                                "rank": 53
                             },
                             {
                                 "id": "300939353",
@@ -84055,7 +84055,7 @@
                             {
                                 "id": "302237369",
                                 "name": "ほっしー",
-                                "rank": 52
+                                "rank": 53
                             },
                             {
                                 "id": "300939353",
@@ -84460,7 +84460,7 @@
                             {
                                 "id": "300994285",
                                 "name": "残るは真実のみ",
-                                "rank": 53
+                                "rank": 52
                             }
                         ],
                         "rank": 16
@@ -84486,7 +84486,7 @@
                             {
                                 "id": "300994285",
                                 "name": "残るは真実のみ",
-                                "rank": 53
+                                "rank": 52
                             }
                         ],
                         "rank": 16
@@ -84538,7 +84538,7 @@
                             {
                                 "id": "300994285",
                                 "name": "残るは真実のみ",
-                                "rank": 53
+                                "rank": 52
                             }
                         ],
                         "rank": 16
@@ -84771,13 +84771,13 @@
                                 "rank": 51
                             },
                             {
-                                "id": "302237369",
-                                "name": "ほっしー",
+                                "id": "300994285",
+                                "name": "残るは真実のみ",
                                 "rank": 52
                             },
                             {
-                                "id": "300994285",
-                                "name": "残るは真実のみ",
+                                "id": "302237369",
+                                "name": "ほっしー",
                                 "rank": 53
                             },
                             {
@@ -85219,13 +85219,13 @@
                                 "rank": 51
                             },
                             {
-                                "id": "302237369",
-                                "name": "ほっしー",
+                                "id": "300994285",
+                                "name": "残るは真実のみ",
                                 "rank": 52
                             },
                             {
-                                "id": "300994285",
-                                "name": "残るは真実のみ",
+                                "id": "302237369",
+                                "name": "ほっしー",
                                 "rank": 53
                             },
                             {
@@ -85657,13 +85657,13 @@
                                 "rank": 51
                             },
                             {
-                                "id": "302237369",
-                                "name": "ほっしー",
+                                "id": "300994285",
+                                "name": "残るは真実のみ",
                                 "rank": 52
                             },
                             {
-                                "id": "300994285",
-                                "name": "残るは真実のみ",
+                                "id": "302237369",
+                                "name": "ほっしー",
                                 "rank": 53
                             },
                             {
@@ -86701,7 +86701,7 @@
                             {
                                 "id": "302237369",
                                 "name": "ほっしー",
-                                "rank": 52
+                                "rank": 53
                             },
                             {
                                 "id": "300939353",
@@ -86839,7 +86839,7 @@
                             {
                                 "id": "302237369",
                                 "name": "ほっしー",
-                                "rank": 52
+                                "rank": 53
                             },
                             {
                                 "id": "300939353",
@@ -86957,7 +86957,7 @@
                             {
                                 "id": "302237369",
                                 "name": "ほっしー",
-                                "rank": 52
+                                "rank": 53
                             },
                             {
                                 "id": "300939353",
@@ -87685,7 +87685,7 @@
                             {
                                 "id": "300994285",
                                 "name": "残るは真実のみ",
-                                "rank": 53
+                                "rank": 52
                             }
                         ],
                         "rank": 25
@@ -87711,7 +87711,7 @@
                             {
                                 "id": "300994285",
                                 "name": "残るは真実のみ",
-                                "rank": 53
+                                "rank": 52
                             }
                         ],
                         "rank": 25
@@ -87789,7 +87789,7 @@
                             {
                                 "id": "300994285",
                                 "name": "残るは真実のみ",
-                                "rank": 53
+                                "rank": 52
                             }
                         ],
                         "rank": 25
@@ -87819,9 +87819,9 @@
                             {
                                 "id": "300994285",
                                 "name": "残るは真実のみ",
-                                "rank": 53,
-                                "teamScore": 2157795,
-                                "score": 2157795
+                                "rank": 52,
+                                "teamScore": 2188823,
+                                "score": 2188823
                             },
                             {
                                 "id": "307001235",
@@ -88274,7 +88274,7 @@
                             {
                                 "id": "302237369",
                                 "name": "ほっしー",
-                                "rank": 52,
+                                "rank": 53,
                                 "teamScore": 919286,
                                 "score": 919286
                             },
@@ -89123,7 +89123,7 @@
                             {
                                 "id": "302237369",
                                 "name": "ほっしー",
-                                "rank": 52,
+                                "rank": 53,
                                 "teamScore": 1266404,
                                 "score": 1266404
                             },
@@ -89564,7 +89564,7 @@
                             {
                                 "id": "300994285",
                                 "name": "残るは真実のみ",
-                                "rank": 53,
+                                "rank": 52,
                                 "teamScore": 1,
                                 "score": 1
                             }
@@ -89572,7 +89572,7 @@
                         "topUser": {
                             "id": "300994285",
                             "name": "残るは真実のみ",
-                            "rank": 53,
+                            "rank": 52,
                             "teamScore": 1,
                             "score": 1
                         },
@@ -89825,9 +89825,9 @@
                             {
                                 "id": "300994285",
                                 "name": "残るは真実のみ",
-                                "rank": 53,
-                                "teamScore": 2157795,
-                                "score": 2157795
+                                "rank": 52,
+                                "teamScore": 2188823,
+                                "score": 2188823
                             },
                             {
                                 "id": "307001235",
@@ -90112,7 +90112,7 @@
                             {
                                 "id": "302237369",
                                 "name": "ほっしー",
-                                "rank": 52,
+                                "rank": 53,
                                 "teamScore": 1266404,
                                 "score": 1266404
                             },
@@ -90749,7 +90749,7 @@
                             {
                                 "id": "302237369",
                                 "name": "ほっしー",
-                                "rank": 52,
+                                "rank": 53,
                                 "teamScore": 919286,
                                 "score": 919286
                             },
@@ -91477,7 +91477,7 @@
                             {
                                 "id": "300994285",
                                 "name": "残るは真実のみ",
-                                "rank": 53,
+                                "rank": 52,
                                 "teamScore": 1,
                                 "score": 1
                             }
@@ -91485,7 +91485,7 @@
                         "topUser": {
                             "id": "300994285",
                             "name": "残るは真実のみ",
-                            "rank": 53,
+                            "rank": 52,
                             "teamScore": 1,
                             "score": 1
                         },
@@ -91768,9 +91768,9 @@
                             {
                                 "id": "300994285",
                                 "name": "残るは真実のみ",
-                                "rank": 53,
-                                "teamScore": 2157795,
-                                "score": 2157795
+                                "rank": 52,
+                                "teamScore": 2188823,
+                                "score": 2188823
                             },
                             {
                                 "id": "307001235",
@@ -92912,7 +92912,7 @@
                             {
                                 "id": "302237369",
                                 "name": "ほっしー",
-                                "rank": 52,
+                                "rank": 53,
                                 "teamScore": 919286,
                                 "score": 919286
                             },
@@ -94120,7 +94120,7 @@
                             {
                                 "id": "302237369",
                                 "name": "ほっしー",
-                                "rank": 52,
+                                "rank": 53,
                                 "teamScore": 1266404,
                                 "score": 1266404
                             },
@@ -96100,7 +96100,7 @@
                             {
                                 "id": "300994285",
                                 "name": "残るは真実のみ",
-                                "rank": 53,
+                                "rank": 52,
                                 "teamScore": 1,
                                 "score": 1
                             }
@@ -96108,7 +96108,7 @@
                         "topUser": {
                             "id": "300994285",
                             "name": "残るは真実のみ",
-                            "rank": 53,
+                            "rank": 52,
                             "teamScore": 1,
                             "score": 1
                         },
@@ -96159,9 +96159,9 @@
                             {
                                 "id": "300994285",
                                 "name": "残るは真実のみ",
-                                "rank": 53,
-                                "teamScore": 2157795,
-                                "score": 2157795
+                                "rank": 52,
+                                "teamScore": 2188823,
+                                "score": 2188823
                             },
                             {
                                 "id": "307001235",
@@ -96446,7 +96446,7 @@
                             {
                                 "id": "302237369",
                                 "name": "ほっしー",
-                                "rank": 52,
+                                "rank": 53,
                                 "teamScore": 1266404,
                                 "score": 1266404
                             },
@@ -97719,7 +97719,7 @@
                             {
                                 "id": "302237369",
                                 "name": "ほっしー",
-                                "rank": 52,
+                                "rank": 53,
                                 "teamScore": 919286,
                                 "score": 919286
                             },
@@ -100180,7 +100180,7 @@
                             {
                                 "id": "300994285",
                                 "name": "残るは真実のみ",
-                                "rank": 53,
+                                "rank": 52,
                                 "teamScore": 1,
                                 "score": 1
                             }
@@ -100188,7 +100188,7 @@
                         "topUser": {
                             "id": "300994285",
                             "name": "残るは真実のみ",
-                            "rank": 53,
+                            "rank": 52,
                             "teamScore": 1,
                             "score": 1
                         },
@@ -100220,7 +100220,7 @@
             }
         },
         "kr": {
-            "LastRefreshTime": "1796571733",
+            "LastRefreshTime": "1796572334",
             "Rank": [
                 {
                     "Id": "509380543",
@@ -132038,7 +132038,7 @@
                     ]
                 }
             ],
-            "Total": 3453,
+            "Total": 3454,
             "UsageByFloor": {
                 "30": [
                     {
@@ -197402,7 +197402,7 @@
             }
         },
         "cn": {
-            "LastRefreshTime": "1796571092",
+            "LastRefreshTime": "1796571692",
             "Rank": [
                 {
                     "Id": "100463233",
@@ -229281,7 +229281,7 @@
                     ]
                 }
             ],
-            "Total": 16270,
+            "Total": 16286,
             "UsageByFloor": {
                 "30": [
                     {
@@ -283127,11 +283127,208 @@
                     ]
                 },
                 {
+                    "Id": "300994285",
+                    "NickName": "残るは真実のみ (JP)",
+                    "HeadIcon": 12603,
+                    "Score": 2188824,
+                    "Rank": 118,
+                    "TitlePrefix": 1,
+                    "TitleSuffix": 2,
+                    "Teams": [
+                        {
+                            "BuildScore": 225,
+                            "Chars": [
+                                {
+                                    "Id": 117,
+                                    "Level": 90
+                                },
+                                {
+                                    "Id": 147,
+                                    "Level": 90
+                                },
+                                {
+                                    "Id": 103,
+                                    "Level": 90
+                                }
+                            ],
+                            "LevelScore": 1,
+                            "LevelId": 31,
+                            "Discs": [
+                                211008,
+                                211005,
+                                211007
+                            ],
+                            "Potentials": [
+                                {
+                                    "PotentialId": 514724,
+                                    "Level": 1
+                                }
+                            ],
+                            "Notes": [
+                                {
+                                    "Tid": 90014,
+                                    "Qty": 3
+                                }
+                            ],
+                            "RecordRank": "2",
+                            "BuildCode": "AAAAdQAAAJMAAABnAAAAAAAQAAAAAAAAAAAA"
+                        },
+                        {
+                            "BuildScore": 11490,
+                            "Chars": [
+                                {
+                                    "Id": 162,
+                                    "Level": 90
+                                },
+                                {
+                                    "Id": 115,
+                                    "Level": 90
+                                },
+                                {
+                                    "Id": 107,
+                                    "Level": 90
+                                }
+                            ],
+                            "LevelScore": 2188823,
+                            "LevelId": 30,
+                            "Discs": [
+                                214066,
+                                214067,
+                                214038,
+                                214010,
+                                214051,
+                                214030
+                            ],
+                            "Potentials": [
+                                {
+                                    "PotentialId": 516201,
+                                    "Level": 1
+                                },
+                                {
+                                    "PotentialId": 516202,
+                                    "Level": 1
+                                },
+                                {
+                                    "PotentialId": 516205,
+                                    "Level": 6
+                                },
+                                {
+                                    "PotentialId": 516213,
+                                    "Level": 6
+                                },
+                                {
+                                    "PotentialId": 516206,
+                                    "Level": 6
+                                },
+                                {
+                                    "PotentialId": 516207,
+                                    "Level": 6
+                                },
+                                {
+                                    "PotentialId": 516243,
+                                    "Level": 6
+                                },
+                                {
+                                    "PotentialId": 516241,
+                                    "Level": 6
+                                },
+                                {
+                                    "PotentialId": 516212,
+                                    "Level": 5
+                                },
+                                {
+                                    "PotentialId": 516211,
+                                    "Level": 6
+                                },
+                                {
+                                    "PotentialId": 511521,
+                                    "Level": 1
+                                },
+                                {
+                                    "PotentialId": 511522,
+                                    "Level": 1
+                                },
+                                {
+                                    "PotentialId": 511526,
+                                    "Level": 6
+                                },
+                                {
+                                    "PotentialId": 511533,
+                                    "Level": 6
+                                },
+                                {
+                                    "PotentialId": 510722,
+                                    "Level": 1
+                                },
+                                {
+                                    "PotentialId": 510723,
+                                    "Level": 1
+                                },
+                                {
+                                    "PotentialId": 510725,
+                                    "Level": 6
+                                },
+                                {
+                                    "PotentialId": 510742,
+                                    "Level": 1
+                                },
+                                {
+                                    "PotentialId": 510727,
+                                    "Level": 1
+                                }
+                            ],
+                            "Notes": [
+                                {
+                                    "Tid": 90016,
+                                    "Qty": 70
+                                },
+                                {
+                                    "Tid": 90014,
+                                    "Qty": 50
+                                },
+                                {
+                                    "Tid": 90012,
+                                    "Qty": 45
+                                },
+                                {
+                                    "Tid": 90022,
+                                    "Qty": 70
+                                },
+                                {
+                                    "Tid": 90015,
+                                    "Qty": 3
+                                },
+                                {
+                                    "Tid": 90013,
+                                    "Qty": 12
+                                }
+                            ],
+                            "ActiveSecondaryIds": [
+                                4066105,
+                                4066203,
+                                4067103,
+                                4067203,
+                                4038105,
+                                4038203
+                            ],
+                            "RecordRank": "38",
+                            "BuildCode": "AAAAogAAAHMAAABrzbADXYbBgAAMAGwIAAAI"
+                        }
+                    ],
+                    "Honors": [
+                        {
+                            "Id": 111011
+                        },
+                        {},
+                        {}
+                    ]
+                },
+                {
                     "Id": "509842611",
                     "NickName": "라임이 (KR)",
                     "HeadIcon": 1310011,
                     "Score": 2185702,
-                    "Rank": 118,
+                    "Rank": 119,
                     "TitlePrefix": 29,
                     "TitleSuffix": 26,
                     "Teams": [
@@ -283449,7 +283646,7 @@
                     "NickName": "ほっしー (JP)",
                     "HeadIcon": 14703,
                     "Score": 2185690,
-                    "Rank": 119,
+                    "Rank": 120,
                     "TitlePrefix": 11,
                     "TitleSuffix": 50,
                     "Teams": [
@@ -283787,7 +283984,7 @@
                     "NickName": "魔王大人 (CN)",
                     "HeadIcon": 102,
                     "Score": 2179092,
-                    "Rank": 120,
+                    "Rank": 121,
                     "TitlePrefix": 1,
                     "TitleSuffix": 2,
                     "Teams": [
@@ -284097,7 +284294,7 @@
                     "NickName": "雪藏冷露 (TW)",
                     "HeadIcon": 11103,
                     "Score": 2165557,
-                    "Rank": 121,
+                    "Rank": 122,
                     "TitlePrefix": 3,
                     "TitleSuffix": 2,
                     "Teams": [
@@ -284423,7 +284620,7 @@
                     "NickName": "魔王 (CN)",
                     "HeadIcon": 1310011,
                     "Score": 2164214,
-                    "Rank": 122,
+                    "Rank": 123,
                     "TitlePrefix": 57,
                     "TitleSuffix": 2,
                     "Teams": [
@@ -284750,7 +284947,7 @@
                     "NickName": "じあい (KR)",
                     "HeadIcon": 16202,
                     "Score": 2159080,
-                    "Rank": 123,
+                    "Rank": 124,
                     "TitlePrefix": 57,
                     "TitleSuffix": 2,
                     "Teams": [
@@ -285061,203 +285258,6 @@
                         {
                             "Id": 111012
                         }
-                    ]
-                },
-                {
-                    "Id": "300994285",
-                    "NickName": "残るは真実のみ (JP)",
-                    "HeadIcon": 12603,
-                    "Score": 2157796,
-                    "Rank": 124,
-                    "TitlePrefix": 1,
-                    "TitleSuffix": 2,
-                    "Teams": [
-                        {
-                            "BuildScore": 225,
-                            "Chars": [
-                                {
-                                    "Id": 117,
-                                    "Level": 90
-                                },
-                                {
-                                    "Id": 147,
-                                    "Level": 90
-                                },
-                                {
-                                    "Id": 103,
-                                    "Level": 90
-                                }
-                            ],
-                            "LevelScore": 1,
-                            "LevelId": 31,
-                            "Discs": [
-                                211008,
-                                211005,
-                                211007
-                            ],
-                            "Potentials": [
-                                {
-                                    "PotentialId": 514724,
-                                    "Level": 1
-                                }
-                            ],
-                            "Notes": [
-                                {
-                                    "Tid": 90014,
-                                    "Qty": 3
-                                }
-                            ],
-                            "RecordRank": "2",
-                            "BuildCode": "AAAAdQAAAJMAAABnAAAAAAAQAAAAAAAAAAAA"
-                        },
-                        {
-                            "BuildScore": 11490,
-                            "Chars": [
-                                {
-                                    "Id": 162,
-                                    "Level": 90
-                                },
-                                {
-                                    "Id": 115,
-                                    "Level": 90
-                                },
-                                {
-                                    "Id": 107,
-                                    "Level": 90
-                                }
-                            ],
-                            "LevelScore": 2157795,
-                            "LevelId": 30,
-                            "Discs": [
-                                214066,
-                                214067,
-                                214038,
-                                214010,
-                                214051,
-                                214030
-                            ],
-                            "Potentials": [
-                                {
-                                    "PotentialId": 516201,
-                                    "Level": 1
-                                },
-                                {
-                                    "PotentialId": 516202,
-                                    "Level": 1
-                                },
-                                {
-                                    "PotentialId": 516205,
-                                    "Level": 6
-                                },
-                                {
-                                    "PotentialId": 516213,
-                                    "Level": 6
-                                },
-                                {
-                                    "PotentialId": 516206,
-                                    "Level": 6
-                                },
-                                {
-                                    "PotentialId": 516207,
-                                    "Level": 6
-                                },
-                                {
-                                    "PotentialId": 516243,
-                                    "Level": 6
-                                },
-                                {
-                                    "PotentialId": 516241,
-                                    "Level": 6
-                                },
-                                {
-                                    "PotentialId": 516212,
-                                    "Level": 5
-                                },
-                                {
-                                    "PotentialId": 516211,
-                                    "Level": 6
-                                },
-                                {
-                                    "PotentialId": 511521,
-                                    "Level": 1
-                                },
-                                {
-                                    "PotentialId": 511522,
-                                    "Level": 1
-                                },
-                                {
-                                    "PotentialId": 511526,
-                                    "Level": 6
-                                },
-                                {
-                                    "PotentialId": 511533,
-                                    "Level": 6
-                                },
-                                {
-                                    "PotentialId": 510722,
-                                    "Level": 1
-                                },
-                                {
-                                    "PotentialId": 510723,
-                                    "Level": 1
-                                },
-                                {
-                                    "PotentialId": 510725,
-                                    "Level": 6
-                                },
-                                {
-                                    "PotentialId": 510742,
-                                    "Level": 1
-                                },
-                                {
-                                    "PotentialId": 510727,
-                                    "Level": 1
-                                }
-                            ],
-                            "Notes": [
-                                {
-                                    "Tid": 90016,
-                                    "Qty": 70
-                                },
-                                {
-                                    "Tid": 90014,
-                                    "Qty": 50
-                                },
-                                {
-                                    "Tid": 90012,
-                                    "Qty": 45
-                                },
-                                {
-                                    "Tid": 90022,
-                                    "Qty": 70
-                                },
-                                {
-                                    "Tid": 90015,
-                                    "Qty": 3
-                                },
-                                {
-                                    "Tid": 90013,
-                                    "Qty": 12
-                                }
-                            ],
-                            "ActiveSecondaryIds": [
-                                4066105,
-                                4066203,
-                                4067103,
-                                4067203,
-                                4038105,
-                                4038203
-                            ],
-                            "RecordRank": "38",
-                            "BuildCode": "AAAAogAAAHMAAABrzbADXYbBgAAMAGwIAAAI"
-                        }
-                    ],
-                    "Honors": [
-                        {
-                            "Id": 111011
-                        },
-                        {},
-                        {}
                     ]
                 },
                 {
@@ -405787,8 +405787,8 @@
                     ]
                 }
             ],
-            "Total": 49111,
-            "LastRefreshTime": "1796572233",
+            "Total": 49157,
+            "LastRefreshTime": "1796572519",
             "UsageByFloor": {
                 "30": [
                     {
@@ -406147,28 +406147,28 @@
                                 "rank": 117
                             },
                             {
+                                "id": "300994285",
+                                "name": "残るは真実のみ (JP)",
+                                "rank": 118
+                            },
+                            {
                                 "id": "509842611",
                                 "name": "라임이 (KR)",
-                                "rank": 118
+                                "rank": 119
                             },
                             {
                                 "id": "100341142",
                                 "name": "魔王大人 (CN)",
-                                "rank": 120
+                                "rank": 121
                             },
                             {
                                 "id": "909217894",
                                 "name": "雪藏冷露 (TW)",
-                                "rank": 121
+                                "rank": 122
                             },
                             {
                                 "id": "502910814",
                                 "name": "じあい (KR)",
-                                "rank": 123
-                            },
-                            {
-                                "id": "300994285",
-                                "name": "残るは真実のみ (JP)",
                                 "rank": 124
                             },
                             {
@@ -408045,28 +408045,28 @@
                                 "rank": 117
                             },
                             {
+                                "id": "300994285",
+                                "name": "残るは真実のみ (JP)",
+                                "rank": 118
+                            },
+                            {
                                 "id": "509842611",
                                 "name": "라임이 (KR)",
-                                "rank": 118
+                                "rank": 119
                             },
                             {
                                 "id": "100341142",
                                 "name": "魔王大人 (CN)",
-                                "rank": 120
+                                "rank": 121
                             },
                             {
                                 "id": "909217894",
                                 "name": "雪藏冷露 (TW)",
-                                "rank": 121
+                                "rank": 122
                             },
                             {
                                 "id": "502910814",
                                 "name": "じあい (KR)",
-                                "rank": 123
-                            },
-                            {
-                                "id": "300994285",
-                                "name": "残るは真実のみ (JP)",
                                 "rank": 124
                             },
                             {
@@ -409928,28 +409928,28 @@
                                 "rank": 117
                             },
                             {
+                                "id": "300994285",
+                                "name": "残るは真実のみ (JP)",
+                                "rank": 118
+                            },
+                            {
                                 "id": "509842611",
                                 "name": "라임이 (KR)",
-                                "rank": 118
+                                "rank": 119
                             },
                             {
                                 "id": "100341142",
                                 "name": "魔王大人 (CN)",
-                                "rank": 120
+                                "rank": 121
                             },
                             {
                                 "id": "909217894",
                                 "name": "雪藏冷露 (TW)",
-                                "rank": 121
+                                "rank": 122
                             },
                             {
                                 "id": "502910814",
                                 "name": "じあい (KR)",
-                                "rank": 123
-                            },
-                            {
-                                "id": "300994285",
-                                "name": "残るは真実のみ (JP)",
                                 "rank": 124
                             },
                             {
@@ -411588,7 +411588,7 @@
                             {
                                 "id": "302237369",
                                 "name": "ほっしー (JP)",
-                                "rank": 119
+                                "rank": 120
                             },
                             {
                                 "id": "100488710",
@@ -411851,7 +411851,7 @@
                             {
                                 "id": "101473592",
                                 "name": "魔王 (CN)",
-                                "rank": 122
+                                "rank": 123
                             },
                             {
                                 "id": "304735076",
@@ -412144,7 +412144,7 @@
                             {
                                 "id": "101473592",
                                 "name": "魔王 (CN)",
-                                "rank": 122
+                                "rank": 123
                             },
                             {
                                 "id": "300344918",
@@ -412442,7 +412442,7 @@
                             {
                                 "id": "302237369",
                                 "name": "ほっしー (JP)",
-                                "rank": 119
+                                "rank": 120
                             },
                             {
                                 "id": "100488710",
@@ -412695,7 +412695,7 @@
                             {
                                 "id": "302237369",
                                 "name": "ほっしー (JP)",
-                                "rank": 119
+                                "rank": 120
                             },
                             {
                                 "id": "100488710",
@@ -413076,7 +413076,7 @@
                             {
                                 "id": "101473592",
                                 "name": "魔王 (CN)",
-                                "rank": 122
+                                "rank": 123
                             },
                             {
                                 "id": "304735076",
@@ -413827,22 +413827,22 @@
                             {
                                 "id": "509842611",
                                 "name": "라임이 (KR)",
-                                "rank": 118
+                                "rank": 119
                             },
                             {
                                 "id": "100341142",
                                 "name": "魔王大人 (CN)",
-                                "rank": 120
+                                "rank": 121
                             },
                             {
                                 "id": "909217894",
                                 "name": "雪藏冷露 (TW)",
-                                "rank": 121
+                                "rank": 122
                             },
                             {
                                 "id": "502910814",
                                 "name": "じあい (KR)",
-                                "rank": 123
+                                "rank": 124
                             },
                             {
                                 "id": "505068397",
@@ -415650,17 +415650,17 @@
                             {
                                 "id": "100341142",
                                 "name": "魔王大人 (CN)",
-                                "rank": 120
+                                "rank": 121
                             },
                             {
                                 "id": "909217894",
                                 "name": "雪藏冷露 (TW)",
-                                "rank": 121
+                                "rank": 122
                             },
                             {
                                 "id": "502910814",
                                 "name": "じあい (KR)",
-                                "rank": 123
+                                "rank": 124
                             },
                             {
                                 "id": "505068397",
@@ -417403,17 +417403,17 @@
                             {
                                 "id": "509842611",
                                 "name": "라임이 (KR)",
-                                "rank": 118
+                                "rank": 119
                             },
                             {
                                 "id": "909217894",
                                 "name": "雪藏冷露 (TW)",
-                                "rank": 121
+                                "rank": 122
                             },
                             {
                                 "id": "502910814",
                                 "name": "じあい (KR)",
-                                "rank": 123
+                                "rank": 124
                             },
                             {
                                 "id": "302585628",
@@ -418786,12 +418786,12 @@
                             {
                                 "id": "302237369",
                                 "name": "ほっしー (JP)",
-                                "rank": 119
+                                "rank": 120
                             },
                             {
                                 "id": "101473592",
                                 "name": "魔王 (CN)",
-                                "rank": 122
+                                "rank": 123
                             },
                             {
                                 "id": "100488710",
@@ -419099,7 +419099,7 @@
                             {
                                 "id": "100341142",
                                 "name": "魔王大人 (CN)",
-                                "rank": 120
+                                "rank": 121
                             },
                             {
                                 "id": "505068397",
@@ -419597,12 +419597,12 @@
                             {
                                 "id": "302237369",
                                 "name": "ほっしー (JP)",
-                                "rank": 119
+                                "rank": 120
                             },
                             {
                                 "id": "101473592",
                                 "name": "魔王 (CN)",
-                                "rank": 122
+                                "rank": 123
                             },
                             {
                                 "id": "100488710",
@@ -419990,12 +419990,12 @@
                             {
                                 "id": "302237369",
                                 "name": "ほっしー (JP)",
-                                "rank": 119
+                                "rank": 120
                             },
                             {
                                 "id": "101473592",
                                 "name": "魔王 (CN)",
-                                "rank": 122
+                                "rank": 123
                             },
                             {
                                 "id": "100488710",
@@ -420273,7 +420273,7 @@
                             {
                                 "id": "509842611",
                                 "name": "라임이 (KR)",
-                                "rank": 118
+                                "rank": 119
                             },
                             {
                                 "id": "305484066",
@@ -421080,7 +421080,7 @@
                             {
                                 "id": "300994285",
                                 "name": "残るは真実のみ (JP)",
-                                "rank": 124
+                                "rank": 118
                             }
                         ],
                         "rank": 22
@@ -421093,7 +421093,7 @@
                             {
                                 "id": "300994285",
                                 "name": "残るは真実のみ (JP)",
-                                "rank": 124
+                                "rank": 118
                             }
                         ],
                         "rank": 23
@@ -421158,7 +421158,7 @@
                             {
                                 "id": "300994285",
                                 "name": "残るは真実のみ (JP)",
-                                "rank": 124
+                                "rank": 118
                             }
                         ],
                         "rank": 23
@@ -421691,38 +421691,38 @@
                                 "rank": 117
                             },
                             {
+                                "id": "300994285",
+                                "name": "残るは真実のみ (JP)",
+                                "rank": 118
+                            },
+                            {
                                 "id": "509842611",
                                 "name": "라임이 (KR)",
-                                "rank": 118
+                                "rank": 119
                             },
                             {
                                 "id": "302237369",
                                 "name": "ほっしー (JP)",
-                                "rank": 119
+                                "rank": 120
                             },
                             {
                                 "id": "100341142",
                                 "name": "魔王大人 (CN)",
-                                "rank": 120
+                                "rank": 121
                             },
                             {
                                 "id": "909217894",
                                 "name": "雪藏冷露 (TW)",
-                                "rank": 121
+                                "rank": 122
                             },
                             {
                                 "id": "101473592",
                                 "name": "魔王 (CN)",
-                                "rank": 122
+                                "rank": 123
                             },
                             {
                                 "id": "502910814",
                                 "name": "じあい (KR)",
-                                "rank": 123
-                            },
-                            {
-                                "id": "300994285",
-                                "name": "残るは真実のみ (JP)",
                                 "rank": 124
                             },
                             {
@@ -423999,38 +423999,38 @@
                                 "rank": 117
                             },
                             {
+                                "id": "300994285",
+                                "name": "残るは真実のみ (JP)",
+                                "rank": 118
+                            },
+                            {
                                 "id": "509842611",
                                 "name": "라임이 (KR)",
-                                "rank": 118
+                                "rank": 119
                             },
                             {
                                 "id": "302237369",
                                 "name": "ほっしー (JP)",
-                                "rank": 119
+                                "rank": 120
                             },
                             {
                                 "id": "100341142",
                                 "name": "魔王大人 (CN)",
-                                "rank": 120
+                                "rank": 121
                             },
                             {
                                 "id": "909217894",
                                 "name": "雪藏冷露 (TW)",
-                                "rank": 121
+                                "rank": 122
                             },
                             {
                                 "id": "101473592",
                                 "name": "魔王 (CN)",
-                                "rank": 122
+                                "rank": 123
                             },
                             {
                                 "id": "502910814",
                                 "name": "じあい (KR)",
-                                "rank": 123
-                            },
-                            {
-                                "id": "300994285",
-                                "name": "残るは真実のみ (JP)",
                                 "rank": 124
                             },
                             {
@@ -426267,38 +426267,38 @@
                                 "rank": 117
                             },
                             {
+                                "id": "300994285",
+                                "name": "残るは真実のみ (JP)",
+                                "rank": 118
+                            },
+                            {
                                 "id": "509842611",
                                 "name": "라임이 (KR)",
-                                "rank": 118
+                                "rank": 119
                             },
                             {
                                 "id": "302237369",
                                 "name": "ほっしー (JP)",
-                                "rank": 119
+                                "rank": 120
                             },
                             {
                                 "id": "100341142",
                                 "name": "魔王大人 (CN)",
-                                "rank": 120
+                                "rank": 121
                             },
                             {
                                 "id": "909217894",
                                 "name": "雪藏冷露 (TW)",
-                                "rank": 121
+                                "rank": 122
                             },
                             {
                                 "id": "101473592",
                                 "name": "魔王 (CN)",
-                                "rank": 122
+                                "rank": 123
                             },
                             {
                                 "id": "502910814",
                                 "name": "じあい (KR)",
-                                "rank": 123
-                            },
-                            {
-                                "id": "300994285",
-                                "name": "残るは真実のみ (JP)",
                                 "rank": 124
                             },
                             {
@@ -428342,22 +428342,22 @@
                             {
                                 "id": "509842611",
                                 "name": "라임이 (KR)",
-                                "rank": 118
+                                "rank": 119
                             },
                             {
                                 "id": "100341142",
                                 "name": "魔王大人 (CN)",
-                                "rank": 120
+                                "rank": 121
                             },
                             {
                                 "id": "909217894",
                                 "name": "雪藏冷露 (TW)",
-                                "rank": 121
+                                "rank": 122
                             },
                             {
                                 "id": "502910814",
                                 "name": "じあい (KR)",
-                                "rank": 123
+                                "rank": 124
                             },
                             {
                                 "id": "505068397",
@@ -430165,17 +430165,17 @@
                             {
                                 "id": "100341142",
                                 "name": "魔王大人 (CN)",
-                                "rank": 120
+                                "rank": 121
                             },
                             {
                                 "id": "909217894",
                                 "name": "雪藏冷露 (TW)",
-                                "rank": 121
+                                "rank": 122
                             },
                             {
                                 "id": "502910814",
                                 "name": "じあい (KR)",
-                                "rank": 123
+                                "rank": 124
                             },
                             {
                                 "id": "505068397",
@@ -431918,17 +431918,17 @@
                             {
                                 "id": "509842611",
                                 "name": "라임이 (KR)",
-                                "rank": 118
+                                "rank": 119
                             },
                             {
                                 "id": "909217894",
                                 "name": "雪藏冷露 (TW)",
-                                "rank": 121
+                                "rank": 122
                             },
                             {
                                 "id": "502910814",
                                 "name": "じあい (KR)",
-                                "rank": 123
+                                "rank": 124
                             },
                             {
                                 "id": "302585628",
@@ -433306,7 +433306,7 @@
                             {
                                 "id": "302237369",
                                 "name": "ほっしー (JP)",
-                                "rank": 119
+                                "rank": 120
                             },
                             {
                                 "id": "100488710",
@@ -433594,7 +433594,7 @@
                             {
                                 "id": "100341142",
                                 "name": "魔王大人 (CN)",
-                                "rank": 120
+                                "rank": 121
                             },
                             {
                                 "id": "505068397",
@@ -434012,7 +434012,7 @@
                             {
                                 "id": "101473592",
                                 "name": "魔王 (CN)",
-                                "rank": 122
+                                "rank": 123
                             },
                             {
                                 "id": "304735076",
@@ -434320,7 +434320,7 @@
                             {
                                 "id": "101473592",
                                 "name": "魔王 (CN)",
-                                "rank": 122
+                                "rank": 123
                             },
                             {
                                 "id": "300344918",
@@ -434623,7 +434623,7 @@
                             {
                                 "id": "302237369",
                                 "name": "ほっしー (JP)",
-                                "rank": 119
+                                "rank": 120
                             },
                             {
                                 "id": "100488710",
@@ -434876,7 +434876,7 @@
                             {
                                 "id": "302237369",
                                 "name": "ほっしー (JP)",
-                                "rank": 119
+                                "rank": 120
                             },
                             {
                                 "id": "100488710",
@@ -435277,7 +435277,7 @@
                             {
                                 "id": "101473592",
                                 "name": "魔王 (CN)",
-                                "rank": 122
+                                "rank": 123
                             },
                             {
                                 "id": "304735076",
@@ -435475,7 +435475,7 @@
                             {
                                 "id": "509842611",
                                 "name": "라임이 (KR)",
-                                "rank": 118
+                                "rank": 119
                             },
                             {
                                 "id": "305484066",
@@ -436332,7 +436332,7 @@
                             {
                                 "id": "300994285",
                                 "name": "残るは真実のみ (JP)",
-                                "rank": 124
+                                "rank": 118
                             }
                         ],
                         "rank": 29
@@ -436363,7 +436363,7 @@
                             {
                                 "id": "300994285",
                                 "name": "残るは真実のみ (JP)",
-                                "rank": 124
+                                "rank": 118
                             }
                         ],
                         "rank": 31
@@ -436402,7 +436402,7 @@
                             {
                                 "id": "300994285",
                                 "name": "残るは真実のみ (JP)",
-                                "rank": 124
+                                "rank": 118
                             }
                         ],
                         "rank": 31
@@ -436446,9 +436446,9 @@
                             {
                                 "id": "300994285",
                                 "name": "残るは真実のみ (JP)",
-                                "rank": 124,
-                                "teamScore": 2157795,
-                                "score": 2157795
+                                "rank": 118,
+                                "teamScore": 2188823,
+                                "score": 2188823
                             },
                             {
                                 "id": "307001235",
@@ -436495,7 +436495,7 @@
                             {
                                 "id": "502910814",
                                 "name": "じあい (KR)",
-                                "rank": 123,
+                                "rank": 124,
                                 "teamScore": 1902732,
                                 "score": 1902732
                             },
@@ -437055,7 +437055,7 @@
                             {
                                 "id": "100341142",
                                 "name": "魔王大人 (CN)",
-                                "rank": 120,
+                                "rank": 121,
                                 "teamScore": 1306682,
                                 "score": 1306682
                             },
@@ -437146,7 +437146,7 @@
                             {
                                 "id": "509842611",
                                 "name": "라임이 (KR)",
-                                "rank": 118,
+                                "rank": 119,
                                 "teamScore": 1244665,
                                 "score": 1244665
                             },
@@ -437314,7 +437314,7 @@
                             {
                                 "id": "909217894",
                                 "name": "雪藏冷露 (TW)",
-                                "rank": 121,
+                                "rank": 122,
                                 "teamScore": 1149175,
                                 "score": 1149175
                             },
@@ -439197,7 +439197,7 @@
                             {
                                 "id": "302237369",
                                 "name": "ほっしー (JP)",
-                                "rank": 119,
+                                "rank": 120,
                                 "teamScore": 919286,
                                 "score": 919286
                             },
@@ -439589,7 +439589,7 @@
                             {
                                 "id": "101473592",
                                 "name": "魔王 (CN)",
-                                "rank": 122,
+                                "rank": 123,
                                 "teamScore": 1235962,
                                 "score": 1235962
                             },
@@ -440522,7 +440522,7 @@
                             {
                                 "id": "909217894",
                                 "name": "雪藏冷露 (TW)",
-                                "rank": 121,
+                                "rank": 122,
                                 "teamScore": 1016382,
                                 "score": 1016382
                             },
@@ -442062,7 +442062,7 @@
                             {
                                 "id": "502910814",
                                 "name": "じあい (KR)",
-                                "rank": 123,
+                                "rank": 124,
                                 "teamScore": 256348,
                                 "score": 256348
                             },
@@ -442293,7 +442293,7 @@
                             {
                                 "id": "302237369",
                                 "name": "ほっしー (JP)",
-                                "rank": 119,
+                                "rank": 120,
                                 "teamScore": 1266404,
                                 "score": 1266404
                             },
@@ -442475,7 +442475,7 @@
                             {
                                 "id": "101473592",
                                 "name": "魔王 (CN)",
-                                "rank": 122,
+                                "rank": 123,
                                 "teamScore": 928252,
                                 "score": 928252
                             },
@@ -442748,7 +442748,7 @@
                             {
                                 "id": "100341142",
                                 "name": "魔王大人 (CN)",
-                                "rank": 120,
+                                "rank": 121,
                                 "teamScore": 872410,
                                 "score": 872410
                             },
@@ -443280,7 +443280,7 @@
                             {
                                 "id": "509842611",
                                 "name": "라임이 (KR)",
-                                "rank": 118,
+                                "rank": 119,
                                 "teamScore": 941037,
                                 "score": 941037
                             },
@@ -443980,7 +443980,7 @@
                             {
                                 "id": "300994285",
                                 "name": "残るは真実のみ (JP)",
-                                "rank": 124,
+                                "rank": 118,
                                 "teamScore": 1,
                                 "score": 1
                             }
@@ -443988,7 +443988,7 @@
                         "topUser": {
                             "id": "300994285",
                             "name": "残るは真実のみ (JP)",
-                            "rank": 124,
+                            "rank": 118,
                             "teamScore": 1,
                             "score": 1
                         },
@@ -444339,9 +444339,9 @@
                             {
                                 "id": "300994285",
                                 "name": "残るは真実のみ (JP)",
-                                "rank": 124,
-                                "teamScore": 2157795,
-                                "score": 2157795
+                                "rank": 118,
+                                "teamScore": 2188823,
+                                "score": 2188823
                             },
                             {
                                 "id": "307001235",
@@ -444388,7 +444388,7 @@
                             {
                                 "id": "502910814",
                                 "name": "じあい (KR)",
-                                "rank": 123,
+                                "rank": 124,
                                 "teamScore": 1902732,
                                 "score": 1902732
                             },
@@ -445116,7 +445116,7 @@
                             {
                                 "id": "100341142",
                                 "name": "魔王大人 (CN)",
-                                "rank": 120,
+                                "rank": 121,
                                 "teamScore": 1306682,
                                 "score": 1306682
                             },
@@ -445172,7 +445172,7 @@
                             {
                                 "id": "302237369",
                                 "name": "ほっしー (JP)",
-                                "rank": 119,
+                                "rank": 120,
                                 "teamScore": 1266404,
                                 "score": 1266404
                             },
@@ -445242,7 +445242,7 @@
                             {
                                 "id": "509842611",
                                 "name": "라임이 (KR)",
-                                "rank": 118,
+                                "rank": 119,
                                 "teamScore": 1244665,
                                 "score": 1244665
                             },
@@ -445480,7 +445480,7 @@
                             {
                                 "id": "909217894",
                                 "name": "雪藏冷露 (TW)",
-                                "rank": 121,
+                                "rank": 122,
                                 "teamScore": 1149175,
                                 "score": 1149175
                             },
@@ -446390,7 +446390,7 @@
                             {
                                 "id": "101473592",
                                 "name": "魔王 (CN)",
-                                "rank": 122,
+                                "rank": 123,
                                 "teamScore": 928252,
                                 "score": 928252
                             },
@@ -447713,7 +447713,7 @@
                             {
                                 "id": "909217894",
                                 "name": "雪藏冷露 (TW)",
-                                "rank": 121,
+                                "rank": 122,
                                 "teamScore": 1016382,
                                 "score": 1016382
                             },
@@ -449253,7 +449253,7 @@
                             {
                                 "id": "502910814",
                                 "name": "じあい (KR)",
-                                "rank": 123,
+                                "rank": 124,
                                 "teamScore": 256348,
                                 "score": 256348
                             },
@@ -449407,7 +449407,7 @@
                             {
                                 "id": "100341142",
                                 "name": "魔王大人 (CN)",
-                                "rank": 120,
+                                "rank": 121,
                                 "teamScore": 872410,
                                 "score": 872410
                             },
@@ -449995,7 +449995,7 @@
                             {
                                 "id": "302237369",
                                 "name": "ほっしー (JP)",
-                                "rank": 119,
+                                "rank": 120,
                                 "teamScore": 919286,
                                 "score": 919286
                             },
@@ -450485,7 +450485,7 @@
                             {
                                 "id": "509842611",
                                 "name": "라임이 (KR)",
-                                "rank": 118,
+                                "rank": 119,
                                 "teamScore": 941037,
                                 "score": 941037
                             },
@@ -450604,7 +450604,7 @@
                             {
                                 "id": "101473592",
                                 "name": "魔王 (CN)",
-                                "rank": 122,
+                                "rank": 123,
                                 "teamScore": 1235962,
                                 "score": 1235962
                             },
@@ -451752,7 +451752,7 @@
                             {
                                 "id": "300994285",
                                 "name": "残るは真実のみ (JP)",
-                                "rank": 124,
+                                "rank": 118,
                                 "teamScore": 1,
                                 "score": 1
                             }
@@ -451760,7 +451760,7 @@
                         "topUser": {
                             "id": "300994285",
                             "name": "残るは真実のみ (JP)",
-                            "rank": 124,
+                            "rank": 118,
                             "teamScore": 1,
                             "score": 1
                         },
@@ -452085,9 +452085,9 @@
                             {
                                 "id": "300994285",
                                 "name": "残るは真実のみ (JP)",
-                                "rank": 124,
-                                "teamScore": 2157795,
-                                "score": 2157795
+                                "rank": 118,
+                                "teamScore": 2188823,
+                                "score": 2188823
                             },
                             {
                                 "id": "307001235",
@@ -452134,7 +452134,7 @@
                             {
                                 "id": "502910814",
                                 "name": "じあい (KR)",
-                                "rank": 123,
+                                "rank": 124,
                                 "teamScore": 1902732,
                                 "score": 1902732
                             },
@@ -452694,7 +452694,7 @@
                             {
                                 "id": "100341142",
                                 "name": "魔王大人 (CN)",
-                                "rank": 120,
+                                "rank": 121,
                                 "teamScore": 1306682,
                                 "score": 1306682
                             },
@@ -452785,7 +452785,7 @@
                             {
                                 "id": "509842611",
                                 "name": "라임이 (KR)",
-                                "rank": 118,
+                                "rank": 119,
                                 "teamScore": 1244665,
                                 "score": 1244665
                             },
@@ -452953,7 +452953,7 @@
                             {
                                 "id": "909217894",
                                 "name": "雪藏冷露 (TW)",
-                                "rank": 121,
+                                "rank": 122,
                                 "teamScore": 1149175,
                                 "score": 1149175
                             },
@@ -454864,7 +454864,7 @@
                             {
                                 "id": "101473592",
                                 "name": "魔王 (CN)",
-                                "rank": 122,
+                                "rank": 123,
                                 "teamScore": 1235962,
                                 "score": 1235962
                             },
@@ -455298,7 +455298,7 @@
                             {
                                 "id": "302237369",
                                 "name": "ほっしー (JP)",
-                                "rank": 119,
+                                "rank": 120,
                                 "teamScore": 919286,
                                 "score": 919286
                             },
@@ -457449,7 +457449,7 @@
                             {
                                 "id": "509842611",
                                 "name": "라임이 (KR)",
-                                "rank": 118,
+                                "rank": 119,
                                 "teamScore": 941037,
                                 "score": 941037
                             },
@@ -457834,7 +457834,7 @@
                             {
                                 "id": "302237369",
                                 "name": "ほっしー (JP)",
-                                "rank": 119,
+                                "rank": 120,
                                 "teamScore": 1266404,
                                 "score": 1266404
                             },
@@ -458016,7 +458016,7 @@
                             {
                                 "id": "101473592",
                                 "name": "魔王 (CN)",
-                                "rank": 122,
+                                "rank": 123,
                                 "teamScore": 928252,
                                 "score": 928252
                             },
@@ -458606,7 +458606,7 @@
                             {
                                 "id": "909217894",
                                 "name": "雪藏冷露 (TW)",
-                                "rank": 121,
+                                "rank": 122,
                                 "teamScore": 1016382,
                                 "score": 1016382
                             },
@@ -460146,7 +460146,7 @@
                             {
                                 "id": "502910814",
                                 "name": "じあい (KR)",
-                                "rank": 123,
+                                "rank": 124,
                                 "teamScore": 256348,
                                 "score": 256348
                             },
@@ -461285,7 +461285,7 @@
                             {
                                 "id": "100341142",
                                 "name": "魔王大人 (CN)",
-                                "rank": 120,
+                                "rank": 121,
                                 "teamScore": 872410,
                                 "score": 872410
                             },
@@ -463840,7 +463840,7 @@
                             {
                                 "id": "300994285",
                                 "name": "残るは真実のみ (JP)",
-                                "rank": 124,
+                                "rank": 118,
                                 "teamScore": 1,
                                 "score": 1
                             }
@@ -463848,7 +463848,7 @@
                         "topUser": {
                             "id": "300994285",
                             "name": "残るは真実のみ (JP)",
-                            "rank": 124,
+                            "rank": 118,
                             "teamScore": 1,
                             "score": 1
                         },
@@ -463913,9 +463913,9 @@
                             {
                                 "id": "300994285",
                                 "name": "残るは真実のみ (JP)",
-                                "rank": 124,
-                                "teamScore": 2157795,
-                                "score": 2157795
+                                "rank": 118,
+                                "teamScore": 2188823,
+                                "score": 2188823
                             },
                             {
                                 "id": "307001235",
@@ -463962,7 +463962,7 @@
                             {
                                 "id": "502910814",
                                 "name": "じあい (KR)",
-                                "rank": 123,
+                                "rank": 124,
                                 "teamScore": 1902732,
                                 "score": 1902732
                             },
@@ -464690,7 +464690,7 @@
                             {
                                 "id": "100341142",
                                 "name": "魔王大人 (CN)",
-                                "rank": 120,
+                                "rank": 121,
                                 "teamScore": 1306682,
                                 "score": 1306682
                             },
@@ -464746,7 +464746,7 @@
                             {
                                 "id": "302237369",
                                 "name": "ほっしー (JP)",
-                                "rank": 119,
+                                "rank": 120,
                                 "teamScore": 1266404,
                                 "score": 1266404
                             },
@@ -464816,7 +464816,7 @@
                             {
                                 "id": "509842611",
                                 "name": "라임이 (KR)",
-                                "rank": 118,
+                                "rank": 119,
                                 "teamScore": 1244665,
                                 "score": 1244665
                             },
@@ -465054,7 +465054,7 @@
                             {
                                 "id": "909217894",
                                 "name": "雪藏冷露 (TW)",
-                                "rank": 121,
+                                "rank": 122,
                                 "teamScore": 1149175,
                                 "score": 1149175
                             },
@@ -465964,7 +465964,7 @@
                             {
                                 "id": "101473592",
                                 "name": "魔王 (CN)",
-                                "rank": 122,
+                                "rank": 123,
                                 "teamScore": 928252,
                                 "score": 928252
                             },
@@ -467203,7 +467203,7 @@
                             {
                                 "id": "101473592",
                                 "name": "魔王 (CN)",
-                                "rank": 122,
+                                "rank": 123,
                                 "teamScore": 1235962,
                                 "score": 1235962
                             },
@@ -467581,7 +467581,7 @@
                             {
                                 "id": "509842611",
                                 "name": "라임이 (KR)",
-                                "rank": 118,
+                                "rank": 119,
                                 "teamScore": 941037,
                                 "score": 941037
                             },
@@ -467966,7 +467966,7 @@
                             {
                                 "id": "302237369",
                                 "name": "ほっしー (JP)",
-                                "rank": 119,
+                                "rank": 120,
                                 "teamScore": 919286,
                                 "score": 919286
                             },
@@ -469411,7 +469411,7 @@
                             {
                                 "id": "909217894",
                                 "name": "雪藏冷露 (TW)",
-                                "rank": 121,
+                                "rank": 122,
                                 "teamScore": 1016382,
                                 "score": 1016382
                             },
@@ -470951,7 +470951,7 @@
                             {
                                 "id": "502910814",
                                 "name": "じあい (KR)",
-                                "rank": 123,
+                                "rank": 124,
                                 "teamScore": 256348,
                                 "score": 256348
                             },
@@ -472356,7 +472356,7 @@
                             {
                                 "id": "100341142",
                                 "name": "魔王大人 (CN)",
-                                "rank": 120,
+                                "rank": 121,
                                 "teamScore": 872410,
                                 "score": 872410
                             },
@@ -474953,7 +474953,7 @@
                             {
                                 "id": "300994285",
                                 "name": "残るは真実のみ (JP)",
-                                "rank": 124,
+                                "rank": 118,
                                 "teamScore": 1,
                                 "score": 1
                             }
@@ -474961,7 +474961,7 @@
                         "topUser": {
                             "id": "300994285",
                             "name": "残るは真実のみ (JP)",
-                            "rank": 124,
+                            "rank": 118,
                             "teamScore": 1,
                             "score": 1
                         },
