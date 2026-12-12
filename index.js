@@ -1,7 +1,6 @@
 const crypto = require('crypto');
 const readline = require('readline');
 const zlib = require('zlib');
-const { URL } = require('url');
 const fs = require('fs');
 const path = require('path');
 const protobuf = require('protobufjs');
@@ -1955,12 +1954,6 @@ function setRegionMessage(region, message) {
     console.warn(`Message for ${region.toUpperCase()}: ${message}`);
 }
 
-function firstSentence(text) {
-    const clean = `${text}`.replace(/\s+/g, ' ').trim();
-    const match = clean.match(/^.*?[.!?](?=\s+[A-Z]|$)/);
-    return (match ? match[0] : clean).trim();
-}
-
 function collectStrings(value, out) {
     if (typeof value === 'string') out.push(value);
     else if (Array.isArray(value)) value.forEach((item) => collectStrings(item, out));
@@ -2034,8 +2027,7 @@ async function getServerStatusMessage(region) {
         const meta = SERVER_META[region];
         const response = await fetch(meta.url, { headers: { 'Accept-Encoding': 'identity' } });
         if (!response.ok) return null;
-        const message = firstSentence(parseServerListMessage(decryptServerMeta(Buffer.from(await response.arrayBuffer()), meta.key)));
-        return message || null;
+        return parseServerListMessage(decryptServerMeta(Buffer.from(await response.arrayBuffer()), meta.key)) || null;
     } catch (err) {
         console.error(`Server status message failed (${region.toUpperCase()}):`, err.message);
         return null;
@@ -2057,13 +2049,13 @@ function getRegionErrorMessage(err) {
         const strings = [];
         collectStrings(parsed, strings);
         const texts = strings.filter((text) => text.trim());
-        if (texts.length > 0) return firstSentence(longestString(texts));
+        if (texts.length > 0) return longestString(texts);
         return null;
     }
 
     const bodyPrefix = raw.match(/^POST \S+ failed with [^:]*: /);
     const body = bodyPrefix ? raw.slice(bodyPrefix[0].length) : raw;
-    return firstSentence(body.replace(/<(script|style)[^>]*>[\s\S]*?<\/\1>/gi, ' ').replace(/<[^>]*>/g, ' '));
+    return body.replace(/<(script|style)[^>]*>[\s\S]*?<\/\1>/gi, ' ').replace(/<[^>]*>/g, ' ').replace(/\s+/g, ' ').trim();
 }
 
 (async () => {
@@ -2320,11 +2312,12 @@ function getRegionErrorMessage(err) {
         }
 
         let cnFailed = false;
+        let cnError;
 
         if (CN_BB_URL) {
-            const bbCN = await fetch(CN_BB_URL).then(res => res.json()).catch(async (err) => {
+            const bbCN = await fetch(CN_BB_URL).then(res => res.json()).catch((err) => {
                 cnFailed = true;
-                setRegionMessage('cn', (await getServerStatusMessage('cn')) || getRegionErrorMessage(err));
+                cnError = err;
                 return null;
             });
             if (bbCN) {
@@ -2333,9 +2326,9 @@ function getRegionErrorMessage(err) {
         }
 
         if (CN_FE_URL) {
-            const feCN = await fetch(CN_FE_URL).then(res => res.json()).catch(async (err) => {
+            const feCN = await fetch(CN_FE_URL).then(res => res.json()).catch((err) => {
                 cnFailed = true;
-                setRegionMessage('cn', (await getServerStatusMessage('cn')) || getRegionErrorMessage(err));
+                cnError = err;
                 return null;
             });
             if (feCN) {
@@ -2343,7 +2336,12 @@ function getRegionErrorMessage(err) {
             }
         }
 
-        if (!cnFailed) {
+        const cnStatusMessage = await getServerStatusMessage('cn');
+        if (cnStatusMessage) {
+            setRegionMessage('cn', cnStatusMessage);
+        } else if (cnFailed) {
+            setRegionMessage('cn', getRegionErrorMessage(cnError));
+        } else {
             delete regionMessages.cn;
         }
     } else {
