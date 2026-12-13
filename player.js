@@ -6,7 +6,6 @@ const PLAYER_DIR = path.join(ROOT, 'player');
 const META_FILE = path.join(ROOT, 'meta.json');
 const PLAYER_INDEX_FILE = path.join(ROOT, 'player.json');
 
-const REGION_SUFFIX_RE = / \((?:EN|JP|KR|TW|CN)\)$/;
 const SEASON_FILE_RE = /^(?:bb|fe)\d+\.json$/;
 
 function readJson(file) {
@@ -56,11 +55,6 @@ function getSeasonOrder(meta, seasonData) {
         order.splice(insertAt, 0, season);
     }
     return order;
-}
-
-function normalizeName(name) {
-    if (typeof name !== 'string') return null;
-    return name.replace(REGION_SUFFIX_RE, '');
 }
 
 function sortPlayerIds(ids) {
@@ -119,9 +113,6 @@ function main() {
             addRegion(regionData?.Self, regionKey);
         }
 
-        for (const entry of region.all?.Rank || []) addEntry(entry);
-        addEntry(region.all?.Self);
-
         for (const [id, entry] of entries) {
             let player = players.get(id);
             if (!player) {
@@ -136,7 +127,7 @@ function main() {
             }
 
             const namedEntry = namedEntries.get(id) || entry;
-            const name = normalizeName(namedEntry.NickName);
+            const name = namedEntry.NickName;
             const icon = namedEntry.HeadIcon ?? entry.HeadIcon ?? null;
 
             if (!player.hasLatest) {

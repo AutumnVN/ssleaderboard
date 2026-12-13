@@ -1368,66 +1368,8 @@ function getSeasonRegionKey(season, region) {
     return `${getSeasonPrefix(season)}${region}`;
 }
 
-function combineLeaderboard(season) {
-    const seasonPrefix = getSeasonPrefix(season);
-    const combined = [];
-    let sumTotal = 0;
-    let maxRefresh = 0;
-
-    for (const region of REGIONS) {
-        const json = regionData[getSeasonRegionKey(season, region)];
-        if (!json) continue;
-        sumTotal += Number(json.Total) || 0;
-        const lr = Number(json.LastRefreshTime) || 0;
-        if (lr > maxRefresh) maxRefresh = lr;
-        const rankArr = json.Rank || [];
-        for (const r of rankArr) {
-            const copy = Object.assign({}, r);
-            const nick = copy.NickName;
-            copy.NickName = `${nick} (${region.toUpperCase()})`;
-            combined.push(copy);
-        }
-    }
-
-    combined.sort((a, b) => {
-        const sa = a.Score;
-        const sb = b.Score;
-        if (sa === sb) return 0;
-        return sb - sa;
-    });
-
-    let lastScore = null;
-    let lastRank = 0;
-    for (let i = 0; i < combined.length; i++) {
-        const s = combined[i].Score;
-        if (i === 0) {
-            lastRank = 1;
-            combined[i].Rank = lastRank;
-            lastScore = s;
-        } else if (s === lastScore) {
-            combined[i].Rank = lastRank;
-        } else {
-            const rank = i + 1;
-            combined[i].Rank = rank;
-            lastRank = rank;
-            lastScore = s;
-        }
-    }
-
-    if (!Array.isArray(combined) || combined.length === 0 || combined.every(r => !r || Object.keys(r).length === 0)) {
-        console.warn(`Combined leaderboard for ${season} is empty; skipping`);
-        return;
-    }
-
-    const out = { Rank: combined, Total: sumTotal, LastRefreshTime: String(maxRefresh) };
-    const combinedKey = `${seasonPrefix}all`;
-    regionData[combinedKey] = out;
-    removedData[combinedKey] = [...REGIONS.map(r => removedData[getSeasonRegionKey(season, r)] || []).flat()];
-    console.log(`Combined leaderboard for ${season} stored`);
-}
-
 async function processSeason(season) {
-    const regionKeys = [...REGIONS, 'all'];
+    const regionKeys = REGIONS;
     const regionMap = {};
     for (const rk of regionKeys) {
         const fname = getSeasonRegionKey(season, rk);
@@ -1794,18 +1736,50 @@ async function processSeason(season) {
     if (!hasContent) {
         console.log(`No data for ${season}; skipping`);
     } else {
-        const out = { region };
+        const out = compactSeason(region);
         const outName = `${season}.json`;
         fs.writeFileSync(path.join(__dirname, outName), JSON.stringify(out), { encoding: 'utf8' });
         console.log(`Processed leaderboard written to ${outName}`);
     }
 }
 
+function compactSeason(region) {
+    const players = [];
+    const playerIndex = new Map();
+
+    for (const rd of Object.values(region)) {
+        for (const key of ['UsageByFloor', 'UsageTeamByFloor', 'ScoreTeamByFloor']) {
+            for (const list of Object.values(rd[key] || {})) {
+                for (const item of list) {
+                    if (!Array.isArray(item.users)) continue;
+
+                    item.users = item.users.map((user) => {
+                        const playerKey = `${user.id}\u0000${user.name}`;
+                        let index = playerIndex.get(playerKey);
+
+                        if (index === undefined) {
+                            index = players.length;
+                            players.push([user.id, user.name]);
+                            playerIndex.set(playerKey, index);
+                        }
+
+                        if (key === 'UsageByFloor') return [index, user.rank];
+                        if (user.score === undefined) return [index, user.rank, user.teamScore];
+                        return [index, user.rank, user.teamScore, user.score];
+                    });
+                }
+            }
+        }
+    }
+
+    return { players, region };
+}
+
 function isMetaEmpty(m) {
     if (!m) return true;
     if (m.floor && typeof m.floor === 'object' && Object.keys(m.floor).length > 0) return false;
     const rem = m.removed || {};
-    for (const k of ['all', 'en', 'jp', 'kr', 'tw', 'cn']) {
+    for (const k of ['en', 'jp', 'kr', 'tw', 'cn']) {
         if (Array.isArray(rem[k]) && rem[k].length > 0) return false;
     }
     return true;
@@ -2351,9 +2325,6 @@ function getRegionErrorMessage(err) {
     loadStaleRegionData();
     saveRegionMessages();
 
-    combineLeaderboard(BB_SEASON);
-    combineLeaderboard(FE_SEASON);
-
     const metaFile = path.join(__dirname, 'meta.json');
     let oldMeta = {};
     if (fs.existsSync(metaFile)) {
@@ -2363,8 +2334,7 @@ function getRegionErrorMessage(err) {
 
     const seasonMeta = {};
     for (let season of SEASONS) {
-        const meta = { floor: {}, removed: { all: [], en: [], jp: [], kr: [], tw: [], cn: [] } };
-        const seasonPrefix = getSeasonPrefix(season);
+        const meta = { floor: {}, removed: { en: [], jp: [], kr: [], tw: [], cn: [] } };
 
         let floorSourceRegion = null;
         let seasonJson = null;
@@ -2410,9 +2380,8 @@ function getRegionErrorMessage(err) {
             }, {});
         }
 
-        const regions = ['all', ...REGIONS];
-        for (const r of regions) {
-            const key = r === 'all' ? `${seasonPrefix}all` : getSeasonRegionKey(season, r);
+        for (const r of REGIONS) {
+            const key = getSeasonRegionKey(season, r);
             meta.removed[r] = Array.isArray(removedData[key]) ? removedData[key] : [];
         }
 
@@ -2448,9 +2417,9 @@ function getRegionErrorMessage(err) {
         }
 
         const prevSeason = oldMeta && oldMeta[season] && oldMeta[season].removed ? oldMeta[season].removed : null;
-        if (!seasonMeta[season]) seasonMeta[season] = { floor: {}, removed: { all: [], en: [], jp: [], kr: [], tw: [], cn: [] } };
+        if (!seasonMeta[season]) seasonMeta[season] = { floor: {}, removed: { en: [], jp: [], kr: [], tw: [], cn: [] } };
         if (prevSeason) {
-            for (const r of ['all', 'en', 'jp', 'kr', 'tw', 'cn']) {
+            for (const r of ['en', 'jp', 'kr', 'tw', 'cn']) {
                 const rawNewList = Array.isArray(seasonMeta[season].removed[r]) ? seasonMeta[season].removed[r] : [];
                 const newList = rawNewList.filter((entry) => {
                     const m2 = String(entry).match(/^(\d+)/);
