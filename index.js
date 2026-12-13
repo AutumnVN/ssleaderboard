@@ -473,7 +473,7 @@ async function getLatestSeason() {
     SEASONS[1] = FE_SEASON;
 
     console.log(`Latest seasons - BB: ${BB_SEASON}, FE: ${FE_SEASON}`);
-    fs.writeFileSync(path.join(__dirname, 'season.json'), JSON.stringify({ BB_SEASON, FE_SEASON }, null, 4), { encoding: 'utf8' });
+    fs.writeFileSync(path.join(__dirname, 'season.json'), JSON.stringify({ BB_SEASON, FE_SEASON }), { encoding: 'utf8' });
 }
 
 async function doIkeHandshake(serverUrl = SERVER_URL_EN, serverGarbleKey = SERVER_GARBLE_KEY_EN) {
@@ -770,7 +770,7 @@ function saveInventoryToFile(info, filename) {
         return ta - tb;
     });
 
-    fs.writeFileSync(filename, JSON.stringify({ Items: items, Res: res }, null, 4), { encoding: 'utf8' });
+    fs.writeFileSync(filename, JSON.stringify({ Items: items, Res: res }), { encoding: 'utf8' });
     console.log('Inventory saved to', filename);
 }
 
@@ -1230,7 +1230,7 @@ function saveGachaToFile(data, existing) {
             return;
         }
     }
-    fs.writeFileSync(file, JSON.stringify(data, null, 4), { encoding: 'utf8' });
+    fs.writeFileSync(file, JSON.stringify(data), { encoding: 'utf8' });
     console.log('Gacha history saved to', file);
 }
 
@@ -1796,7 +1796,7 @@ async function processSeason(season) {
     } else {
         const out = { region };
         const outName = `${season}.json`;
-        fs.writeFileSync(path.join(__dirname, outName), JSON.stringify(out, null, 4), { encoding: 'utf8' });
+        fs.writeFileSync(path.join(__dirname, outName), JSON.stringify(out), { encoding: 'utf8' });
         console.log(`Processed leaderboard written to ${outName}`);
     }
 }
@@ -1945,7 +1945,7 @@ function loadRegionMessages() {
 }
 
 function saveRegionMessages() {
-    fs.writeFileSync(MESSAGE_FILE, JSON.stringify(regionMessages, null, 4), { encoding: 'utf8' });
+    fs.writeFileSync(MESSAGE_FILE, JSON.stringify(regionMessages), { encoding: 'utf8' });
 }
 
 function setRegionMessage(region, message) {
@@ -2501,7 +2501,7 @@ function getRegionErrorMessage(err) {
         }
     }
 
-    fs.writeFileSync(metaFile, JSON.stringify(finalMeta, null, 4), { encoding: 'utf8' });
+    fs.writeFileSync(metaFile, JSON.stringify(finalMeta), { encoding: 'utf8' });
 
     await processSeason(BB_SEASON);
     await processSeason(FE_SEASON);

@@ -14,7 +14,7 @@ function readJson(file) {
 }
 
 function writeJson(file, data) {
-    fs.writeFileSync(file, JSON.stringify(data, null, 4), { encoding: 'utf8' });
+    fs.writeFileSync(file, JSON.stringify(data), { encoding: 'utf8' });
 }
 
 function getSeasonFiles() {
