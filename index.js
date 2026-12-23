@@ -17,7 +17,6 @@ const BLITZ_URL = 'https://raw.githubusercontent.com/AutumnVN/ss-data/refs/heads
 const RAID_URL = 'https://raw.githubusercontent.com/AutumnVN/ss-data/refs/heads/main/raid.json';
 const CHARACTERID_URL = 'https://raw.githubusercontent.com/AutumnVN/ss-data/refs/heads/main/characterid.json';
 const STARTOWERBUILDRANK_URL = 'https://raw.githubusercontent.com/AutumnVN/ss-data/refs/heads/main/EN/bin/StarTowerBuildRank.json';
-const POTENTIAL_URL = 'https://raw.githubusercontent.com/AutumnVN/ss-data/refs/heads/main/EN/bin/CharPotential.json';
 const ACTIVITY_URL = 'https://raw.githubusercontent.com/AutumnVN/ss-data/refs/heads/main/EN/bin/Activity.json';
 const SCOREBOSSCONTROL_URL = 'https://raw.githubusercontent.com/AutumnVN/ss-data/refs/heads/main/CN/bin/ScoreBossControl.json';
 const GACHA_BANNERS_URL = 'https://raw.githubusercontent.com/AutumnVN/ss-data/refs/heads/main/EN/bin/Gacha.json';
@@ -1389,14 +1388,12 @@ async function processSeason(season) {
         console.warn(`Processing ${season} without region data: ${missingRegions.join(', ')}`);
     }
 
-    const [characterIdData, starTowerBuildRankData, potentialData] = await Promise.all([
+    const [characterIdData, starTowerBuildRankData] = await Promise.all([
         fetch(CHARACTERID_URL).then(res => res.json()),
         fetch(STARTOWERBUILDRANK_URL).then(res => res.json()),
-        fetch(POTENTIAL_URL).then(res => res.json()),
     ]);
 
     const region = {};
-    const globalNeededCharIds = new Set();
 
     for (const rk of regionKeys) {
         const rd = regionMap[rk];
@@ -1679,50 +1676,7 @@ async function processSeason(season) {
         rd.UsageTeamByFloor = usageTeamByFloor;
         rd.ScoreTeamByFloor = scoreTeamByFloor;
 
-        const neededCharIds = new Set();
-        if (rd.Rank) {
-            for (const entry of rd.Rank) {
-                for (const team of entry.Teams || []) {
-                    for (const c of team.Chars || []) {
-                        neededCharIds.add(+c.Id);
-                    }
-                }
-            }
-        }
-        if (rd.Self?.Teams) {
-            for (const team of rd.Self.Teams) {
-                for (const c of team.Chars || []) {
-                    neededCharIds.add(+c.Id);
-                }
-            }
-        }
-        for (const n of neededCharIds) globalNeededCharIds.add(n);
-
         region[rk] = rd;
-    }
-
-    const potentialDataSubset = {};
-    for (const idNum of globalNeededCharIds) {
-        if (potentialData && potentialData[idNum]) potentialDataSubset[idNum] = potentialData[idNum];
-    }
-
-    for (const rk2 of Object.keys(region)) {
-        const rd2 = region[rk2];
-        if (!rd2) continue;
-        if (Array.isArray(rd2.Rank)) {
-            for (const entry of rd2.Rank) {
-                for (const team of entry.Teams || []) {
-                    const tb = mapTeamPotentials(team);
-                    team.BuildCode = packPotentialData(tb, potentialDataSubset) || null;
-                }
-            }
-        }
-        if (rd2.Self && Array.isArray(rd2.Self.Teams)) {
-            for (const team of rd2.Self.Teams) {
-                const tb = mapTeamPotentials(team);
-                team.BuildCode = packPotentialData(tb, potentialDataSubset) || null;
-            }
-        }
     }
 
     const hasContent = Object.keys(region).some((k) => {
@@ -1812,73 +1766,6 @@ function getTeamRankScoreForSeason(team, seasonName, entry) {
         return Number(entry.Score);
     }
     return Number(team.LevelScore);
-}
-
-function packPotentialData(tbCharPotential, charCfgMap = {}) {
-    if (!Array.isArray(tbCharPotential) || tbCharPotential.length !== 3) return null;
-    const bitBuffer = [];
-    const addBit = (b) => bitBuffer.push(b ? 1 : 0);
-    const writeBits = (value, numBits) => {
-        for (let i = numBits - 1; i >= 0; i--) addBit((value >>> i) & 1);
-    };
-    const toUint32 = (num) => {
-        num = Math.floor(num);
-        if (num < 0) num = 0;
-        if (num > 0xffffffff) num = 0xffffffff;
-        return num >>> 0;
-    };
-    const getLevelFromPotentials = (tbPotential, nId) => {
-        for (const p of tbPotential) {
-            if (p.Id === nId) return p.Level | 0;
-        }
-        return 0;
-    };
-    const pack_potential = (tbAll, tbPotential, bSpecial) => {
-        for (const nId of tbAll) {
-            const nLevel = getLevelFromPotentials(tbPotential, nId);
-            if (bSpecial) writeBits(nLevel > 0 ? 1 : 0, 1);
-            else writeBits(nLevel, 3);
-        }
-    };
-
-    for (const v of tbCharPotential) {
-        if (!v.CharId) return null;
-        writeBits(toUint32(v.CharId), 32);
-    }
-
-    for (const [idx, v] of tbCharPotential.entries()) {
-        const cfg = charCfgMap[v.CharId];
-        if (!cfg) return null;
-        if (idx === 0) {
-            pack_potential(cfg.MasterSpecificPotentialIds || [], v.Potentials, true);
-            pack_potential(cfg.MasterNormalPotentialIds || [], v.Potentials, false);
-            pack_potential(cfg.CommonPotentialIds || [], v.Potentials, false);
-        } else {
-            pack_potential(cfg.AssistSpecificPotentialIds || [], v.Potentials, true);
-            pack_potential(cfg.AssistNormalPotentialIds || [], v.Potentials, false);
-            pack_potential(cfg.CommonPotentialIds || [], v.Potentials, false);
-        }
-    }
-
-    const bytes = [];
-    for (let i = 0; i < bitBuffer.length; i += 8) {
-        let byte = 0;
-        for (let j = 0; j < 8; j++) byte = (byte << 1) | (bitBuffer[i + j] || 0);
-        bytes.push(byte & 0xff);
-    }
-    return Buffer.from(bytes).toString('base64');
-}
-
-function mapTeamPotentials(team) {
-    const teamPots = team.Potentials || [];
-    const mappedPots = teamPots.map((p) => ({ Id: p.PotentialId, Level: p.Level }));
-    const chars = team.Chars || [];
-    const tb = [];
-    for (let i = 0; i < 3; i++) {
-        const c = chars[i] || { Id: 0 };
-        tb.push({ CharId: c.Id, Potentials: mappedPots });
-    }
-    return tb;
 }
 
 function loadLocalDataToRegionData() {
