@@ -2219,6 +2219,27 @@ function getRegionErrorMessage(err) {
         oldMeta = JSON.parse(oldContent);
     }
 
+    const seasonTotalsCache = new Map();
+    const getSeasonTotals = (season) => {
+        if (seasonTotalsCache.has(season)) return seasonTotalsCache.get(season);
+        let seasonFileData = null;
+        const seasonFile = path.join(__dirname, `${season}.json`);
+        if (fs.existsSync(seasonFile)) {
+            try {
+                seasonFileData = JSON.parse(fs.readFileSync(seasonFile, 'utf8'));
+            } catch (err) {
+                console.warn(`Failed to read ${season}.json for totals: ${err.message}`);
+            }
+        }
+        const totals = {};
+        for (const rk of REGIONS) {
+            const rd = regionData[getSeasonRegionKey(season, rk)] || seasonFileData?.region?.[rk];
+            if (rd && rd.Total !== undefined && rd.Total !== null) totals[rk] = Number(rd.Total);
+        }
+        seasonTotalsCache.set(season, totals);
+        return totals;
+    };
+
     const seasonMeta = {};
     for (let season of SEASONS) {
         const meta = { floor: {}, removed: { en: [], jp: [], kr: [], tw: [], cn: [] } };
@@ -2354,6 +2375,10 @@ function getRegionErrorMessage(err) {
         const meta = finalMeta[key];
         if (meta && meta.removed && !Array.isArray(meta.removed.cn)) {
             meta.removed.cn = [];
+        }
+        if (meta) {
+            const totals = getSeasonTotals(key);
+            if (Object.keys(totals).length > 0) meta.total = totals;
         }
     }
 
