@@ -2233,7 +2233,8 @@ function getRegionErrorMessage(err) {
         }
         const totals = {};
         for (const rk of REGIONS) {
-            const rd = regionData[getSeasonRegionKey(season, rk)] || seasonFileData?.region?.[rk];
+            const liveRegion = season === BB_SEASON || season === FE_SEASON ? regionData[getSeasonRegionKey(season, rk)] : null;
+            const rd = liveRegion || seasonFileData?.region?.[rk];
             if (rd && rd.Total !== undefined && rd.Total !== null) totals[rk] = Number(rd.Total);
         }
         seasonTotalsCache.set(season, totals);
